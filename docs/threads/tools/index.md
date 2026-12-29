@@ -4,6 +4,6 @@ You will learn the essential tools that modern software engineers use to write, 
 
 Mastering a professional tool bench makes you more capable and productive. It helps AI agents successfully contribute to your projects, too. In industry, understanding the tools in your development environment means you can spend more time solving complex problems with the best tools for the job and less time fighting with your developer setup or taking on jobs with the wrong tools for them.
 
-* [Integrated Development Environment](ide/)
-* [`git` Source Code Mangement](git/)
-* [Coding Agents](code-agent/)
+* [Integrated Development Environment](ide/index.md)
+* [`git` Source Code Mangement](git/index.md)
+* [Coding Agents](code-agent/index.md)

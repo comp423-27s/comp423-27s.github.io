@@ -4,6 +4,6 @@ This thread moves beyond "just making it work." You will verify software meets b
 
 These skills are what separate a "coder" from an "engineer." By learning how to verify quality and communicate your work with appropriate documentation, you help teams maintain a healthy codebase.
 
-* [Acceptance Testing](acceptance/)
-* [Architecture Design Records](adr/)
-* [Code Review](code-review/)
+* [Acceptance Testing](testing/index.md)
+* [Architecture Design Records](adr/index.md)
+* [Code Review](code-review/index.md)
