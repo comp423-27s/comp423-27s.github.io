@@ -1,5 +1,6 @@
 ---
 code: LS21
+type: lesson
 title: "Container Fundamentals"
 threads: ["System / Containers"]
 authors: [Kris Jordan]

@@ -304,7 +304,7 @@ def define_env(env: Any) -> None:
             # URL path comes from joining all parts slugified
             # e.g. "SDE / ADR" -> "threads/sde/adr/"
             url_slugs = [_slugify_thread(p) for p in parts]
-            url_path = "threads/" + "/".join(url_slugs) + "/"
+            url_path = "/threads/" + "/".join(url_slugs) + "/"
 
             pills.append(
                 Markup('<a href="')

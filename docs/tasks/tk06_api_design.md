@@ -4,7 +4,7 @@ title: API Design (Part 1)
 date: 2027-02-15
 due: 2027-02-18
 type: task
-threads: ["System / API", "Design"]
+threads: ["System / APIs", "Design"]
 authors: [Kris Jordan]
 ---
 
