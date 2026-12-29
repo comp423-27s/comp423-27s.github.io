@@ -82,12 +82,12 @@ The concerns of how to authenticate a user, like Amy Admin, and authorize variou
 
 To begin work on TK06, you and your partner will need to decide on _one of your TK05 implementations to serve as the starting point_. Begin by comparing approaches to _unit_ and _integration_ testing in TK05. If either of you did not reach 100% coverage for _unit_ and _integration_ testing, choose the partner's who did. If the approaches appear equivalent, flip a coin or play a game of rock-paper-scissors to decide whose will be the starting point. For instructional purposes, we will call the team mate whose TK05 repository will be the starting point the **starter**.
 
-The way TK06's setup will work is that when the **starter** accepts the assignment through GitHub Classroom, they will set the team name of `team_tk06_NN` where `NN` is your team number from the [pairings sheet](https://docs.google.com/spreadsheets/d/1330dsHBdipQQbJWBTxrRvI05v9rUIFSRL9EnCewXaKE/edit?usp=sharing). The initial repository will be **empty**. In the starter's `tk05` repository, the empty `tk06` repository will be added as a **remote** and `main` will be pushed to it. From here, both team mates will clone the `tk06` repository to use for this next exercise.
+The way TK06's setup will work is that when the **starter** accepts the assignment through GitHub Classroom, they will set the team name of `team_tk06_NN` where `NN` is your team number from the pairings sheet (Spring 2027 link TBD). The initial repository will be **empty**. In the starter's `tk05` repository, the empty `tk06` repository will be added as a **remote** and `main` will be pushed to it. From here, both team mates will clone the `tk06` repository to use for this next exercise.
 
 **Starter** team mate's repository steps:
 
 1. The **starter** (teammate whose TK05 repository will seed TK06's starting point) will accept the Github Classroom assignment here: **Spring 2027 Classroom link TBD**
-    1. **Carefully* fill in your team name: `team_tk06_NN` where `NN` is your team's number from the [pairings sheet](https://docs.google.com/spreadsheets/d/1330dsHBdipQQbJWBTxrRvI05v9rUIFSRL9EnCewXaKE/edit?usp=sharing).
+    1. **Carefully* fill in your team name: `team_tk06_NN` where `NN` is your team's number from the pairings sheet (Spring 2027 link TBD).
     2. You may need to view your GitHub invitations to accept the TK06 repository invitation in order to join the repository.
 2. The **starter** will use their terminal (local) to navigate to TK05 and _add_ their new team repository as a remote repository:
     1. `git remote add tk06 [insert-tk06-repo-url-here]` - Replace the entire `[insert]` substring, square brackets included, with your empty TK06 repository URL.

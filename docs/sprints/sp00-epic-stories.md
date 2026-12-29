@@ -18,7 +18,7 @@ authors: [Kris Jordan]
 
 Your team will collaborate to create an initial design document outlining the _epic_ of your feature. This task will guide your team through the planning of first Agile sprint and help you clearly define your project's scope, purpose, and value. Begin by creating a shared Google Doc for initial brainstorming and drafting. Ultimately, this document will be converted into a markdown file (`feature-design.md`) in your team's repository under the `docs` directory.
 
-For features, please see our [Call for Projects](./sp00-cfp.md) this Spring 2026. We are integrating AI functionality into the Learn with AI web application! All features must utilize the OpenAI LLM API in some way that adds intelligence to <learnwithai.unc.edu>.
+For features, please see our [Call for Projects](./sp00-cfp.md) this Spring 2027. We are integrating AI functionality into the Learn with AI web application! All features must utilize the OpenAI LLM API in some way that adds intelligence to <learnwithai.unc.edu>.
 
 **Important Note on AI:**  
 Generative AI tools (e.g., ChatGPT, Bard) are strictly prohibited in crafting your design document. This exercise focuses on teamwork, critical thinking, communication, and a thorough understanding of the problem you aim to solve. Detection of generative AI writing in submissions risks a team score of 0% for this sprint.
@@ -87,3 +87,7 @@ Generative AI tools (e.g., ChatGPT, Bard) are strictly prohibited in crafting yo
     - Be written in your own words—no AI-generated content.
     - Clearly demonstrate a thoughtful understanding of user needs, product vision, and realistic implementation.
     - Be neatly organized, professionally formatted, and submitted as a PDF.
+
+## Define success before the model call (proposed)
+
+For your highest-priority AI-enabled story, provide a small set of realistic synthetic examples with expected behavior, including an ambiguous input, a failure or refusal case, and the user-visible fallback. Identify what the model may decide and what the application must validate deterministically. State what data is appropriate to send to a model; use only synthetic or explicitly authorized data in development and demonstrations. Design the feature around user value and a way to tell whether it improves the user's outcome, not just whether it produces plausible text.

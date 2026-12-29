@@ -135,7 +135,7 @@ Once you have passing tests and 100% coverage, try using a copilot agent to code
 2. Commit your failing test(s)
 3. Implement `LinkStore.list()` to pass the test. Be sure the `run-qa.sh` script runs successfully and has 100% coverage.
 4. Commit your passing test(s).
-5. Have copilot perform a code review of just your implementation and tests and act on any suggestions you believe improve your code after investing the time and thought to understand them.
+5. Review one candidate implementation and its tests, either from a read-only agent review or the staff-supplied example. Imagine a green suite with full coverage where `list()` returns the internal dictionary instead of a copy. Independently write a test that mutates the result and checks the store's state does not change; show that it fails against the alias implementation and passes against the correct one. Explain why code coverage alone did not prove the contract. You can incorporate this into your existing copy test rather than adding separate homework. Act on other review suggestions only if you can explain them and verify their value.
 6. Make a final commit (if needed).
 7. Merge back into `main` with a merge commit.
 

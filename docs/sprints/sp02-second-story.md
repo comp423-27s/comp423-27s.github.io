@@ -59,3 +59,7 @@ Stories merged in to `main` should be of usable, production quality.
 ### Expectation 4. Running in Production on CloudApps' OKD Cluster
 
 [Instructions for deployment can be found here](./sp02-z-deployment.md).
+
+## Regression, reliability and safe operation (proposed)
+
+Extend the same eval set with at least one observed failure from Sprint 1 and compare results before and after your change. Show a successful workflow and a handled model/tool/database failure; enforce per-user/course authorization in code, validate model outputs, use bounded retries/timeouts, and make the recovery path visible. Report quality, latency and approximate cost on synthetic cases. Include a rollback or feature-disable plan and minimal useful logs that do not contain secrets or student content. The point is evidence of readiness to maintain software, not a large feature count or a claim that one successful demo proves model reliability.

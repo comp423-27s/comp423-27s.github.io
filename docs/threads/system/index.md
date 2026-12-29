@@ -9,3 +9,5 @@ System design concerns will pick-up as we get deeper into the course.
 {% set thread_name = "System" %}
 {% set css_class = get_thread_css_class(thread_name) %}
 {% include "_includes/thread_table.html" %}
+
+[Designing and evaluating AI workflows](ai-workflows.md)

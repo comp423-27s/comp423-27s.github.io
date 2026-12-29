@@ -1,8 +1,8 @@
 ---
 code: RD03
 title: "`git`: Core Concepts of a Repository"
-date: 2027-01-06
-due: 2027-01-08
+date: 2027-01-08
+due: 2027-01-10
 type:  reading
 threads: ["Tools / git"]
 authors: [Kris Jordan]

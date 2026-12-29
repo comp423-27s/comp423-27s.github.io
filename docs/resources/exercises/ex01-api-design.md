@@ -95,7 +95,7 @@ The concerns of how to authenticate a user, like Amy Admin, and authorize variou
 
 ### Getting Started
 
-To begin work on EX01, you and your partner will need to accept a GitHub classroom with your ==assigned Team Name (in the form of **`team_0_NN`**)== found in the [pairings sheet](https://docs.google.com/spreadsheets/d/1Eu4tzOATIkRDSwg9NqxZleKChDjYhuQD8ORjOspsNMg/edit?usp=sharing). First look up your team name by your PID and copy it. Then go accept the GitHub classroom assignment by following this link (Spring 2027 link TBD). Search for your team name and if it already exists, join it. If you are the first of your pair to begin, create the team with the assigned team name.
+To begin work on EX01, you and your partner will need to accept a GitHub classroom with your ==assigned Team Name (in the form of **`team_0_NN`**)== found in the pairings sheet (Spring 2027 link TBD). First look up your team name by your PID and copy it. Then go accept the GitHub classroom assignment by following this link (Spring 2027 link TBD). Search for your team name and if it already exists, join it. If you are the first of your pair to begin, create the team with the assigned team name.
 
 ### Create a Branch for Individual API Design
 

@@ -1,8 +1,8 @@
 ---
 code: RD04
 title: "`git`: Fundamental Subcommands"
-date: 2027-01-06
-due: 2027-01-09
+date: 2027-01-08
+due: 2027-01-11
 type:  reading
 threads: ["Tools / git"]
 authors: [Kris Jordan]

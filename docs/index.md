@@ -7,7 +7,7 @@ hide:
 # Agenda {: #agenda-title}
 
 !!! note "Spring 2027 planning calendar"
-    This is a provisional rollover of the Spring 2026 course. Class meets MWF, January 6 through April 26, excluding university holidays and spring break. Topics, readings, tasks and due dates may change. Links marked 2026 are reference materials, not current submissions. Final presentations, exam time, and final video deadline are TBD within the university exam period (April 28–May 6). [UNC academic calendar](https://catalog.unc.edu/academic-calendar/).
+    Provisional Spring 2027 plan (MWF, Jan 6–Apr 26). Topics and deadlines may change. 2026 slides/recordings are reference material; current submission links and final presentations/exam timing are TBD during Apr 28–May 6. [UNC academic calendar](https://catalog.unc.edu/academic-calendar/).
 
 <table data-timeline="course">
   <thead>

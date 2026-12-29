@@ -1,14 +1,27 @@
 ---
 code: LS10
-title: HTTP API Design 
+title: "HTTP API Design and Typed AI Boundaries"
 date: 2027-02-12
 type: lesson
-threads: ["System / Backend"]
+threads: ["System / APIs", "System / Backend"]
 authors: [Kris Jordan]
-url: tbd
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1rTiBQfSxXGlhlcaJJb0QYr8wYF8J1J_LYWRDTaIXKlk/edit?usp=sharing
 ---
+
+!!! note "Spring 2027 proposed lesson"
+    This plan is provisional. Earlier slides and recordings, when provided, are archived background material.
+
+## In class (50 minutes)
+
+- 15 min: HTTP contracts, methods, status codes, idempotency and OpenAPI.
+- 10 min: contrast deterministic API calls with a model choosing typed tool arguments; distinguish schema validity from business validity.
+- 20 min: sketch a FastAPI endpoint with a Pydantic request and response, a fake model-dependent service, validation and a safe error path.
+- 5 min: identify which checks belong in the service rather than in the prompt.
+
+Reference: [Designing and evaluating AI workflows](../threads/system/ai-workflows.md).
+
+## Spring 2026 review material (reference)
 
 The goal of this page is to provide you with a single source of guidance on what to review and prepare for ahead of Quiz 2. The goal of the quiz is to assess your understanding of key concepts, ideas, and skills we have covered since the last quiz.
 

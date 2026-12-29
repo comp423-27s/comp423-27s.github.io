@@ -1,6 +1,6 @@
 ---
 code: SP00
-title: "Technical Specificiation of Data Tables and API"
+title: "Technical Specification of Data Tables and API"
 date: 2027-04-02
 due: 2027-04-05
 type:  reading
@@ -110,3 +110,7 @@ Your document should clearly communicate:
 - Continue updating your original design document.
 
 This structured, design-forward approach will enhance both the quality and manageability of your feature, setting a strong foundation for the development cycles ahead.
+
+## AI integration contract (proposed)
+
+Add a short diagram of the model boundary: trusted application instructions, untrusted user/retrieved content, schema or tool contract, validation and authorization, persisted results, error path. List explicit timeouts, retry bounds, what can be logged without sensitive input, and expected latency/cost measurements. If tools can write or trigger external effects, specify how server-side permissions and confirmation are enforced; the model cannot confer its own authorization. Begin with one bounded workflow, not an unnecessarily complex multi-agent architecture.

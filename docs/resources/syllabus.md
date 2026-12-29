@@ -56,9 +56,9 @@ Software engineering is a fast-moving field that covers everything from ethics a
     * You will practice writing requirements, design documents, and creating wireframes.
     * You will practice working with user personas, stories, and epics.
 4. **Production System Design and Operation** 
-    * You will learn the main subsystems of a modern, production-ready application that integrates with databases and AI.
+    * You will learn the main subsystems of a modern, production-ready application that integrates with databases and AI, including typed model/tool boundaries, evaluation, privacy, and operational constraints.
     * You will learn how system components communicate using APIs and protocols.
-    * You will practice deploying a production-grade cloud system automatically.
+    * You will practice deploying a production-grade cloud system automatically, reasoning about its failure modes and operating it safely.
     * You will practice reasoning about cross-functional system concerns like scalability and reliability.
 5. **Software Engineering Skills** 
     * You will practice building software that meets design requirements.
@@ -68,7 +68,7 @@ Software engineering is a fast-moving field that covers everything from ethics a
     * You will practice contributing to a large, existing codebase.
 6. **Tool Bench**
     * You will learn to use fundamental tools such as source code management, dependency managers, test harnesses, and linters.
-    * You will learn to use AI tools like coding agents and cloud code reviewers.
+    * You will learn to responsibly delegate bounded work to coding agents, supply repository context and instructions, review changes, and independently verify their results.
     * You will practice setting up a professional development environment.
     * You will practice evaluating and choosing the right tools for a job.
 
@@ -195,7 +195,7 @@ Software engineering is about teamwork. We encourage you to collaborate with cla
 
 Do not use AI tools to write your original text drafts. You may use them to get feedback on grammar or clarity, but we want to see your own writing and thinking,  especially for self-reflections.
 
-If you use AI tools for code, you must cite the tools you use in your commits. In some tasks where we expect AI usage, we will require your prompt contexts to be committed to the repository as files of record and specify `git` workflows to show proof-of-work. **You must be able to explain any code you turn in.** You don't need to cite official documentation or standard library examples.
+If you use AI tools for code, you must cite the tools you use in your commits. For tasks that permit or expect AI assistance, keep a concise, sanitized record of the tool/model if known, the purpose, significant human revisions, and verification evidence in your commits or designated handoff document. Do not commit raw AI conversations, credentials, personal data, or unrelated private material. Task-specific restrictions, including independent assessment, still apply. **You must be able to explain any code you turn in.** You don't need to cite official documentation or standard library examples.
 
 In earlier offerings of the course we had a "Google Rule": no more than 20% of the lines of code you add to an assignment should be written by AI. The world of software engineering is quickly changing, however. This semester there is no limit to AI code generation in projects. You are responsible for understanding and ensuring the correctness of the code you generate and submit, though. The more you generate, the more you need to understand and assume responsibility for.
 
@@ -205,7 +205,7 @@ We may ask you to explain any line of code you turned in. **Submitting code you 
 
 ## Feedback
 
-If you have suggestions or want to thank the TAs, please [give us feedback](https://docs.google.com/forms/d/e/1FAIpQLScQMteEvnQpBfGsAYP5TpuqokQenhZUIf8CNvfAUUZEjMCWZQ/viewform). We are happy to make improvements when we can!
+If you have suggestions or want to thank the TAs, please use the Spring 2027 course feedback route when announced. We are happy to make improvements when we can!
 
 ## University Statements and Resources
 

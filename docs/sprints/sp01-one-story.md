@@ -60,7 +60,7 @@ How your team's front-end is organized will be highly dependent upon your featur
 
 Since frontend web development is more the concern of COMP426, and state of the art modern AI Agents are available to you , we expect most teams' frontend code will involve significant generative assistance.
 
-In the GitHub Student Developer Pack with Copilot Premium opt-in, we recommend using GPT-5.2-Codex with high thinking when you are taking on significant agentic tasks. It is capable of producing high quality frontend code, writing and running tests, helping debug, and more. Even if you have taken COMP426 or have prior experience with Angular, we encourage using this opportunity to practice working with an agent to produce frontend code.
+Use an available course-supported coding assistant, with a bounded task contract and independently reviewed diffs. No particular model or paid plan is required. Prefer small task branches and verify results with tests and the actual user-facing workflow.
 
 Branching early and committing often will help you avoid digging a hole you can't get back out of when using an agent to implement an ADR or plan that you have written for front-end functionality.
 
@@ -89,7 +89,10 @@ Everyone on the team is encouraged to setup branches to avoid confusion:
 3. Establish the official repository as `upstream` (`git remote add upstream https://github.com/unc-csxl/learnwithai.unc.edu.git`)
 4. Go ahead and push `main` to `origin`
 
-A member of the team should setup the branch protection rules for `main` in your team repository. In your team's final project repository, navigate to:
+!!! note "Spring 2027 repository safeguards"
+    Course staff will confirm the organization plan and intended repo visibility before teams start. Ordinary GitHub Free organizations cannot enforce rulesets on private repositories. Do not make a private student repository public or purchase a plan to enable them. Retain the same peer approval and passing QA process even if technical enforcement is pending.
+
+A member of the team should setup the branch protection rules for `main` in your team repository, once course staff verify availability. In your team's final project repository, navigate to:
 
 1. Settings
 2. Go to Branches and add branch Ruleset
@@ -106,7 +109,7 @@ A member of the team should setup the branch protection rules for `main` in your
         1. Add Check, search for `qa` and add it
     6. Save Changes with `Create`
 
-Your team repository now protects `main` from modifications and requires Pull Requests, Code Reviews, and passing Continuous Integration to merge back into `main`. This workflow is representative of many industrial workflow settings.
+When enforcement is available and verified, your team repository protects `main` and requires Pull Requests, Code Reviews, and passing Continuous Integration to merge. Until then, these are required team procedures, not a claim about technical enforcement. This workflow is representative of many industrial workflow settings.
 
 ## Project Board
 
@@ -129,3 +132,7 @@ Toward the end of project management expectation #1, Maintain your Project Board
 4. All cards beyond Ready are linked to a Github Issue
 
 We will discuss project boards on Friday 4/10.
+
+## Acceptance evidence (proposed)
+
+Demonstrate the primary story end-to-end in a test environment. Provide a small executable eval set (approximately 6–10 synthetic cases) for the model-dependent behavior, with deterministic assertions where possible and a short human rubric where needed. Include a known failure or refusal case. Use a fake model response for ordinary unit/integration tests and separately run a bounded live eval using approved test resources. Record model/version if available, prompt revision, pass rate, failures, and approximate latency. A teammate should independently reproduce one case and review the diff. In the first pull request, link one acceptance check, state what would make you refuse to merge, and explain the final merge decision. Avoid requiring real student records or live course credentials.

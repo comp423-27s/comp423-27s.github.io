@@ -1,8 +1,8 @@
 ---
 code: RD06
 title: "Review AI-generated Code"
-date: 2027-01-08
-due: 2027-01-10
+date: 2027-01-11
+due: 2027-01-13
 type:  reading
 threads: ["Tools / Code Agent"]
 authors: [Kris Jordan]

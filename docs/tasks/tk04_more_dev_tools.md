@@ -83,7 +83,7 @@ We were lenient on Git discipline in Task 2. For this task, **the workflow is a 
     * Configure the devcontainer (`.devcontainer/devcontainer.json`) to enable the tools.
     * Produce as simple and straightforward of an implementation as possible, like a senior software engineer.
 4.  **Verification:** Perform the manual and automated checks. When you face failures, you will need to investigate and learn where they are coming from.
-5.  **Committing Feature Work:** Once your work is verified, you will create a `feat: ` commit like in Task 02 that contains the prompts and models you used, as well as any insights or commentary on what you noticed when astray.
+5.  **Committing Feature Work:** Once your work is verified, you will create a `feat: ` commit like in Task 02 that contains a concise tool/model attribution when known, the intended behavior, important corrections, and verification results (not raw prompts or transcripts).
 6.  **The Intentional Merge:** Merge your branch back into `main` using an **explicit merge commit**:
     ```bash
     git merge --no-ff adr002
@@ -104,7 +104,7 @@ Tools to investigate and choose from:
   1. `black` and `pylint`
   2. `ruff`
 
-For this `git` branch, name it `adr002`. Add your second ADR in the `docs/arch` directory. Make a commit with `doc: ...` as the prefix and complete the commit line with appropriate description (replacing `...` with a meaningful title). When you get to implementing the ADR, setting up your project with these tools, you will ultimately produce a `feat: ...` commit with a descriptive subject line and a commit body that includes the models and prompts you used, as well as the iterations it took, as was expected in Task 02. This time it is on _you_ to verify it works with acceptance tests. The things you should verify before merging, and continue iterating on until you can, are:
+For this `git` branch, name it `adr002`. Add your second ADR in the `docs/arch` directory. Make a commit with `doc: ...` as the prefix and complete the commit line with appropriate description (replacing `...` with a meaningful title). When you get to implementing the ADR, setting up your project with these tools, you will ultimately produce a `feat: ...` commit with a descriptive subject line and a commit body that includes the tool/model when known, material iterations and corrections, and actual checks as in Task 02. This time it is on _you_ to verify it works with acceptance tests. The things you should verify before merging, and continue iterating on until you can, are:
 
 1. Your tool(s) work in the command-line
 2. Your tool(s) are automatically run in VSCode when you save a file. For this verification, you have the burden of figuring out how to convince yourself it is working. This may require a VSCode plugin and some configuration which can be installed and configured in the devcontainer via your devcontainer.json file.
@@ -156,3 +156,7 @@ Use these questions to help formulate the **"Forces"** and **"Decision"** sectio
 1.  **Unified vs. Modular:** Does a single tool reduce configuration "toil" compared to using multiple specialized tools?
 2.  **Boilerplate:** Compare the code needed to write a test in `unittest` versus `pytest`. Which feels more maintainable for a growing team?
 3.  **Developer Velocity:** Does a faster type-checker like **Pyright** provide enough of a productivity boost to justify moving away from the industry-standard tool like **mypy**?
+
+## Make the quality stack useful to people and agents (proposed)
+
+Write a short repository-level `AGENTS.md` (or update the existing one). Describe the project layout, working directory, exact commands for formatting, type checking, testing, and running the app, and the invariants changes must preserve. Keep instructions reusable and accurate; do not paste task-specific prompts or secrets. Add or verify a lightweight CI job that executes these same checks. Show one intentional failing check and the corrected passing result. This replaces, rather than adds to, repetitive manual tooling proof.

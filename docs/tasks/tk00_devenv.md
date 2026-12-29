@@ -2,7 +2,7 @@
 code: TK00
 title: Docker, VSCode/DevContainers, Copilot, and GitHub Education Setup
 date: 2027-01-06
-due: 2027-01-08
+due: 2027-01-11
 type: task
 threads: ["Tools / IDE"]
 authors: [Kris Jordan]
@@ -21,11 +21,7 @@ You will need to install:
 3. The **DevContainer Extension for VSCode** (Update your VSCode if you have not done so recently!)
 4. The **Github Copilot Extension for VSCode** (May be installed automatically in recent versions of VSCode)
 
-Additionally, you **need to register for GitHub Student benefits** to give you free AI coding assistant credits and other benefits. You can find the sign-up here: <https://education.github.com/pack>. Please note that the ID verification can be a little finicky. These are some steps that recently worked for one of our TAs:
-
-1. I found a dark background to put my ID up against (it failed when I was holding it in my hand)
-2. I taped my student ID to the dark background and held it up close to my computer 
-3. I got approved in like 30 seconds
+Register for [GitHub Education](https://education.github.com/pack) using GitHub's official verification process. Start early; verification may take longer than the first week. Come to office hours for help and let course staff know if you cannot access the included AI tooling. Never upload your student ID to the course site or to an AI conversation.
 
 Finally, you should update your GitHub Profile to include your real name and, ideally, a representative profile photo of yourself. This will help the COMP423 team, and your team mates, identify your profile. Further, it is common for recruiters and software engineering teams to review candidate profiles when interviewing. Treating your GitHub profile with some professionalism will serve you well.
 
@@ -33,4 +29,9 @@ After you have completed your profile and have successfully signed up for the Gi
 
 If you have troubles, come see us during drop-in office hours.
 
-To test that Copilot is successfully installed, open your command palette, search for "Chat: Open Chat". Change the mode in the chat (first drop down) to "Ask" and select the model (second drop down) "GPT-5 mini". Try asking "What are your capabilities in VSCode?" Upload a screenshot of your copilot chat's response to the Gradescope assignment.
+## Verify your development environment
+
+1. Verify Docker can run a container, VS Code can open a Dev Container, and Git identifies your intended account.
+2. Follow [GitHub's current student Copilot activation instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) and check your actual entitlement. The course does not require purchasing an AI plan. If verification or included AI access is delayed, contact course staff for a supported alternative; do not pay just to complete TK00.
+3. In VS Code, open Chat or the Agents window. Find the available agent harness and execution environment. Start with the supported Copilot harness in your course workspace; avoid unfamiliar cloud or broad-permission modes. Ask a read-only question about the workspace and explain the answer in your own words. See [VS Code's current agent guide](https://code.visualstudio.com/docs/agents/overview).
+4. Capture evidence the environment works, without displaying account secrets, student IDs, API keys or private information. Submit through the Spring 2027 route when announced.
