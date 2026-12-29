@@ -1,0 +1,5 @@
+title: Teaching Team
+order: asc
+nav:
+    - Teaching Team: team.md
+    - bios

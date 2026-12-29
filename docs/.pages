@@ -1,0 +1,9 @@
+nav:
+    - Course: threads/course
+    - Career: threads/career
+    - Collaboration: threads/teamwork
+    - Design Process: threads/design
+    - System Design: threads/system
+    - Software Engineering: threads/sde
+    - Tool Bench: threads/tools
+    - Teaching Team: people
