@@ -42,16 +42,16 @@ An journey may combine a few user stories in order to give a complete start-to-f
 
 ### **Sue Sharer Creates a Shortened URL**  
 
-1. Sue wants to a share a link to the company website <https://comp423-26s.github.io/>.  
+1. Sue wants to a share a link to the company website <https://comp423-27s.github.io/>.  
 2. She submits the long URL below and a vanity path of `comp423`:  
     ```
-    https://comp423-26s.github.io/
+    https://comp423-27s.github.io/
     ```
 3.  The system generates a link with the vanity path and responds with the information Sue needs to share the URL. 
 4.  Sue shares this link with her friend: `https://<your-apps-hostname>/comp423` 
 5.  Cai Clicker clicks the link and is redirected to:  
     ```
-    https://comp423-26s.github.io/
+    https://comp423-27s.github.io/
     ```
 
 ### Required User Stories
@@ -151,7 +151,7 @@ app = FastAPI(
     title="TK06 API Design",
     contact={
         "name": "Parter A, Partner B",
-        "url": "https://github.com/comp423-26s/<your-team-repo>",
+        "url": "https://github.com/comp423-27s/<your-team-repo>",
     },
     description="""
 ## Introduction

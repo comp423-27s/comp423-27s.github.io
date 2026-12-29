@@ -1,6 +1,6 @@
 
-!!! warning "Spring 2027 draft"
-    This material is carried forward from the prior offering and is subject to revision. Spring 2027 enrollment, submission links, instructions and policies will be confirmed before use. Do not submit work using prior-term links.
+!!! warning "Prior-offering exercise (reference only)"
+    This is archived reference material, not a current Spring 2027 assignment. Do not run past-term deployment commands, access old team resources, or submit work using these instructions.
 
 # Sprint 1 - Week 1 - One Story End-to-End
 
