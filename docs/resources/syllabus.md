@@ -195,7 +195,7 @@ Software engineering is about teamwork. We encourage you to collaborate with cla
 
 Do not use AI tools to write your original text drafts. You may use them to get feedback on grammar or clarity, but we want to see your own writing and thinking,  especially for self-reflections.
 
-If you use AI tools for code, you must cite the tools you use in your commits. For tasks that permit or expect AI assistance, keep a concise, sanitized record of the tool/model if known, the purpose, significant human revisions, and verification evidence in your commits or designated handoff document. Do not commit raw AI conversations, credentials, personal data, or unrelated private material. Task-specific restrictions, including independent assessment, still apply. **You must be able to explain any code you turn in.** You don't need to cite official documentation or standard library examples.
+If you use AI tools for code, you must cite the tools you use in your commits. In some tasks where we expect AI usage, we will require your prompt contexts to be committed to the repository as files of record and specify `git` workflows to show proof-of-work. **You must be able to explain any code you turn in.** You don't need to cite official documentation or standard library examples.
 
 In earlier offerings of the course we had a "Google Rule": no more than 20% of the lines of code you add to an assignment should be written by AI. The world of software engineering is quickly changing, however. This semester there is no limit to AI code generation in projects. You are responsible for understanding and ensuring the correctness of the code you generate and submit, though. The more you generate, the more you need to understand and assume responsibility for.
 
