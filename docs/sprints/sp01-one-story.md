@@ -14,7 +14,7 @@ authors: [Kris Jordan]
 
 # Sprint 1 - One Story End-to-End
 
-The goal of this sprint is to have your primary story working end-to-end in the LearnWithAI codebase. Additionally, your team will get into the flow of performing Pull Requests and Code Reviews for one another and keeping your project board updated to reflect the status of ongoing work.
+The goal of this sprint is to have your primary story working end-to-end in the CSXL codebase. Additionally, your team will get into the flow of performing Pull Requests and Code Reviews for one another and keeping your project board updated to reflect the status of ongoing work.
 
 ## Expectations
 
@@ -26,33 +26,13 @@ The goal of this sprint is to have your primary story working end-to-end in the 
 
 Focus on your team's most valuable user story. Your goal is to have this working and interactive from the front-end all the way to the back-end. In this first week, your focus is orienting yourself with existing code and finding where your team's work will fit into it. Since this is a larger code base than in most prior courses you have taken, you can find examples of most things are trying to accomplish by a combination of (a) looking around at other areas of the application and (b) engaging with curiosity using an agentic AI.
 
-### Back-end API and Data Models
+### Back-end API and data models
 
-Your team should likely start with establishing your back-end Pydantic models and routes.
+Read the current CSXL repository's [developer docs and getting started guide](https://github.com/unc-csxl/csxl.unc.edu) before changing anything. In particular, orient yourself in the existing `backend/api`, `backend/models`, `backend/entities`, `backend/services`, and `backend/test` structure. Identify a similar existing feature and follow its conventions rather than assume the previous course project's paths or commands.
 
-For now, we recommend establishing your team's own separate router file in an appropriate `api` subdirectory. Start with a single test route to be sure you can get it working and showing up in the `localhost:8000/docs` OpenAPI interface. After defining a router and adding a route to it, be sure to register it in `api/src/api/main.py`. Before continuing further, be sure you see your route appear in `/docs`.
+Start with the routes and data models necessary for your first story. Keep HTTP handling separate from service/business logic, validate data and enforce the appropriate per-role/per-resource permissions in the backend. Exercise the contracts through tests and the generated OpenAPI documentation. Use the course-confirmed development setup and synthetic local database. Never run data resets or migrations against production or unverified staging.
 
-Helpful hints:
-
-* To run the development servers there are two common paths:
-    * As a Task: Command Palette > Run Task > dev: run frontend + api + job queue
-    * Debugger: Debug Pane > Debug Profile Selector > Debug Frontend + API + Job Queue
-* When in doubt, reset your database following the steps in `README.md`
-    * The script to reset data: `uv run python3 packages/learnwithai-core/scripts/reset_database.py`
-
-Once you have a "hello world" route that you can successfully use from `/docs`, you are ready to start fully defining the routes you will need for this story. For now, we recommend focusing only on the routes you need for your initial story and no more. These routes will also need Pydantic models, or changes to existing models.
-
-New models should be added to new files in the `api/models` directory. If you need to "modify" an existing model, we recommend the approach you take for now is to use inheritance to define a new model just for your feature which extends the existing model and adds any additional fields needed.
-
-The FastAPI routes you define and need for this story should follow the conventions we learned about annotating route parameters this semester for API documentation purposes. You should also include documentation for your route definitions like we expected during the FastAPI exercise earlier this semester.
-
-**To regenerate frontend API bindings based on your updated API definitions, you can start a terminal in the `frontend` workspace of the project and run the command `pnpm api:sync`.** The API bindings in the frontend are generated from the API you define in the backend via FastAPI thanks to its ability to produce OpenAPI specifications.
-
-### Back-end Services
-
-Your routes should handle HTTP-level concerns, but ultimately should delegate the business logic to a service with necessary inputs coming from the request.
-
-You should define a new service similar to how other services are implemented in `core/src/learnwithai/services`, as well as `tools/jokes/service.py` and `tools/activities/iyow/service.py`, also appropriately organized in the file structure, with the service methods your routes will depend on. 
+If new frontend types or API bindings are needed, follow the pinned CSXL revision's documented process rather than last term's LearnWithAI commands.
 
 ### Front-end
 
@@ -86,7 +66,7 @@ Everyone on the team is encouraged to setup branches to avoid confusion:
 
 1. Remove the `origin` remote (`git remote rm origin`)
 2. Establish your team's repository as the new `origin` (`git remote add origin <your repo>`)
-3. Establish the official repository as `upstream` (`git remote add upstream https://github.com/unc-csxl/learnwithai.unc.edu.git`)
+3. Establish the official repository as `upstream` (`git remote add upstream https://github.com/unc-csxl/csxl.unc.edu.git`)
 4. Go ahead and push `main` to `origin`
 
 !!! note "Spring 2027 repository safeguards"
@@ -135,4 +115,4 @@ We will discuss project boards on Friday 4/10.
 
 ## Acceptance evidence (proposed)
 
-Demonstrate the primary story end-to-end in a test environment. Provide a small executable eval set (approximately 6–10 synthetic cases) for the model-dependent behavior, with deterministic assertions where possible and a short human rubric where needed. Include a known failure or refusal case. Use a fake model response for ordinary unit/integration tests and separately run a bounded live eval using approved test resources. Record model/version if available, prompt revision, pass rate, failures, and approximate latency. A teammate should independently reproduce one case and review the diff. In the first pull request, link one acceptance check, state what would make you refuse to merge, and explain the final merge decision. Avoid requiring real student records or live course credentials.
+Demonstrate the primary story end-to-end in a test environment. Provide executable acceptance checks and integration tests using synthetic data, including a known failure or unauthorized request. If the feature includes an approved optional local model, use fake responses for ordinary tests and a separate small evaluation set (approximately 6–10 synthetic cases) for model-dependent behavior; report the configuration, pass rate, failures, and response latency. A teammate should independently reproduce one case and review the diff. In the first pull request, link one acceptance check, state what would make you refuse to merge, and explain the final merge decision. Avoid requiring real student records or live course credentials.

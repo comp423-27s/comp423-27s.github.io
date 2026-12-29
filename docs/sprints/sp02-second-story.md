@@ -20,7 +20,7 @@ This sprint is about arriving at a well implemented, tested, and thoughtful star
 
 ### Expectation 0: Complete 2nd End-user Story End-to-End
 
-In addition to the first story from SP01, we expect a 2nd end-user story working end-to-end. This story may not depend upon the AI integration (and likely will not!). If your feature significantly involves two different personas, try choosing the most important story from your second persona.
+In addition to the first story from SP01, we expect a 2nd end-user story working end-to-end. This story does not need AI integration; prioritize the next useful user outcome. If your feature significantly involves two different personas, try choosing the most important story from your second persona.
 
 ### Expectation 1: Polish for End-user Stories
 
@@ -32,7 +32,7 @@ Additionally, polish should be added to the implementation wherever possible. Yo
 
 Your initial design document from SP00 set you out in a direction to head with respect to design and routes. It is highly likely that while your team moved in that direction, the hopes and dreams of the design document were met with the realities of time constraints and technical challenges that required some iteration and deviation from the original plan. This is both typical and _why overplanning without any implementation experimentation is rarely wise_.
 
-For this expectation, draft a new markdown document in a `repo/docs` (root's `docs/`) directory of your project repository that is based on the realities of the feature work your team is doing and has implemented. It should be written for another developer to read and to understand how your feature is implemented. Structure it in such a way as to document how your feature works at each layer of the stack, from frontend to backend, database implications, and AI integration. Especially for the API, document the key routes and data models that exist in your code base. **These should be visible and readable, fully formatted, on GitHub after you push your branches.**
+For this expectation, draft a new markdown document in a `repo/docs` (root's `docs/`) directory of your project repository that is based on the realities of the feature work your team is doing and has implemented. It should be written for another developer to read and to understand how your feature is implemented. Structure it in such a way as to document how your feature works at each layer of the stack, from frontend to backend, database implications, and any optional model integration. Especially for the API, document the key routes and data models that exist in your code base. **These should be visible and readable, fully formatted, on GitHub after you push your branches.**
 
 You should avoid language such as, "we would direct new developers to X and give them...". Your documentation is written directly addressing a developer, not the course staff. If it helps, imagine you are writing for a future COMP423 student working to understand and extend your feature. Include cropped screenshots of the primary components and/or widgets of the frontend.
 
@@ -62,4 +62,4 @@ Stories merged in to `main` should be of usable, production quality.
 
 ## Regression, reliability and safe operation (proposed)
 
-Extend the same eval set with at least one observed failure from Sprint 1 and compare results before and after your change. Show a successful workflow and a handled model/tool/database failure; enforce per-user/course authorization in code, validate model outputs, use bounded retries/timeouts, and make the recovery path visible. Report quality, latency and approximate cost on synthetic cases. Include a rollback or feature-disable plan and minimal useful logs that do not contain secrets or student content. The point is evidence of readiness to maintain software, not a large feature count or a claim that one successful demo proves model reliability.
+Add a regression check for an observed failure from Sprint 1 and compare before/after behavior. Show a successful workflow and a handled application/database failure; enforce per-user/resource authorization in code and make the recovery path visible. For an approved optional model feature, also validate model outputs, use bounded retries/timeouts, and report evaluation quality/latency/resource usage on synthetic cases. Include a rollback or feature-disable plan and minimal useful logs that do not contain secrets or student content. The point is evidence of readiness to maintain software, not a large feature count or a claim that one successful demo proves model reliability.

@@ -8,6 +8,14 @@ threads: ["SDE / ADR", "Tools / Code Agent"]
 authors: [Kris Jordan]
 ---
 
+<!--
+Spring 2027 instructor revision notes (not part of the student-facing writeup):
+- Retain the existing human-authored ADR, branching, fresh Dev Container rebuild, and manual acceptance tests. This task already teaches verifiable work.
+- Before delegation, have students specify goal, allowed scope/non-goals, relevant files and at least two observable acceptance checks. Compare predicted and actual diffs; independently rebuild and test the real entry point.
+- Replace the raw prompt/retry transcript requirement with a short, sanitized record: tool/harness/model if known, goal, important revisions and what was independently verified. Never commit raw conversations, secrets or personal data.
+- Refresh the model-specific UI and outdated paid-plan wording once the free student entitlement and supported harness have been verified. Offer a supplied diff if AI access is delayed.
+-->
+
 !!! warning "Spring 2027 draft"
     This material is carried forward from the prior offering and is subject to revision. Spring 2027 enrollment, submission links, instructions and policies will be confirmed before use. Do not submit work using prior-term links.
 
@@ -85,7 +93,7 @@ A significant portion of this task's grade will be contingent upon following the
 
 2. You must commit your ADR, following guidelines below, in a single commit on your `adr001` branch with a commit message of `doc: add adr001 use uv for dependency management`. You can see an example of this for the [included ADR000 here](https://github.com/comp423-26s/tk02-starter/commit/bb2b420f6a20af610ab4102d987dfbb90e40c64b).
 
-3. After generating configuration with an agent, review its diff and independently verify correctness. Create the commit `feat: implement uv per adr001`. In its body, record the tool/harness and model if known, the task and acceptance criteria, material corrections or retries (in your own words), and what you verified. Keep it concise. Never commit raw prompts, transcripts, credentials, personal data, or unrelated proprietary context. An agent's own statement that tests pass is not evidence unless you can inspect the result. If repeated attempts fail, shrink the task, revisit the specification, or start from a known-good branch.
+3. After reaching a point of generating configuration with an agent, reviewing it, and verifying its correctness, you will create a commit with message `feat: implement uv per adr001` with a _commit body_ that contains the agentic model you used as well as the prompt. If additional prompting is needed, document your understanding of what was wrong or unsatisfactory along with the subsequent prompt. All prompts and reflections should be included in the commit message. If you find more than 5 iterations are needed, you are encouraged to give up on this attempt (reset the commit) and try to improve your original prompt or try a different underlying model. For an example of what such a commit might look like, you can see the [commit for feature ADR000 here](https://github.com/comp423-26s/tk02-starter/commit/be6ea5daba2f6e2516300fd7cd99a3d4bd7625f0).
 
 4. Once you are ready to merge your branch, you should force a merge commit so that the history of this branch is clearly maintained. To do so, switch to `main` branch and merge your feature branch with the `--no-ff` flag. You can use the default merge commit message. Here's an example of [how this history looked in the started code](https://github.com/comp423-26s/tk02-starter/commits/main/).
 
@@ -97,8 +105,8 @@ When you begin work on a new concept: branch. Go ahead and make the new branch d
 
 After you've made that commit, your task is to setup this project with `uv` such that when a new dev container is created (or rebuilt) the `uv` package manager is installed in the dev container, configured, and dependencies are `sync`'ed ("synchronized" or _installed_). Since installing and configuring a dependency manager in a dev container contains some non-critical configuration knowledge, it is a reasonable task to work with the GitHub Copilot Agentic AI on. Based on the strategies discussed in LS02, you should open a new agent prompt for this task. 
 
-!!! info "Use your supported AI access"
-    Follow the current [GitHub student activation guide](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students). Use the model or automatic selection available to your verified account; no purchase or particular paid model is required.
+!!! info "Don't forget to claim Copilot Pro"
+    If you run into trouble prompting Copilot within VSCode, make sure you've claimed your Copilot Pro coupon! This is a separate step from accepting Github's Student Developer Pack. To claim your coupon, head to GitHub and navigate to your profile > Settings > Billing and Licensing > Education Benefits and follow the instructions, then restart VSCode for the changes to take effect.
 
 Try crafting an agentic prompt that includes the following context:
 
@@ -108,14 +116,14 @@ Try crafting an agentic prompt that includes the following context:
     * Less is more when it comes to configuration, use adjectives to help describe "minimal", "simple", and "well documented"
     * Keep the focus of the task small: "Do not add any `uv` dependencies yet."
     * Indicate your level of familiarity with `uv` and ask it to walk you through its changes
-    * Use an available course-supported model or automatic selection. Compare suitability using your acceptance checks rather than a model-name leaderboard.
+    * Use a state of the art model like Claude Sonnet 4.5 or GPT 5.2
 
 !!! warning "Do not rebuild your container until your agent task completes"
     The agent _should_ modify your project's `./devcontainer/devcontainer.json` file. As soon as it does, before the task actually completes, VS Code will surface a pop-up asking you to rebuild the container. Ignore it! You will be able to see that the agent task is still working through completing its attempt.
 
 When the changes complete, it is your job to evaluate what was changed and understand the lines of code added to your project in the agent's first attempt.
 
-You should be able to explain what each material change does, why it is necessary, and how you have verified it. If you do not: it's a _golden_ opportunity to learn! Rather than filling your implementation session with unrelated learning context, you are encouraged to explore through web searches or a separate AI chat in the web browser.
+You don't need a _deep_ understanding of each change, but you should have a _general_ understanding of what each change does. If you do not: it's a _golden_ opportunity to learn! Rather than muddying the context of your agentic chat (and spending premium model requests...), you are encouraged to explore through web searches or a separate AI chat in the web browser.
 
 ### Verify it Works with Acceptance Tests
 
@@ -159,9 +167,3 @@ Great work! Now all that is left is to make your commit per Commit Requirement #
 * What command ensures my installed dependencies exactly match the project's pinned dependencies?
 * How do I add a new dependency to a `uv` project? How do I remove it?
 * How do I run commands so I’m guaranteed to they use the `uv` environment?
-
-## Agent task contract (proposed Spring 2027)
-
-Before delegation, write a three-to-five-line handoff: goal, relevant ADR, scope (files and permissions), non-goals, and observable acceptance checks. Keep the ADR and checks in the repository so a second agent or teammate has the same specification. Work in a branch or isolated worktree; inspect all changed files and rerun the Dev Container rebuild and smoke test yourself. Do not approve unexpected network, credential, system or deployment actions.
-
-See [Agent task contracts and repository context](../threads/tools/code-agent/agent-task-contracts.md).

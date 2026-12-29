@@ -1,6 +1,6 @@
 ---
 code: LS10
-title: "HTTP API Design and Typed AI Boundaries"
+title: "HTTP API Design and Typed Service Boundaries"
 date: 2027-02-12
 type: lesson
 threads: ["System / APIs", "System / Backend"]
@@ -15,8 +15,8 @@ links:
 ## In class (50 minutes)
 
 - 15 min: HTTP contracts, methods, status codes, idempotency and OpenAPI.
-- 10 min: contrast deterministic API calls with a model choosing typed tool arguments; distinguish schema validity from business validity.
-- 20 min: sketch a FastAPI endpoint with a Pydantic request and response, a fake model-dependent service, validation and a safe error path.
+- 10 min: distinguish type/schema validity from business validation and authorization, with optional model-tool arguments as an extension.
+- 20 min: sketch a FastAPI endpoint with a Pydantic request and response, a mockable service, validation and a safe error path.
 - 5 min: identify which checks belong in the service rather than in the prompt.
 
 Reference: [Designing and evaluating AI workflows](../threads/system/ai-workflows.md).

@@ -56,7 +56,7 @@ Software engineering is a fast-moving field that covers everything from ethics a
     * You will practice writing requirements, design documents, and creating wireframes.
     * You will practice working with user personas, stories, and epics.
 4. **Production System Design and Operation** 
-    * You will learn the main subsystems of a modern, production-ready application that integrates with databases and AI, including typed model/tool boundaries, evaluation, privacy, and operational constraints.
+    * You will learn the main subsystems of a modern, production-ready application that integrates with databases, including typed service boundaries, privacy, reliability, and operational constraints. For features that use a model, you will consider its verification and operational risks.
     * You will learn how system components communicate using APIs and protocols.
     * You will practice deploying a production-grade cloud system automatically, reasoning about its failure modes and operating it safely.
     * You will practice reasoning about cross-functional system concerns like scalability and reliability.

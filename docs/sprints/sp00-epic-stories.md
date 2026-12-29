@@ -18,7 +18,7 @@ authors: [Kris Jordan]
 
 Your team will collaborate to create an initial design document outlining the _epic_ of your feature. This task will guide your team through the planning of first Agile sprint and help you clearly define your project's scope, purpose, and value. Begin by creating a shared Google Doc for initial brainstorming and drafting. Ultimately, this document will be converted into a markdown file (`feature-design.md`) in your team's repository under the `docs` directory.
 
-For features, please see our [Call for Projects](./sp00-cfp.md) this Spring 2027. We are integrating AI functionality into the Learn with AI web application! All features must utilize the OpenAI LLM API in some way that adds intelligence to <learnwithai.unc.edu>.
+For features, see the [Call for Proposals](./sp00-cfp.md). We are extending CSXL with useful features for the campus community. LLM integration is optional, not a requirement.
 
 **Important Note on AI:**  
 Generative AI tools (e.g., ChatGPT, Bard) are strictly prohibited in crafting your design document. This exercise focuses on teamwork, critical thinking, communication, and a thorough understanding of the problem you aim to solve. Detection of generative AI writing in submissions risks a team score of 0% for this sprint.
@@ -64,13 +64,13 @@ Generative AI tools (e.g., ChatGPT, Bard) are strictly prohibited in crafting yo
 
 #### 5. Wireframes / Mockups / Sample Interactions
 - For your top 3 critical user stories, create clear wireframes illustrating each step of the story.
-    - If your feature involves content managed by instructors, Learn with AI staff, career services, etc., then one of your top stories should also include what the process looks like for this persona to add and edit this content.
+    - If your feature involves content managed by course staff, CSXL staff, students, etc., then one of your top stories should also include what the process looks like for this persona to add and edit this content.
 - Use Figma to produce mid-fidelity wireframes/prototypes to ensure consistency and a professional appearance. Export your Figma frames and add them to your epic design document.
 - Include a brief but clear explanation beneath each wireframe:
     - What interaction is happening?
     - What action(s) are users performing?
     - What is the outcome or expected result?
-- For interactions where there is natural language or integration with the large-language model, provide two to threee different samples of what the user might prompt with and a reasonable response to expect (either language or UI) from the system.
+- If your approved feature involves a natural-language or model interaction, provide two to threee different samples of what the user might prompt with and a reasonable response to expect (either language or UI) from the system.
 
 ---
 
@@ -88,6 +88,6 @@ Generative AI tools (e.g., ChatGPT, Bard) are strictly prohibited in crafting yo
     - Clearly demonstrate a thoughtful understanding of user needs, product vision, and realistic implementation.
     - Be neatly organized, professionally formatted, and submitted as a PDF.
 
-## Define success before the model call (proposed)
+## Define success before implementation (proposed)
 
-For your highest-priority AI-enabled story, provide a small set of realistic synthetic examples with expected behavior, including an ambiguous input, a failure or refusal case, and the user-visible fallback. Identify what the model may decide and what the application must validate deterministically. State what data is appropriate to send to a model; use only synthetic or explicitly authorized data in development and demonstrations. Design the feature around user value and a way to tell whether it improves the user's outcome, not just whether it produces plausible text.
+For your highest-priority user story, provide a small set of realistic synthetic examples and expected behavior, including an edge case, error or authorization failure, and the user-visible fallback. State how you will verify the acceptance criteria. If your feature includes an approved local model integration, distinguish what the model may decide from what the application must validate deterministically. Use only synthetic or explicitly authorized data in development and demonstrations. Design around user value, not merely generating plausible output.

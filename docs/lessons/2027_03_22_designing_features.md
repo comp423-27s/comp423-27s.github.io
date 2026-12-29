@@ -1,6 +1,6 @@
 ---
 code: LS22
-title: "Designing Features, AI Workflows, and Acceptance Evidence"
+title: "Designing CSXL Features and Acceptance Evidence"
 date: 2027-03-22
 type: lesson
 threads: ["Design", "System / APIs", "SDE / Testing"]
@@ -16,8 +16,8 @@ links:
 ## In class (50 minutes)
 
 - 10 min: user outcomes and narrow feature scope; inspect a reference workflow in the project.
-- 15 min: choose between a deterministic service, one model call, retrieval, or bounded tool use; draw data and trust boundaries.
-- 15 min: draft a user story and 3 synthetic evaluation examples before writing code, including failure behavior.
+- 15 min: trace a CSXL workflow and draw data and authorization boundaries; consider whether a deterministic service suffices (model use is optional).
+- 15 min: draft a user story and three synthetic acceptance cases before writing code, including failure behavior.
 - 10 min: discuss what should be built in Sprint 0 and what should remain a non-goal.
 
 Use the previously released project onboarding reading and [the AI workflow design guide](../threads/system/ai-workflows.md).
