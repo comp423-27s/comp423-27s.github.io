@@ -103,18 +103,26 @@ We do not recommend taking COMP423 if you are enrolled in 17 or more credit hour
 | Assessment | Weight |
 | --- | ---: |
 | Attendance and participation | 10% |
-| Individual coursework | 40% |
+| Preparation, Practice, and Understanding | 40% |
 | Class project — Simulator | 10% |
 | Team project — CSXL | 30% |
 | Final examination | 10% |
 
-### Individual coursework (40%)
+<span id="individual-coursework-40"></span>
 
-You earn an individual grade in this category. **You’ll complete some exercises in pairs.** Follow each exercise’s instructions and make sure both partners can explain the full solution.
+### Preparation, Practice, and Understanding (40%)
+
+Readings prepare you for class, exercises give you practice applying engineering concepts, and quizzes assess your understanding.
+
+**You’ll complete some exercises in pairs.** Follow each exercise’s instructions and make sure both partners can explain the full solution.
 
 Quizzes take about 20 minutes and ask you to apply what you learned from readings and exercises, including those you completed with a partner. **Most quizzes are individual.** Work on your own unless the quiz instructions explicitly allow collaboration.
 
-First, we drop the lowest scores in each category, **including zeros**.
+#### How your grade is calculated
+
+**Your grade is the lowest of three averages.** We calculate each average separately after dropping scores.
+
+**1. Drop the lowest scores.** Zeros are eligible for every drop.
 
 | Category | Scores dropped |
 | --- | --- |
@@ -122,7 +130,37 @@ First, we drop the lowest scores in each category, **including zeros**.
 | Autograded exercises (TK) | Lowest one |
 | Reading and exercise quizzes (QZ) | Lowest one |
 
-We then average the remaining percentage scores separately in each category. **Your individual coursework grade is the lowest of those three averages.** For example, if your averages after drops are 96% for readings, 92% for exercises, and 85% for quizzes, you earn 85% for individual coursework, or 34 of the 40 points toward your course grade.
+**2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R$ for readings, $E$ for exercises, and $Q$ for quizzes.
+
+$$
+\text{Average} = \frac{\text{Sum of retained scores}}{\text{Number of retained scores}}
+$$
+
+**3. Take the lowest average.** This is your grade $G$ for Preparation, Practice, and Understanding.
+
+$$
+G = \min(R, E, Q)
+$$
+
+**4. Apply the 40% weight.** This category contributes up to 40 points toward your overall course grade.
+
+$$
+\text{Course points} = 0.40 \times G
+$$
+
+#### Worked example
+
+Suppose your averages after drops are 96% for readings, 92% for exercises, and 85% for quizzes. Your quiz average is the lowest, so your grade for this category is **85%**.
+
+$$
+G = \min(96, 92, 85) = 85
+$$
+
+$$
+0.40 \times 85 = 34
+$$
+
+You earn **34 of the 40 possible course points**.
 
 University-approved absences are handled separately under UNC policy.
 
