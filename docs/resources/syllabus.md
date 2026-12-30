@@ -9,7 +9,7 @@ authors: [Kris Jordan]
 ---
 
 !!! warning "Spring 2027 draft"
-    Enrollment and submission links, the quiz schedule, and final exam and presentation times are provisional. The remaining unit quiz entries on the agenda are placeholders from the earlier plan. This syllabus replaces them with shorter reading and exercise quizzes. Do not use prior-term submission links.
+    Enrollment and submission links, the quiz schedule, and final exam and presentation times are provisional. Do not use prior-term submission links.
 
 
 # Course Syllabus
