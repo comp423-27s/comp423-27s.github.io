@@ -93,9 +93,11 @@
       const byDue = view === 'soon' || view === 'deadlines';
       const visible = rows.filter(views[view][1]);
       const field = byDue ? 'due' : 'date';
+      const sessionOrder = { quiz: -1, simulator: 1 };
       visible.sort((a, b) => {
         const compare = a.dataset[field].localeCompare(b.dataset[field]);
         return (view === 'past' ? -compare : compare) ||
+          (sessionOrder[a.dataset.session] || 0) - (sessionOrder[b.dataset.session] || 0) ||
           a.querySelector('strong').textContent.localeCompare(b.querySelector('strong').textContent);
       });
       body.replaceChildren();

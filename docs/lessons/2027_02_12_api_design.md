@@ -12,12 +12,15 @@ links:
 !!! note "Spring 2027 proposed lesson"
     This plan is provisional. Earlier slides and recordings, when provided, are archived background material.
 
-## In class (50 minutes)
+## API design (first 25 minutes)
 
-- 15 min: HTTP contracts, methods, status codes, idempotency and OpenAPI.
-- 10 min: distinguish type/schema validity from business validation and authorization, with optional model-tool arguments as an extension.
-- 20 min: sketch a FastAPI endpoint with a Pydantic request and response, a mockable service, validation and a safe error path.
-- 5 min: identify which checks belong in the service rather than in the prompt.
+- 5 min — Revisit [Wednesday’s HTTP contract](2027_02_10_class.md). Distinguish schema validation, business rules and authorization.
+- 15 min — Sketch a FastAPI endpoint with a Pydantic request and response, a mockable service and a safe error path.
+- 5 min — Explain which checks the service must enforce and how you would verify them.
+
+## Class simulator (last 25 minutes)
+
+Coordinate with classmates and share what you learned in the [class project](../resources/syllabus.md#class-project-simulator-10).
 
 Reference: [Designing and evaluating AI workflows](../threads/system/ai-workflows.md).
 

@@ -1,6 +1,6 @@
 ---
 code: LS14
-title: Testing with Dependency Injection
+title: API Implementation Lab, Part 2 (25 min) and Testing with Dependency Injection (25 min)
 date: 2027-02-22
 type: lesson
 threads: ["System / Backend", "SDE / Testing"]

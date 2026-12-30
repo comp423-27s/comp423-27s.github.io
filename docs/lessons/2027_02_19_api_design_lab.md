@@ -1,6 +1,6 @@
 ---
 code: LS13
-title: API Implementation Lab Day
+title: API Implementation Lab, Part 1 (25 min)
 date: 2027-02-19
 type: lesson
 threads: ["System / APIs", "System / Backend"]

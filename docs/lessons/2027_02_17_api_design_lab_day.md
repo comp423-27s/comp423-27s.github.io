@@ -1,6 +1,6 @@
 ---
 code: LS12
-title: API Design Lab Day 
+title: API Design Lab (full period)
 date: 2027-02-17
 type: lesson
 threads: ["System / APIs", "Design"]

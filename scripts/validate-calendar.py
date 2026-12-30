@@ -39,6 +39,15 @@ site = Path("site")
 html = (site / "index.html").read_text()
 rows = re.findall(r'<tr class="timeline-item-row"[^>]*>.*?</tr>', html, re.S)
 rendered = Counter(re.findall(r'class="timeline-item-row" data-date="([^"]+)"', html))
+# These in-class blocks share existing lessons and have no separate submissions.
+for kind, first, count_weeks in (("quiz", 13, 8), ("simulator", 15, 8)):
+    dates = [date(2027, 1, first) + timedelta(weeks=i) for i in range(count_weeks)]
+    if kind == "quiz":
+        dates.remove(date(2027, 2, 17))  # full API design lab
+    scheduled = re.findall(r'data-date="([^"]+)" data-session="' + kind + '"', html)
+    assert scheduled == list(map(str, dates)), (kind, scheduled)
+    assert set(dates) <= actual_meetings
+    expected_rows.update(scheduled)
 assert rendered == expected_rows, (expected_rows - rendered, rendered - expected_rows)
 assert "1209203" not in html, "Prior-term Gradescope link"
 count = 0
@@ -51,6 +60,8 @@ for row in rows:
         if path.is_dir():
             path = path / "index.html"
         assert path.is_file(), f"Broken agenda target: {href}"
+        if parsed.fragment and 'data-session=' in row:
+            assert f'id="{parsed.fragment}"' in path.read_text(), href
         count += 1
 print(f"{len(actual_meetings)} instructional dates; {len(rows)} agenda items; all {count} local agenda targets resolve")
 
