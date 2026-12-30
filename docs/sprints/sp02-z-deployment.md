@@ -1,8 +1,8 @@
 ---
 code: SP02
 title: Deployment Instructions
-date: 2027-04-19
-due: 2027-04-29
+date: 2027-04-12
+due: 2027-04-25
 type: sprint
 threads: ["System / Containers", "Teamwork"]
 authors: [Kris Jordan]

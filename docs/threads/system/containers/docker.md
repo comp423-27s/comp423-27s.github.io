@@ -1,14 +1,16 @@
 ---
 code: LS21
 type: lesson
-title: "Container Fundamentals"
-threads: ["System / Containers"]
+title: "Container Fundamentals and CSXL Feature Discovery"
+threads: ["System / Containers", "Design"]
 authors: [Kris Jordan]
 date: 2027-03-19
 due: 2027-03-22
 ---
 
 # Container Fundamentals with Docker
+
+On March 19, spend 30 minutes tracing how the CSXL development environment starts its services. Use the remaining 20 minutes to compare your stakeholder notes, choose a [feature](../../../sprints/sp00-cfp.md), and explain which two user stories are feasible. Use the container reading below to follow up by March 22.
 
 By this point in the course, you have already been using containers in very practical ways. In this lesson, we will explore what containerization is in more detail so that you have a more complete picture of this important engineering infrastructure.
 

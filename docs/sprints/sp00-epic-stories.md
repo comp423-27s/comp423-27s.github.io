@@ -1,8 +1,8 @@
 ---
 code: SP00
 title: Part 1 - An Epic Tale of Short Stories
-date: 2027-03-29
-due: 2027-04-01
+date: 2027-03-17
+due: 2027-03-29
 type: sprint
 threads: ["Design", "Teamwork"]
 authors: [Kris Jordan]
@@ -12,7 +12,9 @@ authors: [Kris Jordan]
     This material is carried forward from the prior offering and is subject to revision. Spring 2027 enrollment, submission links, instructions and policies will be confirmed before use. Do not submit work using prior-term links.
 
 
-# Sprint 0 - Week 0 - An Epic Tale of Short Stories
+# Sprint 0 — Stories and wireframes
+
+Bring a draft to the March 24 design review. Revise it with your teammates and submit it with the [technical specification](sp00-api-spec.md) by March 29.
 
 ## Agile Team Kickoff: Feature Design Document
 

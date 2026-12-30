@@ -1,8 +1,8 @@
 ---
 code: SP02
 title: Second Story End-to-End
-date: 2027-04-19
-due: 2027-04-29
+date: 2027-04-12
+due: 2027-04-25
 type: sprint
 threads: ["Design", "Teamwork", "SDE / Testing"]
 authors: [Kris Jordan]
@@ -56,7 +56,9 @@ Backend service and repository classes should be tested using Pytest. Backend co
 
 Stories merged in to `main` should be of usable, production quality.
 
-### Expectation 4. Running in Production on CloudApps' OKD Cluster
+### Expectation 4. Verify deployment in the approved staging environment
+
+Use the April 16 lab to integrate the second story and the April 21 lab to check regressions. Rehearse the release on April 23. The second story, documentation, and deployment evidence are due April 25.
 
 [Instructions for deployment can be found here](./sp02-z-deployment.md).
 

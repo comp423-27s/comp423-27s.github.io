@@ -2,9 +2,9 @@
 
 Source: public Spring 2026 course at commit 3c9988e, excluding local uncommitted changes and course administrative scripts. Dates are provisional. Official calendar: https://catalog.unc.edu/academic-calendar/ . MWF, Jan 6–Apr 26; MLK Jan 18; wellbeing Feb 8 and Mar 25; spring break after Mar 5 until Mar 15; spring holiday Mar 26; exams Apr 28–May 6. No verified course-specific final exam time yet.
 
-Old snow days restored as review/flex sessions. Earlier spring break moves ORM material to Mar 15–19; spring holiday moves design project kickoff to Mar 29. Old submission/roster details are not treated as current.
+Old snow days restored as review/flex sessions. The table records the original rollover, before revisions. The current CSXL schedule starts March 15 alongside ORM work and closes April 26. See docs/sprints/sp00-cfp.md for milestones. Old submission/roster details are not treated as current.
 
-| Source page | Prior date | Proposed date |
+| Source page | Prior date | Initial rollover date |
 |---|---|---|
 | docs/lessons/2026_01_07_fdoc.md | 2026-01-07 | 2027-01-06 |
 | docs/lessons/2026_01_09_adrs_llms.md | 2026-01-09 | 2027-01-08 |

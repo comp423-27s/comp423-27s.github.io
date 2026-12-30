@@ -1,13 +1,25 @@
 ---
 code: SP00
 title: Call for Proposals
-date: 2027-03-29
+date: 2027-03-17
 type: sprint
 threads: ["Design"]
 authors: [Kris Jordan]
 ---
 
 # Call for Proposals: CSXL
+
+## Six weeks in CSXL
+
+Form teams and explore the codebase on **March 15**. Start with a real user need and keep the scope small enough to test and revise both stories.
+
+| Sprint | Dates | Due by the end of the sprint |
+| --- | --- | --- |
+| 0 · Design | March 17–29 | [Stories and wireframes](sp00-epic-stories.md) and [technical specification](sp00-api-spec.md) in one design document |
+| 1 · Implementation | March 29–April 11 | [First story](sp01-one-story.md) working end to end, with evidence for the April 12 demo |
+| 2 · Delivery | April 12–25 | [Second story and handoff](sp02-second-story.md) with [deployment evidence](sp02-z-deployment.md) |
+
+**April 26** is for project closeout, reflection, and final exam preparation. The [final presentation and exam](../resources/syllabus.md#grading-criteria) will be scheduled separately.
 
 !!! note "Spring 2027 planning draft"
     This semester's team project returns to [CSXL](https://csxl.unc.edu/), the Computer Science Experience Labs web application. The feature inventory, starter revision, team and submission details will be announced. AI use during development is distinct from AI in the product; LLM API calls are not required. If an approved feature benefits from an LLM, the course may provide a locally hosted model, subject to final decisions about access and infrastructure.

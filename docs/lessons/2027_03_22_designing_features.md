@@ -1,23 +1,21 @@
 ---
 code: LS22
-title: "Designing CSXL Features and Acceptance Evidence"
+title: "CSXL Stories, Wireframes, and Acceptance Criteria"
 date: 2027-03-22
 type: lesson
 threads: ["Design", "System / APIs", "SDE / Testing"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1_7vv-ig5lhASO7z3LTUE-_5_MTCyKW2g8xliuNO8Vrk/edit?usp=sharing
+    - 2026 slides (feature design): https://docs.google.com/presentation/d/1_7vv-ig5lhASO7z3LTUE-_5_MTCyKW2g8xliuNO8Vrk/edit?usp=sharing
     - 2026 recording: https://youtube.com/live/CJ_uDml_uKE
+    - 2026 slides (wireframes): https://docs.google.com/presentation/d/1z39tHCXoyAYVgxy23miWqBg5MQ4ZZjxY5ubD995rKcw/edit?usp=sharing
 ---
-
-!!! note "Spring 2027 proposed lesson"
-    This plan is provisional. Earlier slides and recordings, when provided, are archived background material.
 
 ## In class (50 minutes)
 
-- 10 min: user outcomes and narrow feature scope; inspect a reference workflow in the project.
-- 15 min: trace a CSXL workflow and draw data and authorization boundaries; consider whether a deterministic service suffices (model use is optional).
-- 15 min: draft a user story and three synthetic acceptance cases before writing code, including failure behavior.
-- 10 min: discuss what should be built in Sprint 0 and what should remain a non-goal.
+- 10 min — Explain the user need, define the epic, and select two small stories. State what you are leaving out.
+- 15 min — Sketch the primary flow, including slow responses and a denied request.
+- 15 min — Trace the interface, API, and data changes. Identify the authorization boundary and one invariant.
+- 10 min — Write three synthetic acceptance cases with expected results, including a failure. Exchange one with another team.
 
-Use the previously released project onboarding reading and [the AI workflow design guide](../threads/system/ai-workflows.md).
+Bring your [stories and wireframes](../sprints/sp00-epic-stories.md) and draft [technical specification](../sprints/sp00-api-spec.md) on March 24.

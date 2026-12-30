@@ -9,7 +9,7 @@ authors: [Kris Jordan]
 ---
 
 !!! warning "Spring 2027 draft"
-    Enrollment and submission links, the quiz schedule, and final exam and presentation times are provisional. The agenda still lists four unit quizzes from the earlier plan. This syllabus replaces them with shorter reading and exercise quizzes. Do not use prior-term submission links.
+    Enrollment and submission links, the quiz schedule, and final exam and presentation times are provisional. The remaining unit quiz entries on the agenda are placeholders from the earlier plan. This syllabus replaces them with shorter reading and exercise quizzes. Do not use prior-term submission links.
 
 
 # Course Syllabus
@@ -128,6 +128,8 @@ University-approved absences are handled separately under UNC policy.
 The entire class works toward shared objectives in a logistics simulation. Everyone receives the same project score based on the class's collective performance against those objectives. Share discoveries, coordinate decisions across groups, and help classmates resolve problems.
 
 ### Team project — CSXL (30%)
+
+The [six-week project](../sprints/sp00-cfp.md#six-weeks-in-csxl) begins with team formation on March 15 and closes on April 26. Sprint 0 is due March 29, Sprint 1 on April 11, and Sprint 2 on April 25.
 
 Your team will design, implement, test, and demonstrate features in the [CSXL application](https://csxl.unc.edu/). The weights below are percentages of your overall course grade.
 

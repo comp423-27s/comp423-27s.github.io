@@ -1,8 +1,8 @@
 ---
 code: SP01
 title: One Story End-to-End
-date: 2027-04-08
-due: 2027-04-18
+date: 2027-03-29
+due: 2027-04-11
 type: sprint
 threads: ["Design", "Teamwork", "SDE / Code Review"]
 authors: [Kris Jordan]
@@ -111,7 +111,7 @@ Toward the end of project management expectation #1, Maintain your Project Board
 3. All cards beyond Ready are assigned to one or more specific team members
 4. All cards beyond Ready are linked to a Github Issue
 
-We will discuss project boards on Friday 4/10.
+Set up your project board at the March 29 kickoff. Bring your first working version to the April 2 lab and verify it in the April 9 lab. The story is due April 11, before the April 12 demo.
 
 ## Acceptance evidence (proposed)
 

@@ -8,6 +8,8 @@ hide:
 
 [Explore the six course threads](resources/syllabus.md#course-objectives) and how they develop your **engineering judgment**.
 
+[CSXL project schedule](sprints/sp00-cfp.md#six-weeks-in-csxl) · March 15–April 26
+
 !!! note "Spring 2027 planning calendar"
     Provisional Spring 2027 plan (MWF, Jan 6–Apr 26). Topics and deadlines may change. 2026 slides/recordings are reference material; current submission links and final presentations/exam timing are TBD during Apr 28–May 6. [UNC academic calendar](https://catalog.unc.edu/academic-calendar/).
 
