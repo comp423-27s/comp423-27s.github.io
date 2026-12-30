@@ -1,0 +1,49 @@
+# Keys are stable agenda tags. Their lowercase forms are the existing thread URLs.
+Career:
+  name: Professional Practice
+  question: What am I responsible for?
+  skills:
+    Professional responsibility: Apply professional ethics to a decision, identify who could be affected, and explain what you are accountable for.
+    Independent learning: Use documentation and small experiments to evaluate unfamiliar tools and check your assumptions.
+    Reflective practice: Compare your expectations with what happened, identify a mistake or gap, and choose a habit to improve as you pursue your career goals.
+  example: A bug exposes the names of students on the waitlist. Who needs to know, and how can you report the problem without sharing private records?
+Teamwork:
+  name: Collaboration
+  question: How do we work effectively together?
+  skills:
+    Technical communication: Explain a technical decision and its tradeoffs aloud and in writing, adapting your explanation to your audience.
+    Feedback and revision: Give specific, constructive feedback. Explain what you changed after a review, what you kept, and why.
+    Team coordination: Agree on responsibilities, estimate work, communicate progress, manage dependencies, and resolve disagreements.
+  example: Two teammates disagree about what happens when a booking fails. Agree on the behavior, write it down, and ask a teammate to review it.
+Design:
+  name: Design Process
+  question: Are we solving the right problem?
+  skills:
+    Problem framing: Investigate what people need and distinguish their problem from a proposed solution.
+    Conceptual decomposition: Break a problem into concepts. Describe each concept's responsibilities, state, operations, and invariants.
+    Design evaluation: Compare alternatives, write testable acceptance criteria, and use stories, wireframes, and feedback from users to evaluate a design.
+  example: Students ask for a waitlist. What do they need when a workshop fills up? Compare a queue with a notification that a seat has opened.
+System:
+  name: System Design and Operation
+  question: How should this system behave and be structured?
+  skills:
+    Architectural design: Trace requests through the interface, API, service, and data layers. Justify where responsibilities, authorization checks, and dependencies belong.
+    Data integrity: Model relational data and explain how transaction guarantees (ACID) help preserve invariants during failures and concurrent updates.
+    Secure and reliable operation: Deploy and monitor software. Plan for privacy, load, failures, and recovery, including the risks of any external services or models you use.
+  example: Two students request the last seat at the same time. What must remain true, and where will the system enforce it?
+SDE:
+  name: Software Engineering Skills
+  question: How do we know our implementation is correct?
+  skills:
+    Implementation and maintenance: Read, modify, refactor, and extend an existing codebase with teammates while preserving its intended behavior.
+    Verification: Derive tests from requirements, establish expected results independently, and show that your checks catch incorrect behavior.
+    Debugging: Form hypotheses, isolate a defect across layers, explain its cause, and verify the fix with a regression test.
+  example: A workshop has one seat left. Write a test that exposes double booking, trace the failure, and show that your fix prevents it.
+Tools:
+  name: Tool Bench
+  question: What should we automate, delegate, or do ourselves?
+  skills:
+    Reproducible environments: Use version control, dependency management, and containers to reproduce a working development environment from a fresh checkout.
+    Automation: Automate static analysis, testing, integration, and delivery. Explain what the checks establish and what they miss.
+    Agentic delegation: Give a coding agent a bounded task and relevant context, review its changes, and independently verify the result.
+  example: Ask a coding agent to build a test fixture for the last seat. What should the agent be allowed to change, and how will you verify its work in a fresh environment?

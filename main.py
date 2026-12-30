@@ -52,6 +52,9 @@ def define_env(env: Any) -> None:
     """
 
     env.variables["today"] = datetime.date.today()
+    # Keep thread names and learning outcomes consistent across agenda and course pages.
+    course_threads = yaml.safe_load(Path(__file__).with_name("competencies.yml").read_text(encoding="utf-8"))
+    env.variables["course_threads"] = course_threads
 
     @env.macro
     def get_recent_and_upcoming(limit: int = 0) -> list[RecentItem]:
@@ -298,8 +301,9 @@ def define_env(env: Any) -> None:
             # CSS class comes from the first part (e.g. "SDE")
             css_slug = _slugify_thread(parts[0])
             
-            # Display text comes from the last part (e.g. "ADR")
-            display_text = parts[-1]
+            # Use full thread names for parent tags and short labels for subtopics.
+            parent = course_threads.get(parts[0], {}).get("name", parts[0])
+            display_text = parent if len(parts) == 1 else parts[-1]
             
             # URL path comes from joining all parts slugified
             # e.g. "SDE / ADR" -> "threads/sde/adr/"
@@ -311,6 +315,8 @@ def define_env(env: Any) -> None:
                 + escape(url_path)
                 + Markup('" class="thread-pill thread-pill--')
                 + escape(css_slug)
+                + Markup('" title="')
+                + escape(" / ".join([parent, *parts[1:]]))
                 + Markup('">')
                 + escape(display_text)
                 + Markup("</a>")

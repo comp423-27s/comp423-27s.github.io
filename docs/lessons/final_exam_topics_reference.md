@@ -16,7 +16,7 @@ links:
 
 # Final Exam Topics
 
-## Career and Professional Life
+## Professional Practice
 
 * **Professional Ethics in Software Engineering** — Engineers regularly face decisions with ethical weight (privacy, bias, security, attribution); applying a principled framework (e.g., ACM Code of Ethics) and not outsourcing moral judgment to tools or managers is a career-long obligation.
 * **The Changing Entry-Level SWE Landscape** — AI coding assistants are raising the baseline productivity expectation for new engineers; the competitive advantage shifts toward engineers who can architect systems, reason about tradeoffs, review AI-generated code critically, and communicate clearly with both technical and non-technical stakeholders.
@@ -52,7 +52,7 @@ links:
 * **Testing with Dependency Injection** — In unit tests, inject test doubles directly; in end-to-end tests that go through the DI framework (e.g., FastAPI's `TestClient` uses `dependency_overrides`) to swap out real dependencies — because the framework, not your test code, calls the route handler.
 * **Patching at the Right Location** — When mocking, patch the name *where it is used*, not where it is defined; patching the wrong location leaves the real implementation in place and produces misleading test results.
 
-## System Design
+## System Design and Operation
 
 ### Application Architecture
 
@@ -87,13 +87,13 @@ links:
 * **Container Orchestration at a High Level (Kubernetes)** — Kubernetes (and platforms like OKD) schedule and manage containers across a cluster, handle restarts, scaling, and networking; knowing that this layer exists and what problem it solves is essential context for any engineer deploying to the cloud.
 * **Deployment as Part of the Feature** — A feature is not done when the code passes tests locally; it is done when it is running in production, which requires understanding deployment pipelines, environment parity, and the path from a commit to a live system.
 
-## Teamwork
+## Collaboration
 
 * **Agile Sprint Cadence** — Many leading companies prioritize shipping software in short, time-boxed iterations (sprints); each sprint produces working software, surfaces surprises early, and keeps stakeholders informed with something tangible rather than a status update.
 * **Code Review as a Team Practice** — Code review (per Google Engineering Practices) is not gatekeeping — it is the primary mechanism for spreading knowledge, catching bugs before they ship, maintaining consistent standards, and building collective ownership of the codebase.
 * **Pair Programming as a Quality Practice** — Pairing (driver/navigator, ping-pong, strong-style) produces continuous code review, shared ownership, and faster onboarding — not just faster typing.
 
-## Tool Bench for Individual Contributors
+## Tool Bench
 
 ### Source Control
 

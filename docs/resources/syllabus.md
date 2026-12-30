@@ -35,47 +35,17 @@ Prerequisite courses: C or better in both COMP301 and COMP211.
 
 ## Course Objectives
 
-The goal of this course is to prepare you for technical leadership by focusing on how teams design, build, and deliver software for people.
+{% set thread_path = "../threads" %}
+{% include "_includes/thread_overview.html" %}
 
-Software engineering is a fast-moving field that covers everything from ethics and communication to code and tools. The course is organized around six threads:
+By the end of the semester, you should be able to demonstrate these 18 competencies in your individual work and your contributions to a team.
 
-1. **Career and Professional Life**
-    * You will learn the software engineering code of ethics and how to make and justify decisions ethically.
-    * You will practice teaching yourself by evaluating tools, reading documentation, using AI assistants, and experimenting.
-    * You will learn about common professional roles and career paths in software development.
-    * You will reflect on your goals and practice habits to help you achieve them.
-    * You will build a portfolio-grade project with a team to show to future employers.
-2. **Collaboration**
-    * You will explain technical decisions aloud and in writing, give specific feedback, and explain how you revised your work in response.
-    * You will practice using professional collaboration workflows.
-    * You will practice using tools designed to help teams build software.
-    * You will practice working on a shared codebase with a small team.
-3. **Design Process**
-    * You will practice solving engineering challenges through a design lens.
-    * You will turn a user need into testable requirements, decompose the problem, and justify tradeoffs between alternative designs.
-    * You will practice writing requirements, design documents, and creating wireframes.
-    * You will practice working with user personas, stories, and epics.
-4. **Production System Design and Operation** 
-    * You will learn the main subsystems of a modern, production-ready application that integrates with databases, including typed service boundaries, privacy, reliability, and operational constraints. For features that use a model, you will consider its verification and operational risks.
-    * You will trace a request through the user interface, API, service, and data layers and explain where authorization and business rules belong.
-    * You will model relational data, identify invariants, and explain how transactions and their ACID properties help preserve those invariants under failure or concurrent requests.
-    * You will practice deploying a production-grade cloud system automatically, reasoning about its failure modes and operating it safely.
-    * You will practice reasoning about cross-functional system concerns like scalability and reliability.
-5. **Software Engineering Skills** 
-    * You will practice building software that meets design requirements.
-    * You will practice making and documenting architectural decisions.
-    * You will define acceptance checks, use automated tests, continuous integration, and static analysis, and show that your checks catch an incorrect implementation.
-    * You will diagnose failures across layers and verify fixes with regression tests.
-    * You will practice code reviews and pair programming.
-    * You will practice contributing to a large, existing codebase.
-6. **Tool Bench**
-    * You will learn to use fundamental tools such as source code management, dependency managers, test harnesses, and linters.
-    * You will learn to responsibly delegate bounded work to coding agents, supply repository context and instructions, review changes, and independently verify their results.
-    * You will practice setting up a professional development environment.
-    * You will practice evaluating and choosing the right tools for a job.
+{% for key, thread in course_threads.items() %}
+### {{ thread.name }}
 
-These threads will be woven together throughout the semester. We will label activities by thread to help you see how they fit into the big picture.
+{% include "_includes/competencies.html" %}
 
+{% endfor %}
 ## Textbooks and Resources
 
 ### Required AI coding subscription

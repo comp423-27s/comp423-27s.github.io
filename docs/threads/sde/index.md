@@ -1,9 +1,11 @@
-# Software Engineering Skills
+{% set thread_name = "SDE" %}
+{% include "_includes/thread_intro.html" %}
 
-This thread moves beyond "just making it work." You will verify software meets business requirements, practice conducting professional code reviews, and documenting technical choices using Architecture Decision Records (ADRs). 
-
-These skills are what separate a "coder" from an "engineer." By learning how to verify quality and communicate your work with appropriate documentation, you help teams maintain a healthy codebase.
+## Topics
 
 * [Acceptance Testing](testing/index.md)
-* [Architecture Design Records](adr/index.md)
+* [Architecture Decision Records](adr/index.md)
 * [Code Review](code-review/index.md)
+
+{% set css_class = get_thread_css_class(thread_name) %}
+{% include "_includes/thread_table.html" %}

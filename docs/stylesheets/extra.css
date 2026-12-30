@@ -43,7 +43,8 @@
   font-weight: 600;
   line-height: 1.2;
   vertical-align: middle;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
   background-color: var(
     --thread-pill-bg,
     color-mix(in srgb, var(--md-default-fg-color) 10%, transparent)

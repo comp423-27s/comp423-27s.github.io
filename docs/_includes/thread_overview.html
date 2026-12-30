@@ -1,0 +1,9 @@
+The central goal of COMP 423 is to develop your **engineering judgment**. You will learn to make, communicate, carry out, and evaluate consequential decisions about software systems with others.
+
+Each of the six threads asks a question you will revisit throughout the semester. Select a thread to see its competencies and related coursework.
+
+| Thread | Guiding question |
+| --- | --- |
+{% for key, thread in course_threads.items() -%}
+| [{{ thread.name }}]({{ thread_path }}/{{ key|lower }}/index.md) | {{ thread.question }} |
+{% endfor %}

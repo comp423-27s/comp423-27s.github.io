@@ -3,7 +3,7 @@ code: LS20
 title: Entity Relationships in an ORM
 date: 2027-03-17
 type: lesson
-threads: ["Course"]
+threads: ["System / RDBMS"]
 authors: [Kris Jordan]
 url: tbd
 links:

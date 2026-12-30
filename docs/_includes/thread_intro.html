@@ -1,0 +1,14 @@
+{% set thread = course_threads[thread_name] %}
+# {{ thread.name }}
+
+**{{ thread.question }}**
+
+## What you’ll practice
+
+{% include "_includes/competencies.html" %}
+
+## Engineering judgment in practice
+
+Imagine CSXL is adding workshop reservations. {{ thread.example }}
+
+[Explore all six course threads](../../resources/syllabus.md#course-objectives)

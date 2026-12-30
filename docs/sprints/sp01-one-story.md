@@ -4,7 +4,7 @@ title: One Story End-to-End
 date: 2027-04-08
 due: 2027-04-18
 type: sprint
-threads: ["Design"]
+threads: ["Design", "Teamwork", "SDE / Code Review"]
 authors: [Kris Jordan]
 ---
 

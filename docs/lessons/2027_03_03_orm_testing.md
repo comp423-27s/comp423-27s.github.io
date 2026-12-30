@@ -3,7 +3,7 @@ code: LS17
 title: Testing with an ORM
 date: 2027-03-03
 type: lesson
-threads: ["Course"]
+threads: ["System / RDBMS", "SDE / Testing"]
 authors: [Kris Jordan]
 url: tbd
 links:
