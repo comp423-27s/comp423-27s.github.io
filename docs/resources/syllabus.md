@@ -130,7 +130,7 @@ Quizzes take about 20 minutes and ask you to apply what you learned from reading
 | Autograded tasks (TK) | Lowest one |
 | Reading and task quizzes (QZ) | Lowest one |
 
-**2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R_{\mathrm{avg}}$ for readings, $E_{\mathrm{avg}}$ for tasks, and $Q_{\mathrm{avg}}$ for quizzes.
+**2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R_{\mathrm{avg}}$ for readings, $T_{\mathrm{avg}}$ for tasks, and $Q_{\mathrm{avg}}$ for quizzes.
 
 $$
 \text{Average} = \frac{\text{Sum of retained scores}}{\text{Number of retained scores}}
@@ -139,7 +139,7 @@ $$
 **3. Take the lowest average.** This is your grade $G$ for Preparation, Practice, and Understanding.
 
 $$
-G = \min(R_{\mathrm{avg}}, E_{\mathrm{avg}}, Q_{\mathrm{avg}})
+G = \min(R_{\mathrm{avg}}, T_{\mathrm{avg}}, Q_{\mathrm{avg}})
 $$
 
 **4. Apply the 40% weight.** This category contributes up to 40 points toward your overall course grade.
