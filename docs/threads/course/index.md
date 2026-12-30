@@ -9,7 +9,7 @@
 
 ## Study guides
 
-Use these optional guides to review readings and exercises at your own pace.
+Use these optional guides to review readings and tasks at your own pace.
 
 * [Development environments, Git, and design decisions](../../lessons/2027_01_20_quiz_0.md)
 * [Quality tools and automated testing](../../lessons/2027_02_10_qz01.md)

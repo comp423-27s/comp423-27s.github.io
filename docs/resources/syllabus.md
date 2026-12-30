@@ -112,11 +112,11 @@ We do not recommend taking COMP423 if you are enrolled in 17 or more credit hour
 
 ### Preparation, Practice, and Understanding (40%)
 
-Readings prepare you for class, exercises give you practice applying engineering concepts, and quizzes assess your understanding.
+Readings prepare you for class, tasks give you practice applying engineering concepts, and quizzes assess your understanding.
 
-**You’ll complete some exercises in pairs.** Follow each exercise’s instructions and make sure both partners can explain the full solution.
+**You’ll complete some tasks in pairs.** Follow each task’s instructions and make sure both partners can explain the full solution.
 
-Quizzes take about 20 minutes and ask you to apply what you learned from readings and exercises, including those you completed with a partner. **Most quizzes are individual.** Work on your own unless the quiz instructions explicitly allow collaboration.
+Quizzes take about 20 minutes and ask you to apply what you learned from readings and tasks, including those you completed with a partner. **Most quizzes are individual.** Work on your own unless the quiz instructions explicitly allow collaboration.
 
 #### How your grade is calculated
 
@@ -127,10 +127,10 @@ Quizzes take about 20 minutes and ask you to apply what you learned from reading
 | Category | Scores dropped |
 | --- | --- |
 | Readings (RD) | Lowest two |
-| Autograded exercises (TK) | Lowest one |
-| Reading and exercise quizzes (QZ) | Lowest one |
+| Autograded tasks (TK) | Lowest one |
+| Reading and task quizzes (QZ) | Lowest one |
 
-**2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R$ for readings, $E$ for exercises, and $Q$ for quizzes.
+**2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R_{\mathrm{avg}}$ for readings, $E_{\mathrm{avg}}$ for tasks, and $Q_{\mathrm{avg}}$ for quizzes.
 
 $$
 \text{Average} = \frac{\text{Sum of retained scores}}{\text{Number of retained scores}}
@@ -139,7 +139,7 @@ $$
 **3. Take the lowest average.** This is your grade $G$ for Preparation, Practice, and Understanding.
 
 $$
-G = \min(R, E, Q)
+G = \min(R_{\mathrm{avg}}, E_{\mathrm{avg}}, Q_{\mathrm{avg}})
 $$
 
 **4. Apply the 40% weight.** This category contributes up to 40 points toward your overall course grade.
@@ -150,7 +150,7 @@ $$
 
 #### Worked example
 
-Suppose your averages after drops are 96% for readings, 92% for exercises, and 85% for quizzes. Your quiz average is the lowest, so your grade for this category is **85%**.
+Suppose your averages after drops are 96% for readings, 92% for tasks, and 85% for quizzes. Your quiz average is the lowest, so your grade for this category is **85%**.
 
 $$
 G = \min(96, 92, 85) = 85
@@ -197,7 +197,7 @@ The cumulative individual exam asks you to apply course concepts, analyze unfami
 
 ### Attendance and participation (10%)
 
-Participate in classroom exercises, technical discussions, and peer feedback. We follow UNC's official [Attendance, Grading, and Examination](https://catalog.unc.edu/policies-procedures/attendance-grading-examination/) policies.
+Participate in classroom activities, technical discussions, and peer feedback. We follow UNC's official [Attendance, Grading, and Examination](https://catalog.unc.edu/policies-procedures/attendance-grading-examination/) policies.
 
 You can miss up to four (4) classes without penalty or needing approval. After four absences, further missed classes will lower your participation grade unless they are university-approved.
 
