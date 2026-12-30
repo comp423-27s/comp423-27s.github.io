@@ -1,6 +1,6 @@
 ---
 code: LS07
-title: "Mocking, Patching, and Fixtures"
+title: "Fixtures, Patching, and CSXL Setup"
 date: 2027-01-29
 type: lesson
 threads: ["SDE / Testing"]
@@ -13,5 +13,5 @@ links:
 ## Before the simulator (25 minutes)
 
 - 10 min — Trace where Python looks up a dependency. Predict the effect of patching the wrong name.
-- 10 min — Isolate storage with a fixture. Run the tests in a different order and check for shared state.
-- 5 min — Demonstrate a false positive and repair the check.
+- 5 min — Isolate storage with a fixture. Run the tests in a different order and check for shared state.
+- 10 min — Start [RD27](../threads/teamwork/rd_code.md) together. Confirm the local configuration, begin the container build and identify who needs setup help. Complete the browser and test checks by February 2.

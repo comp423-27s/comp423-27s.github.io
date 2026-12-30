@@ -11,7 +11,7 @@ authors: [Kris Jordan]
 
 ## Six weeks in CSXL
 
-Form teams and [run CSXL locally](../threads/teamwork/rd_code.md) on **March 15**. On March 17, practice [changing and reviewing an Angular feature](../lessons/2027_03_17_relationships.md) before designing your own. Start with a real user need and keep the scope small enough to test and revise both stories.
+Form teams on **March 15**. Use your earlier [CSXL practice](../threads/teamwork/rd_code.md) to explore a fresh team checkout. On March 17, [interview users and investigate the current workflow](../lessons/2027_03_17_relationships.md). Start with a real user need and keep the scope small enough to test and revise both stories.
 
 | Sprint | Dates | Due by the end of the sprint |
 | --- | --- | --- |

@@ -165,7 +165,7 @@ Everyone earns the same simulator score based on how well the class meets its sh
 
 ### Team project — CSXL (30%)
 
-The [six-week project](../sprints/sp00-cfp.md#six-weeks-in-csxl) begins with team formation on March 15 and closes on April 26. Sprint 0 is due March 29, Sprint 1 on April 11, and Sprint 2 on April 25.
+You’ll first explore CSXL in January and practice on a course-only short-link feature in TK06 and TK07. The [six-week project](../sprints/sp00-cfp.md#six-weeks-in-csxl) begins with team formation on March 15 and closes on April 26. Sprint 0 is due March 29, Sprint 1 on April 11, and Sprint 2 on April 25.
 
 Your team will design, implement, test, and demonstrate features in the [CSXL application](https://csxl.unc.edu/). The weights below are percentages of your overall course grade.
 

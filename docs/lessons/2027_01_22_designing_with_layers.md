@@ -12,6 +12,6 @@ links:
 
 ## Before the simulator (25 minutes)
 
-- 10 min — Trace a short link through the HTTP interface, service and storage layers. Identify which decisions belong in each layer.
+- 10 min — Trace one CSXL event from the [Angular template](https://github.com/unc-csxl/csxl.unc.edu/blob/c71f4488ef5a220c7a141c9f34871a4ab5bf0881/frontend/src/app/event/event-details/event-details.component.html) through its client, API and service to the database. Compare the same boundaries for short links. No installation needed.
 - 10 min — Substitute an in-memory store. Predict what changes and which tests should still pass.
 - 5 min — Explain the cost of one additional abstraction and when you would remove it.

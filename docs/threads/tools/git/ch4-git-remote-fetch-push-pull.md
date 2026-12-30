@@ -18,6 +18,8 @@ When revising, identify purpose, required sections, optional references, estimat
 ??? note "Why you're reading this"
     When you and a partner change the same project, your local history may lag behind theirs. How would you inspect their work and decide what to merge before pushing yours?
 
+**Reading focus** · Distinguish fetch, merge, pull and push. Explain how you would inspect a teammate’s changes before integrating them. Use setup and troubleshooting examples as reference.
+
 In today's software development world, writing code is rarely a solo endeavor. Whether you're contributing to open source projects, working on a team assignment, or collaborating with others across the globe, you'll need to share your code and coordinate with other developers. This is where Git's collaboration features become essential - they're the foundation of modern software development practices.
 
 This tutorial will help you master the core concepts and commands needed for effective collaboration using Git. By the end, you will:

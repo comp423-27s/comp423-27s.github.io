@@ -11,64 +11,9 @@ Spring 2027 instructor revision notes (not part of the student-facing writeup):
 - Refresh the model-specific UI and outdated paid-plan wording once the free student entitlement and supported harness have been verified. Offer a supplied diff if AI access is delayed.
 -->
 
-!!! warning "Spring 2027 draft"
-    This material is carried forward from the prior offering and is subject to revision. Spring 2027 enrollment, submission links, instructions and policies will be confirmed before use. Do not submit work using prior-term links.
+# TK01–02 · Implementation and submission
 
-
-## Implement the decision
-
-This is the second part of [TK01–02](tk01_write_adr.md). Submit both parts together on **January 14**.
-
-### Prelude
-
-In the alternate timeline, you previously drafted an ADR to Synercast.io. Chad selected you for the job!
-
-> Subject: Welcome + First Engineering Task
-> 
-> Internal Memo: Welcome to SynerCast.ai!!!
-> 
-> From: Chadwick P. Ledger, CEO (HBS)
->
-> To: Engineering (You)
->
-> Subject: Welcome + First Engineering Task
-> 
-> Hi and welcome!!!
-> 
-> First off, congratulations on joining SynerCast.ai, one of the most exciting and futuristic companies in the software space right now. Our leadership team is made up almost entirely of Harvard Business School graduates, which means we think very strategically and also very big picture.
-> 
-> Earlier this year, we made the bold decision to offshore engineering to the cloud. The idea was simple: if AI can write code faster than people, why slow things down with engineers? This freed us up to focus on what really matters—vision, alignment, and pitch decks.
-> 
-> Honestly, for a while, it was going great.
-> 
-> Recently, though, we’ve noticed a few small things:
-> 
-> * The app only runs on my laptop.
-> * Sometimes it runs, but the weather is for a different state.
-> * Fixing one bug often creates a different bug, which we assume is just how software works now.
-> * Nobody is totally sure which files are "the real ones."
-> 
-> So anyway, welcome! You are now the Engineering Department.
-> 
-> To keep things simple, we are starting small. Your first task is to help us "professionalize" how we manage dependencies.
-> 
-> Right now, installing the project is kind of vibes-based.
-> 
-> We would like you to:
-> 
-> * Decide on a proper Python package manager for the project.
-> * Use the short Architecture Decision Record (ADR) you wrote in your application explaining that choice.
-> * Implement the ADR you wrote yourself, by offshoring whatever you need to the cloud.
-> 
-> We’ve been told by several very confident people on the internet that all the coolest new companies in Silicon Valley are using something called **"uv"**, so that is probably the right answer. That said, we still need something written down that explains *why* we’re doing it this way, in case an investor asks.
-> 
-> You do not need to add features or redesign anything. We just want something we can point to and say, "Yes, we have an engineering process now."
-> 
-> If you could commit that ADR and make sure it says we chose **uv**, that would be perfect.
-> 
-> Thanks,
-> Chad
-> CEO, SynerCast.ai
+Start with [your decision](tk01_write_adr.md). Both parts use one repository and one submission.
 
 ## Getting Started
 

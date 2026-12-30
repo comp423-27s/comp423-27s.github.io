@@ -13,6 +13,8 @@ authors: [Kris Jordan]
 ??? note "Why you're reading this"
     Your team will need to reproduce a change even after the original author has moved on. What can you recover from a Git repository that you might lose in a shared folder?
 
+**Reading focus** · Focus on the difference between Git, a repository and GitHub. The history and installation walkthrough are reference material.
+
 Imagine you're working on a group project, writing code with your friends or classmates. Things start small and simple, but as the project grows, chaos sneaks in. Who has the latest version of the code? What if two people edit the same file? What if you need to undo something from last week?
 
 ## Source Code Management (SCM)

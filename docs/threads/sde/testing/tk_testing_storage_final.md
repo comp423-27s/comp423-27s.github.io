@@ -16,7 +16,7 @@ authors: [Kris Jordan]
 
 This assignment is focused on implementing the storage layer for a URL shortener. You will be completing the implementation of and fully unit and integration testing two classes: `JSONFileIO` (low-level JSON file persistence) and `LinkStore` (logic for storing links).
 
-In future weeks, we will implement the FastAPI routes and service layers. They are not our concern right now. Our goal is to ensure data can be saved to and retrieved from a JSON file reliably.
+In TK06, you will use a common CSXL starter with a temporary store. Compare that store with this one. Your TK05 files do not move into CSXL. Our goal is to ensure data can be saved to and retrieved from a JSON file reliably.
 
 ## Learning Objectives
 
@@ -46,7 +46,7 @@ Done well, TDD helps ensure your tests prove real functionality and gives you a 
 
 ## Project Setup
 
-This project begins from a new repository, setup very similar to where yours left off in TK04.
+Start in a separate repository with the same kinds of quality checks you used in TK04.
 
 You can begin the task by accepting the following GitHub Classroom assignment: Spring 2027 Classroom link TBD
 

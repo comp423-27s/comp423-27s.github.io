@@ -1,6 +1,6 @@
 ---
 code: TK04
-title: Professionalizing the Developer Environment
+title: "Can You Trust Your Quality Checks?"
 date: 2027-01-20
 due: 2027-01-28
 type: task
@@ -16,151 +16,39 @@ Spring 2027 instructor revision notes (not part of the student-facing writeup):
 - Present isolated task branches and review as an extension of the existing git and verification workflow, not a new grade category.
 -->
 
-!!! warning "Spring 2027 draft"
-    This material is carried forward from the prior offering and is subject to revision. Spring 2027 enrollment, submission links, instructions and policies will be confirmed before use. Do not submit work using prior-term links.
+# Can You Trust Your Quality Checks?
 
+**Due January 28 · Individual.** Start with the course quality-check starter. A teammate says the checks are green. Your job is to show which defects each check can catch, find one that slips through and improve the workflow.
 
-## Prelude
+!!! note "Spring 2027 starter"
+    The assignment repository and hand-in link will be announced. The starter includes a small alias validator, a test suite and development dependencies. Keep this work separate from CSXL.
 
-In your alternate timeline, you received the following email.
+## 1. Establish a baseline
 
-> Internal Memo: The Company Has Discovered "Standards"
-> 
-> From: Chadwick P. Ledger, CEO (HBS)
->
-> To: Engineering (You)
->
-> Subject: Congratulations, You Now Own "Quality"
-> 
-> Hi and welcome back!!!
-> 
-> First off: outstanding work on the last task. I personally watched the terminal print weather for Chapel Hill, and I immediately forwarded a screenshot to three investors with the caption: "We are basically profitable." This is what we at SynerCast.ai call "traction" and "validation". That "timeout" was _definitely a fluke_.
-> 
-> Now that we have solved dependency management, leadership is ready to take the next strategic leap forward: we are professionalizing. I know it sounds intense, but please remember: professionalism is just vibes, except you can run it in the command line.
-> 
-> Here’s the situation. We’ve noticed an alarming trend where code is being written in multiple styles, bugs are being introduced without any formal announcement, and the app sometimes works only if you believe in it hard enough. This is a risk to our brand, our roadmap, and most importantly, Chad’s ability (me) to demo things live without sweating through a quarter-zip.
-> 
-> So your next mission is simple: add the kind of automated guardrails that make a project feel like it belongs to a real company. Think: consistent formatting, helpful warnings before mistakes become folklore, and a way to prove things work that doesn’t involve "it ran once on my machine."
-> 
-> Thanks in advance.
-> 
-> Warmly,
->
-> Chadwick P. Ledger, CEO (HBS)
->
-> SynerCast.ai
+Use one branch for this task. Read the starter contract and predict the result of each command. From the project root, run:
 
+~~~bash
+uv sync
+uv run ruff format --check .
+uv run ruff check .
+uv run mypy src
+uv run pytest --cov=src --cov-report=term-missing
+~~~
 
+Record each exit status and the first useful diagnostic. The starter has a lint violation, a type error and a behavioral regression. Explain why a formatter, a linter, a type checker and a test suite can disagree about the same program. Fix the three defects one at a time and rerun the relevant check. Preserve the public behavior specified in the README.
 
-## 1. Overview
+## 2. Challenge the green result
 
-In **TK01–02**, you established the foundation of your project by selecting **`uv`** as your dependency manager and automatically installing it in your Dev Container.
+Find an input that violates the written contract and still passes the original suite. Write a failing regression test before fixing the code. Show the failure and the corrected result. Explain why coverage alone could not establish correctness.
 
-For this task, we are moving from a "functioning" project to a "professional" one. You will extend your developer tooling to include automated guardrails that ensure code quality, consistency, and correctness. You will again write **Architecture Decision Records (ADRs)** in your own words to justify your choices and use **a coding agent** to implement them following a specific `git` workflow.
+## 3. Make one engineering decision
 
-Your work in this task will follow your work in TK01–02 and reuse the same git repository and dev container.
+Write **ADR002** in your own words, up to 200 words. Choose one improvement to the workflow, such as when to run a check or how CI should handle a failure. Compare two options, name a cost and specify an observable acceptance check. Commit the decision before implementing it. No separate ADRs or forced merge shapes for individual tools.
 
-## 2. Technical Aside: Dev vs. Production Dependencies
+Give your agent a bounded [task contract](../threads/tools/code-agent/agent-task-contracts.md) for the improvement. Review its diff and reject weakened checks. Update the README and refine the starter’s AGENTS.md with the commands, scope and invariants.
 
-In modern projects and dependency managers, it is critical to distinguish between what your **app** needs to run and what **you** need to build it or actively work on it.
+## 4. Verify and submit
 
-* **Production Dependencies:** Packages required for the code to run in the hands of a user (e.g., `requests`).
-* **Development Dependencies:** Tools used only during the development process (e.g., `pytest`).
+From a fresh Dev Container, verify the lockfile with `uv sync --locked` and repeat all four checks. Compare with CI, or run its exact commands locally if hosted CI is unavailable. Confirm the IDE reports a defect you can reproduce on the command line. Exchange one diff with a classmate and explain your response to their feedback.
 
-**Why it matters:** Including testing tools in a production environment increases the size of your deployment and creates unnecessary security "attack surfaces." 
-
-> **Action:** When adding these tools, always use the `--dev` flag:
-> `uv add --dev <package_name>`
-
-After doing so, take a look in your `pyproject.toml` file to see how development dependencies are specified.
-
-**All of the dependencies added in this task are development dependencies and should be installed as such.**
-
-## 3. The Quality Stack Requirements
-
-For each of the following three categories of tools, you will establish a new branch, perform some research, write an ADR with a specific commit, and then implement the ADR following another commit, verify your solution works, then merge your work back into main with a merge commit.
-
-## 4. The Strict Git Workflow
-
-As in TK01–02, **the workflow is a core part of your grade.**
-
-1.  **Create a Feature Branch:** Branch off `main` (e.g., `adr002`).
-2.  **Research & Commit ADRs:** Decide on your tools. Write your ADRs in `docs/arch/`. **You must commit these ADRs to your branch before writing any implementation code with a `doc: ` prefix.**
-3.  **Engage the Agent:** Use your coding agent. Provide the ADRs as context and ask the agent to:
-    * Install the tools as **Development Dependencies** using `uv`.
-    * Configure the devcontainer (`.devcontainer/devcontainer.json`) to enable the tools.
-    * Produce as simple and straightforward of an implementation as possible, like a senior software engineer.
-4.  **Verification:** Perform the manual and automated checks. When you face failures, you will need to investigate and learn where they are coming from.
-5.  **Committing Feature Work:** Write a `feat:` commit summarizing the tool and model, your goal, any corrections and the checks you ran. Leave raw conversations, personal data and secrets out of Git.
-6.  **The Intentional Merge:** Merge your branch back into `main` using an **explicit merge commit**:
-    ```bash
-    git merge --no-ff adr002
-    ```
-    *We will be checking your Git graph for the "diamond" shape created by this merge.*
-
-### A. ADR002 Source Code Formatting & Linting
-
-Before writing your ADR, you should read an overview of each of the tools and be able to answer the following questions:
-
-* What is a code formatter?
-* What is a linter?
-* What value does each uniquely provide to a software engineering team?
-* What plugin(s) exist in VSCode to automatically run these tools on your files when you save them?
-
-Tools to investigate and choose from:
-
-  1. `black` and `pylint`
-  2. `ruff`
-
-For this `git` branch, name it `adr002`. Add your second ADR in the `docs/arch` directory. Make a commit with `doc: ...` as the prefix and complete the commit line with appropriate description (replacing `...` with a meaningful title). When you get to implementing the ADR, setting up your project with these tools, you will ultimately produce a `feat: ...` commit with a descriptive subject line and a commit body that includes the models and prompts you used, as well as the iterations it took, as was expected in Task 02. This time it is on _you_ to verify it works with acceptance tests. The things you should verify before merging, and continue iterating on until you can, are:
-
-1. Your tool(s) work in the command-line
-2. Your tool(s) are automatically run in VSCode when you save a file. For this verification, you have the burden of figuring out how to convince yourself it is working. This may require a VSCode plugin and some configuration which can be installed and configured in the devcontainer via your devcontainer.json file.
-3. Both of the above are verifiable _after_ rebuilding your devcontainer.
-
-Finally, update your project's `README.md` to have a section that covers "Formatting and Linting" with instructions on how to run the tools. This is a task I would encourage experimenting with Agentic AI help on... _but remember that you own output's correctness and readability_!
-
-Once you have made your `feat:` commit with a verified implementation, merge it into your `main` branch with a merge commit.
-
-### B. ADR003 Static Type Checking
-
-Before writing your ADR, you should read an overview of each of the tools and be able to answer the following questions:
-
-* What is a static type checker?
-* Why is a static type checker useful in Python?
-* Why don't you need a separate tool for this in a language like Java?
-* What plugin(s) exist in VSCode to automatically run these tools and highlight type checking errors in your editor?
-
-Tools to investigate and choose from:
-
-1. `mypy`
-2. `pyright`
-
-For this `git` workflow, follow the same naming conventions, standards, and expectations as the previous ADR. It will be on you to determine how to verify the tool you choose works in your devcontainer and vscode IDE integration. We will ask you to be able to prove this verification in the submission for this task.
-
-### C. ADR004 Testing & Coverage 
-
-Before writing your ADR, you should read an overview of each of the tools and be able to answer the following questions:
-
-* How much boilerplate ("ceremony") is required to write a test in this framework?
-* What support does this testing framework have for extensions (like code coverage)?
-* What support does this testing framework have for _fixtures_? What are the developer ergonomics?
-
-Tools to investigate and choose from:
-
-1. `pytest` and the `pytest-cov` plugin
-2. `unittest` combined with `coverage.py`
-
-For this `git` workflow, follow the same conventions as earlier ADRs.
-
-To verify that your chosen tools are working in your dev container, you will need to add at least a basic, example test file to the repository. An agent can be helpful here, but use any agentic code to understand how it comes together! It's OK if it does not have 100% coverage of `src/main.py`, the important quality is that the tests run and you can see some coverage report of `main.py`.
-
-To verify your chosen tools work in VSCode, you should be able to run your tests from the VSCode testing pane.
-
-## 6. Guiding Questions for Exploration
-
-Use these questions to help formulate the **"Forces"** and **"Decision"** sections of your ADRs:
-
-1.  **Unified vs. Modular:** Does a single tool reduce configuration "toil" compared to using multiple specialized tools?
-2.  **Boilerplate:** Compare the code needed to write a test in `unittest` versus `pytest`. Which feels more maintainable for a growing team?
-3.  **Developer Velocity:** Does a faster type-checker like **Pyright** provide enough of a productivity boost to justify moving away from the industry-standard tool like **mypy**?
+Submit one repository with ADR002, the regression test and a compact table of defect, prediction, observed evidence and correction. Include the agent’s contribution and any material correction. Omit raw transcripts and credentials. Be ready to explain an undetected defect on [QZ03](../quizzes/qz03.md).

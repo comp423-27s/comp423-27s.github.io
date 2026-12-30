@@ -8,7 +8,7 @@ threads: ["Teamwork / Coordination"]
 ---
 
 <!-- Spring 2027 reading revision
-Select the driver/navigator, switching roles and feedback sections before TK06. Include a short prompt about what each partner should explain after an agent-assisted change.
+Select the driver/navigator, switching roles and feedback sections before the paired phase of TK06. Include a short prompt about what each partner should explain after an agent-assisted change.
 When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
 -->
 

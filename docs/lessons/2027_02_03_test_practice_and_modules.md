@@ -11,7 +11,7 @@ links:
 
 ## After the quiz (30 minutes)
 
-- 5 min — Reproduce a missing short link in a class demo. Record the expected result and open the Network panel in browser developer tools.
+- 5 min — Confirm your [local CSXL check](../threads/teamwork/rd_code.md) or flag a blocker. Reproduce a missing short link in a class demo. Record the expected result and open the Network panel in browser developer tools.
 - 10 min — Inspect the request path, status and response. Predict how a wrong URL would differ from lost data after a restart. Trace the request to a service breakpoint or log and test your prediction.
 - 10 min — Compare an agent’s diagnosis with the evidence. Write a regression test that fails before the fix and passes afterward.
 - 5 min — Brief a teammate on the cause, evidence and remaining uncertainty. Apply the same process to [TK05](../threads/sde/testing/tk_testing_storage_final.md).

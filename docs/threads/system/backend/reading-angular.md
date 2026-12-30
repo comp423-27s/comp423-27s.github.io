@@ -1,8 +1,8 @@
 ---
 code: RD27A
 title: "Reading an Existing Angular Application (outline)"
-date: 2027-03-05
-due: 2027-03-16
+date: 2027-02-10
+due: 2027-02-14
 type: reading
 threads: ["System / Backend", "SDE / Debugging", "SDE / Code Review"]
 ---
@@ -10,12 +10,12 @@ threads: ["System / Backend", "SDE / Debugging", "SDE / Code Review"]
 # Reading an Existing Angular Application
 
 ??? note "Why you're reading this"
-    In the maintenance lab, you’ll change how remaining seats appear. How would you tell whether an incorrect count came from the API or the Angular template?
+    Before connecting the short-link form, trace an existing Angular binding. How would you tell whether an incorrect count came from the API or the Angular template?
 
 !!! note "Spring 2027 outline"
     The reading is in development. The sources below are optional while the outline is under review.
 
-Use the [March 15 setup](../../teamwork/rd_code.md) to prepare for the [March 17 maintenance lab](../../../lessons/2027_03_17_relationships.md). Start after spring break.
+Use your [January setup](../../teamwork/rd_code.md) to trace the event display. Apply that trace to the [TK06 client](../../../tasks/tk06_api_implementation_p2.md) on February 19.
 
 ## Proposed sections
 

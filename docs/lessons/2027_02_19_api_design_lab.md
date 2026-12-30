@@ -1,6 +1,6 @@
 ---
 code: LS13
-title: "API Implementation Lab, Part 1 (25 min)"
+title: "CSXL Short Links and Angular Integration"
 date: 2027-02-19
 type: lesson
 threads: ["System / APIs", "System / Backend"]
@@ -13,5 +13,5 @@ links:
 ## Before the simulator (25 minutes)
 
 - 5 min — Start from the agreed [API design](../tasks/tk06_api_design.md). Confirm the pair can run the starter checks.
-- 15 min — Connect one route to a service through dependency injection. Trace one request end to end.
+- 15 min — Trace the provided owner-scoped list from the Angular page through the injected service. Pair on one creation request using [RD27A](../threads/system/backend/reading-angular.md).
 - 5 min — Record what remains for [Monday’s lab](2027_02_22_testing_di.md) and agree on who will verify it.

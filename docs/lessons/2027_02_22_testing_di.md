@@ -14,11 +14,11 @@ links:
 
 - 20 min — Continue [TK06 implementation](../tasks/tk06_api_implementation_p2.md) in pairs. Verify a successful request and a failure case.
 - 20 min — Use the local lab below. Override only the caller identity. Test a denied cancellation and a successful one. Explain which layer enforces ownership.
-- 10 min — Return to TK06 and run an end-to-end check without the lab overrides. Explain what the additional evidence establishes.
+- 10 min — Return to TK06 and run an end-to-end check with two demo users. Verify the private list and public redirect without lab overrides. Explain what the additional evidence establishes.
 
 ## A denied request must leave the registration intact
 
-Work in a scratch test file in your FastAPI test environment. This simplified policy allows only the owner to cancel. It is independent of the public short-link routes. Keep it out of your TK06 submission.
+Work in a scratch test file in your FastAPI test environment. This simplified policy allows only the owner to cancel. It is independent of the course short-link routes. Keep it out of your TK06 submission.
 
 Save as `test_registration.py`. Complete the two assertions before running `python -m pytest test_registration.py`. Use the response and the stored state as separate pieces of evidence.
 

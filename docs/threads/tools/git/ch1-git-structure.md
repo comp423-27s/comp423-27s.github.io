@@ -13,6 +13,8 @@ authors: [Kris Jordan]
 ??? note "Why you're reading this"
     In the Git diagram practice, you’ll predict what a commit contains. If you edit a file after staging it, which version will your teammate see in that commit?
 
+**Reading focus** · Read the snapshot, parent and working-area sections. Draw the state before and after staging a file. Use the command examples for reference.
+
 `git` becomes much easier to learn and operate with a high-level understanding of its organization and data structure design.
 
 ## Snapshots, Not Diffs

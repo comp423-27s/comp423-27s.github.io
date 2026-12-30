@@ -18,6 +18,8 @@ When revising, identify purpose, required sections, optional references, estimat
 ??? note "Why you're reading this"
     For the January 13 Git practice, you’ll draw how branches move. Can you predict when Git will create a merge commit and when it can simply move a branch pointer?
 
+**Reading focus** · Trace HEAD, two branches, a fast-forward and a merge commit. Predict a conflict. Branch cleanup and command alternatives are optional reference.
+
 Imagine this: you're working on a project like a collaborative web app, and you want to test out a bold new feature—maybe integrating a third-party login system—without disrupting the stable version already in use by other team members. In software teams, branching allows experimentation like this without risk. Or maybe you're part of a team, and multiple people are working on different features at the same time. How do you keep everything organized and avoid stepping on each other's toes? That’s where **branching** and **merging** come in—two of Git’s most powerful features.
 
 ---
