@@ -103,24 +103,28 @@ We do not recommend taking COMP423 if you are enrolled in 17 or more credit hour
 | Assessment | Weight |
 | --- | ---: |
 | Attendance and participation | 10% |
-| Preparation, Practice, and Understanding | 40% |
+| Preparation, Practice, and Proficiency (PPP) | 40% |
 | Class project — Simulator | 10% |
 | Team project — CSXL | 30% |
 | Final examination | 10% |
 
 <span id="individual-coursework-40"></span>
 
-### Preparation, Practice, and Understanding (40%)
+<span id="preparation-practice-and-understanding-40"></span>
 
-Readings prepare you for class, tasks give you practice applying engineering concepts, and quizzes assess your understanding.
+### Preparation, Practice, and Proficiency (PPP, 40%)
+
+Readings prepare you for class, tasks give you practice applying engineering concepts, and quizzes assess your proficiency.
 
 You’ll complete some tasks in pairs. Follow each task’s instructions and make sure both partners can explain the full solution.
 
 Quizzes take about 20 minutes and ask you to apply what you learned from readings and tasks, including those you completed with a partner. Most quizzes are individual.
 
-#### How your grade is calculated
+<span id="how-your-grade-is-calculated"></span>
 
-**Your grade is the lowest of three averages.** We calculate each average separately after dropping scores.
+#### How your PPP grade is calculated
+
+**Your PPP grade is the lowest of three averages.** We calculate each average separately after dropping scores.
 
 **1. Apply the drops.** We drop the two lowest reading scores and the lowest quiz score, including zeros. Every task score counts.
 
@@ -136,24 +140,24 @@ $$
 \text{Average} = \frac{\text{Sum of retained scores}}{\text{Number of retained scores}}
 $$
 
-**3. Take the lowest average.** This is your grade $G$ for Preparation, Practice, and Understanding.
+**3. Take the lowest average.**
 
 $$
-G = \min(R_{\mathrm{avg}}, T_{\mathrm{avg}}, Q_{\mathrm{avg}})
+\mathrm{PPP} = \min(R_{\mathrm{avg}}, T_{\mathrm{avg}}, Q_{\mathrm{avg}})
 $$
 
 **4. Apply the 40% weight.** This category contributes up to 40 points toward your overall course grade.
 
 $$
-\text{Course points} = 0.40 \times G
+\text{Course points} = 0.40 \times \mathrm{PPP}
 $$
 
 #### Worked example
 
-Suppose your averages after drops are 96% for readings, 92% for tasks, and 85% for quizzes. Your quiz average is the lowest, so your grade for this category is **85%**.
+Suppose your averages after drops are 96% for readings, 92% for tasks, and 85% for quizzes. Your quiz average is the lowest, so your PPP grade is **85%**.
 
 $$
-G = \min(96, 92, 85) = 85
+\mathrm{PPP} = \min(96, 92, 85) = 85
 $$
 
 $$
