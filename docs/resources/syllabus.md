@@ -9,7 +9,7 @@ authors: [Kris Jordan]
 ---
 
 !!! warning "Spring 2027 draft"
-    This material is carried forward from the prior offering and is subject to revision. Spring 2027 enrollment, submission links, instructions and policies will be confirmed before use. Do not submit work using prior-term links.
+    Enrollment and submission links, the quiz schedule, and final exam and presentation times are provisional. The agenda still lists four unit quizzes from the earlier plan. This syllabus replaces them with shorter reading and exercise quizzes. Do not use prior-term submission links.
 
 
 # Course Syllabus
@@ -46,24 +46,26 @@ Software engineering is a fast-moving field that covers everything from ethics a
     * You will reflect on your goals and practice habits to help you achieve them.
     * You will build a portfolio-grade project with a team to show to future employers.
 2. **Collaboration**
-    * You will practice technical communication for different audiences, especially your teammates.
+    * You will explain technical decisions aloud and in writing, give specific feedback, and explain how you revised your work in response.
     * You will practice using professional collaboration workflows.
     * You will practice using tools designed to help teams build software.
     * You will practice working on a shared codebase with a small team.
 3. **Design Process**
     * You will practice solving engineering challenges through a design lens.
-    * You will practice analyzing requirements, brainstorming, and making trade-offs.
+    * You will turn a user need into testable requirements, decompose the problem, and justify tradeoffs between alternative designs.
     * You will practice writing requirements, design documents, and creating wireframes.
     * You will practice working with user personas, stories, and epics.
 4. **Production System Design and Operation** 
     * You will learn the main subsystems of a modern, production-ready application that integrates with databases, including typed service boundaries, privacy, reliability, and operational constraints. For features that use a model, you will consider its verification and operational risks.
-    * You will learn how system components communicate using APIs and protocols.
+    * You will trace a request through the user interface, API, service, and data layers and explain where authorization and business rules belong.
+    * You will model relational data, identify invariants, and explain how transactions and their ACID properties help preserve those invariants under failure or concurrent requests.
     * You will practice deploying a production-grade cloud system automatically, reasoning about its failure modes and operating it safely.
     * You will practice reasoning about cross-functional system concerns like scalability and reliability.
 5. **Software Engineering Skills** 
     * You will practice building software that meets design requirements.
     * You will practice making and documenting architectural decisions.
-    * You will practice acceptance verification using techniques such as automated testing, continuous integration, and static analysis.
+    * You will define acceptance checks, use automated tests, continuous integration, and static analysis, and show that your checks catch an incorrect implementation.
+    * You will diagnose failures across layers and verify fixes with regression tests.
     * You will practice code reviews and pair programming.
     * You will practice contributing to a large, existing codebase.
 6. **Tool Bench**
@@ -76,7 +78,7 @@ These threads will be woven together throughout the semester. We will label acti
 
 ## Textbooks and Resources
 
-The course website (https://comp423-27s.github.io/) and Canvas are your main resources. There is no required textbook; we will provide all readings and tutorials online.
+The course website (https://comp423-27s.github.io/) and Canvas are your main resources. No textbook, paid AI subscription, or other course material purchase is required. We will provide readings and tutorials online.
 
 We may source chapters from the following books. You do not need to buy them, but they are excellent resources for your career:
 
@@ -110,27 +112,62 @@ We do not recommend taking COMP423 if you are enrolled in 17 or more credit hour
 
 ## Grading Criteria
 
-To do well, you must participate in class, be a professional and productive teammate, keep up with assignments, and write verifiably acceptable software.
+| Assessment | Weight |
+| --- | ---: |
+| Attendance and participation | 10% |
+| Individual coursework | 40% |
+| Class project — Logistics Simulator | 10% |
+| Team project — CSXL | 30% |
+| Final examination | 10% |
 
-Your final grade will depend heavily on peer evaluations of your work on the team project and paired tasks.
+### Individual coursework (40%)
 
-Final grades are weighted as follows:
+Readings help you prepare, exercises give you practice, and individual quizzes ask you to apply what you have learned. Quizzes cover readings and exercises and take about 20 minutes each.
 
-* 10% - (LS) Lesson Attendance and Participation
-* 25% - Homework
-    * 10% - (RD) Readings
-    * 15% - (TK) Tasks
-* 15% - (QZ) Quizzes
-* 35% - Project Sprints (SP) / Final Project (FN)
-    * 10% - SP00 - Sprint 0
-    * 10% - SP01 - Sprint 1
-    * 10% - SP02 - Sprint 2
-    * 5% - Final Presentation and Hand-in
-* 15% - (FN) Final Exam
+First, we drop the lowest scores in each category, **including zeros**.
 
-### Lesson (Class Attendance) Policy
+| Category | Scores dropped |
+| --- | --- |
+| Readings (RD) | Lowest two |
+| Autograded exercises (TK) | Lowest one |
+| Reading and exercise quizzes (QZ) | Lowest one |
 
-We follow UNC's official [Attendance, Grading, and Examination](https://catalog.unc.edu/policies-procedures/attendance-grading-examination/) policies.
+We then average the remaining percentage scores separately in each category. **Your individual coursework grade is the lowest of those three averages.** For example, if your averages after drops are 96% for readings, 92% for exercises, and 85% for quizzes, you earn 85% for individual coursework, or 34 of the 40 points toward your course grade.
+
+University-approved absences are handled separately under UNC policy.
+
+### Class project — Logistics Simulator (10%)
+
+The entire class works toward shared objectives in a logistics simulation. Everyone receives the same project score based on the class's collective performance against those objectives. Share discoveries, coordinate decisions across groups, and help classmates resolve problems.
+
+### Team project — CSXL (30%)
+
+Your team will design, implement, test, and demonstrate features in the [CSXL application](https://csxl.unc.edu/). The weights below are percentages of your overall course grade.
+
+* 5% — Sprint 0 (SP00), requirements and design
+* 10% — Sprint 1 (SP01), implementation and integration
+* 10% — Sprint 2 (SP02), verification and delivery
+* 5% — Final presentation and submission
+
+Peer evaluations inform the assessment of your individual contributions to team and paired work. The project does not require calls to an LLM API.
+
+#### Peer reviews
+
+During the project, give feedback aloud and in writing. Keep each written critique to **half a page**. We assess how useful your feedback is to the receiving team. Use these prompts, adapted from [MIT 6.1040's peer critiques](https://61040.github.io/fa26/assignments/c3/).
+
+* **I like…** Which decision works well, and why?
+* **I wish…** What would you change, and how would that help?
+* **I wonder…** What question, alternative, or simplification should the team explore?
+
+When you receive feedback, briefly explain what you changed, what you kept, and why.
+
+### Final examination (10%)
+
+The cumulative individual exam asks you to apply course concepts, analyze unfamiliar software, and justify engineering decisions. We will announce the exam and team presentation times when confirmed.
+
+### Attendance and participation (10%)
+
+Participate in classroom exercises, technical discussions, and peer feedback. We follow UNC's official [Attendance, Grading, and Examination](https://catalog.unc.edu/policies-procedures/attendance-grading-examination/) policies.
 
 You can miss up to four (4) classes without penalty or needing approval. After four absences, further missed classes will lower your participation grade unless they are university-approved.
 
@@ -153,7 +190,7 @@ We will drop the late penalties for your first four late assignments. This only 
 ### Grading Scale Breakdown
 
 - A: 94-100
-- A-: 90-94
+- A-: 90-93
 - B+: 87-89
 - B: 83-86
 - B-: 80-82
@@ -163,7 +200,7 @@ We will drop the late penalties for your first four late assignments. This only 
 - D: 60-69
 - F: 59 or below
 
-Grades will be rounded up if the fraction is greater than 0.499.
+We round the final numerical course grade to the nearest whole number, with half points rounded up.
 
 ### Office Hour Expectations
 
@@ -179,17 +216,13 @@ To help our TAs support everyone, please follow these guidelines:
 
 * Please write **thoughtful** help tickets. Explain the problem in detail and what you have already tried. We will help you make progress, but we may ask you to try reasoning through new problems on your own before returning.
 
-### Final Project Presentations
-
-Instead addition to an abbreviated final exam, teams will present and demo their projects during the scheduled final exam period.
-
-### Final Project Licensing Agreement
+### CSXL Team Project Licensing Agreement
 
 You will work in a team of four to build a feature for an open-source project used by UNC CS students. We hope to merge the best projects into the production codebase. Because of this, your work will be licensed under the [MIT License](https://opensource.org/licenses/MIT), and you will receive proper credit for your contributions.
 
 ## Honor Code and Collaboration Policy
 
-Software engineering is about teamwork. We encourage you to collaborate with classmates and staff unless an assignment is explicitly marked as individual (like quizzes). The largest part of your grade is a group project. Quizzes are the only part of the course where you cannot collaborate.
+We encourage you to collaborate with classmates and staff where assignment instructions permit. Complete quizzes, the final exam, and any other work marked individual on your own. Follow each assignment's rules for AI assistance.
 
 **Always cite your collaborators clearly on any work you turn in.**
 
