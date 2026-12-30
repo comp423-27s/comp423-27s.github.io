@@ -154,26 +154,6 @@ $$
 \mathrm{PPP} = \min(R_{\mathrm{avg}}, T_{\mathrm{avg}}, Q_{\mathrm{avg}})
 $$
 
-**4. Apply the 40% weight.** This category contributes up to 40 points toward your overall course grade.
-
-$$
-\text{Course points} = 0.40 \times \mathrm{PPP}
-$$
-
-#### Worked example
-
-Suppose your averages after drops are 96% for readings, 92% for tasks, and 85% for quizzes. Your quiz average is the lowest, so your PPP grade is **85%**.
-
-$$
-\mathrm{PPP} = \min(96, 92, 85) = 85
-$$
-
-$$
-0.40 \times 85 = 34
-$$
-
-You earn **34 of the 40 possible course points**.
-
 University-approved absences are handled separately under UNC policy.
 
 ### Class project — Simulator (10%)
