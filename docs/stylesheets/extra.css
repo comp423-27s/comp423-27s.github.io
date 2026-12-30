@@ -82,7 +82,7 @@
 }
 
 /* -------------------------------------------------------------------------
-   Timeline table styling
+   Table layout and timeline styling
    ------------------------------------------------------------------------- */
 
 .md-typeset__table {
@@ -90,10 +90,11 @@
   width: 100% !important;
 }
 
-.md-typeset__table table[data-timeline="course"],
-.md-typeset__table table[data-timeline="thread"] {
+/* Keep the rows as wide as the border. Material's scroll wrapper handles overflow. */
+.md-typeset table:not([class]),
+.md-typeset table[data-timeline] {
   display: table;
-  width: 100% !important;
+  width: 100%;
 }
 
 .md-typeset table[data-timeline="course"] tr.timeline-date-row td,
@@ -300,7 +301,6 @@
   text-decoration: underline;
   outline: 1px solid currentColor;
 }
-.md-typeset table[data-timeline] { width: 100%; display: table; }
 .md-typeset table[data-timeline="course"] .thread-pill { font-size: .68rem; margin: .12rem; padding: .22rem .45rem; }
 .md-typeset table[data-timeline="course"] th:nth-child(3) { width: 34%; }
 .md-typeset table[data-timeline="course"] .timeline-due { white-space: nowrap; }
