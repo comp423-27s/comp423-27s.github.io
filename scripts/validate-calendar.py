@@ -4,7 +4,7 @@ from html import unescape
 from datetime import date, timedelta
 from pathlib import Path
 import re
-from urllib.parse import unquote, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 import yaml
 
 START = date(2027, 1, 6)
@@ -62,15 +62,37 @@ for day in expected_meetings:
     assert lesson_minutes[str(day)] == 50, (day, lesson_minutes[str(day)])
 assert rendered == expected_rows, (expected_rows - rendered, rendered - expected_rows)
 assert "1209203" not in html, "Prior-term Gradescope link"
-# Each quiz links to a task whose original deadline has passed.
-task_deadlines = {
-    re.search(r'href="([^"]+)"', row)[1]: re.search(r'data-due="([^"]+)"', row)[1]
-    for row in rows if "<strong>TK" in row and "data-due=" in row
-}
+# Follow both links from each quiz row and check the materials students see.
+available = {}
 for row in rows:
-    if 'data-session="quiz"' in row:
-        task = re.search(r'href="([^"]+)"', row)[1]
-        assert task_deadlines[task] < re.search(r'data-date="([^"]+)"', row)[1], row
+    if not re.search(r"<strong>(TK|RD|LS|LAB)", row):
+        continue
+    link = re.search(r'href="([^"]+)"', row)[1]
+    field = "due" if re.search(r"<strong>(TK|RD)", row) and "data-due=" in row else "date"
+    available[link] = re.search(fr'data-{field}="([^"]+)"', row)[1]
+
+for row in rows:
+    if 'data-session="quiz"' not in row:
+        continue
+    quiz, task = re.findall(r'href="([^"]+)"', row.split("</td>")[0])
+    day = re.search(r'data-date="([^"]+)"', row)[1]
+    code = re.search(r"<strong>(QZ[0-9]+)</strong>", row)[1]
+    page = (site / quiz / "index.html").read_text()
+    assert f'>{code} ·' in page and date.fromisoformat(day).strftime("%B %-d") in page, quiz
+    materials = set()
+    for section in ("tasks", "readings", "lessons-and-labs"):
+        block = page.split(f'<h2 id="{section}">')[1].split("</ul>")[0]
+        links = re.findall(r'<li><a href="([^"]+)"', block)
+        assert links, (quiz, section)
+        for href in links:
+            target = urljoin("/" + quiz, href).lstrip("/")
+            assert (site / target / "index.html").is_file(), (quiz, href)
+            # TK01–02 has a separate implementation page under the same deadline.
+            if target == "tasks/tk02_dev_tools/":
+                target = "tasks/tk01_write_adr/"
+            assert available[target] < day, (quiz, target)
+            materials.add(target)
+    assert task in materials, (quiz, task)
 count = 0
 for row in rows:
     for href in re.findall(r'href="([^"]+)"', row):

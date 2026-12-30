@@ -35,9 +35,11 @@ hide:
 
 [Syllabus](resources/syllabus.md) · [Explore the six course threads](threads/course/index.md) · [Study guides](threads/course/index.md#study-guides) · [CSXL project schedule](sprints/sp00-cfp.md#six-weeks-in-csxl)
 
+Select a quiz below for its tasks, readings and lessons.
+
 **Weeks 2–9** · Wednesdays begin with a [20-minute quiz](resources/syllabus.md#preparation-practice-and-proficiency-ppp-40), except Feb 17 when the full period is for API design. Fridays end with 25 minutes for the [class simulator](resources/syllabus.md#class-project-simulator-10).
 
-**March 24** · The final quiz covers TK07 ([study guide](lessons/2027_03_24_qz03.md)). The Sprint 0 design lab follows immediately afterward.
+**March 24** · The final quiz covers TK07 ([quiz materials](quizzes/qz07.md)). The Sprint 0 design lab follows immediately afterward.
 
 ??? note "Provisional dates and 2026 reference materials"
     Provisional Spring 2027 plan (MWF, Jan 6–Apr 26). Topics and deadlines may change. 2026 slides/recordings are reference material; current submission links and final presentations/exam timing are TBD during Apr 28–May 6. [UNC academic calendar](https://catalog.unc.edu/academic-calendar/).
@@ -62,7 +64,8 @@ hide:
     {% set day = item.date.isoformat() %}
     {% if day in page.meta.quizzes %}
     <tr class="timeline-item-row" data-date="{{ day }}" data-session="quiz">
-      <td><strong>QZ{{ "%02d" | format((page.meta.quizzes | list).index(day)) }}</strong> <a href="{{ page.meta.quizzes[day].task }}">{{ page.meta.quizzes[day].focus }}</a> · First 20 min</td>
+      {% set number = "%02d" | format((page.meta.quizzes | list).index(day)) %}
+      <td><strong>QZ{{ number }}</strong> <a href="quizzes/qz{{ number }}/">{{ page.meta.quizzes[day].focus }}</a> · First 20 min · <a href="{{ page.meta.quizzes[day].task }}">Task</a></td>
       <td></td>
       <td>{{ ["Course"] | format_threads }}</td>
     </tr>
