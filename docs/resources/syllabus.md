@@ -58,14 +58,13 @@ Choose **one** of these plans or a higher tier from the same provider. A student
 
 * **[OpenAI ChatGPT Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) (recommended)** costs $20 per month. Four monthly payments total $80 before tax. Most class demonstrations use the [OpenAI Codex extension for VS Code](https://developers.openai.com/codex/ide/). For our course tasks, we currently favor Codex over Claude because we expect students to complete more work within the plan's usage limits. Results vary by task and model.
 * **[Anthropic Claude Pro](https://claude.com/pricing)** is also accepted ($20 per month when billed monthly).
-* **[Google AI Pro](https://one.google.com/about/google-ai-plans/)** is also accepted. Check the student offer below before paying.
+* **[Google AI Pro](https://one.google.com/about/google-ai-plans/)** is also accepted.
 
 ### Student offers
 
-* **[Google AI Pro student offer](https://gemini.google/students/)** — Redeem by **December 31, 2026**, before classes start. Eligible U.S. college students age 18 or older can get one year at no charge. Google requires verification and a payment method. The plan renews at $19.99 per month unless canceled.
-* **[OpenAI Codex student credits](https://developers.openai.com/community/students)** — Eligible students can claim $100 in extra Codex usage after verification. Credits expire 12 months after the grant. They do not pay for ChatGPT Plus or replace the subscription requirement.
+Before subscribing, search your provider’s website for offers for university students. Check which plan the offer covers, who qualifies, and when and at what price the plan renews.
 
-Check current terms and renewal dates before signing up. No separate API purchase is required. Follow each assignment's rules about when you may use an agent.
+No separate API purchase is required. Follow each assignment's rules about when you may use an agent.
 
 ### Optional books
 
