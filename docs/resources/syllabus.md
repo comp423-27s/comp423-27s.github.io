@@ -104,13 +104,15 @@ We do not recommend taking COMP423 if you are enrolled in 17 or more credit hour
 | --- | ---: |
 | Attendance and participation | 10% |
 | Individual coursework | 40% |
-| Class project — Logistics Simulator | 10% |
+| Class project — Simulator | 10% |
 | Team project — CSXL | 30% |
 | Final examination | 10% |
 
 ### Individual coursework (40%)
 
-Readings help you prepare, exercises give you practice, and individual quizzes ask you to apply what you have learned. Quizzes cover readings and exercises and take about 20 minutes each.
+You earn an individual grade in this category. **You’ll complete some exercises in pairs.** Follow each exercise’s instructions and make sure both partners can explain the full solution.
+
+Quizzes take about 20 minutes and ask you to apply what you learned from readings and exercises, including those you completed with a partner. **Most quizzes are individual.** Work on your own unless the quiz instructions explicitly allow collaboration.
 
 First, we drop the lowest scores in each category, **including zeros**.
 
@@ -124,9 +126,9 @@ We then average the remaining percentage scores separately in each category. **Y
 
 University-approved absences are handled separately under UNC policy.
 
-### Class project — Logistics Simulator (10%)
+### Class project — Simulator (10%)
 
-The entire class works toward shared objectives in a logistics simulation. Everyone receives the same project score based on the class's collective performance against those objectives. Share discoveries, coordinate decisions across groups, and help classmates resolve problems.
+Everyone earns the same simulator score based on how well the class meets its shared goals. Share discoveries, coordinate decisions across groups, and help classmates resolve problems.
 
 ### Team project — CSXL (30%)
 
@@ -212,7 +214,7 @@ You will work in a team of four to build a feature for an open-source project us
 
 ## Honor Code and Collaboration Policy
 
-We encourage you to collaborate with classmates and staff where assignment instructions permit. Complete quizzes, the final exam, and any other work marked individual on your own. Follow each assignment's rules for AI assistance.
+We encourage you to collaborate with classmates and staff where assignment instructions permit. Work on quizzes independently unless the quiz instructions explicitly allow collaboration. Complete the final exam and all other work marked individual on your own. Follow each assignment's rules for AI assistance.
 
 **Always cite your collaborators clearly on any work you turn in.**
 
