@@ -40,7 +40,7 @@ How your team's front-end is organized will be highly dependent upon your featur
 
 Since frontend web development is more the concern of COMP426, and state of the art modern AI Agents are available to you , we expect most teams' frontend code will involve significant generative assistance.
 
-Use an available course-supported coding assistant, with a bounded task contract and independently reviewed diffs. No particular model or paid plan is required. Prefer small task branches and verify results with tests and the actual user-facing workflow.
+Use an available course-supported coding assistant, with a bounded task contract and independently reviewed diffs. Use your [course subscription](../resources/syllabus.md#required-ai-coding-subscription). No additional purchase is required. Prefer small task branches and verify results with tests and the actual user-facing workflow.
 
 Branching early and committing often will help you avoid digging a hole you can't get back out of when using an agent to implement an ADR or plan that you have written for front-end functionality.
 

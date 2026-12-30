@@ -88,7 +88,7 @@ Before writing any code, you should review the existing repository to understand
     Configuration for `pytest`. Notice how it handles the `--integration` flag to skip slow tests by default.
 
 8.  **AGENTS.md**  
-    When you get to the steps that ask you to use the copilot agentic AI while working in this repo, this file will be added to the context window of all interactions. This file gives an agent key context for successfully contributing to the file.
+    For the steps that allow agent assistance, check that your agent has read this file. Provide it as context if needed.
 
 
 ## 2. Implementation and Testing Steps
@@ -120,11 +120,11 @@ In this phase, you will implement the logic in `LinkStore`. **Do not edit `JSONF
 
 #### **Step 1: Implement `LinkStore.list()`**
 
-You are practicing test-driven development in this step. Implement your unit test(s) for `list` and implementation _without copilot agentic assistance_. Be sure your test(s) for `list` _fail_. Commit your failing tests following the instructions in the notice box above titled "Required `git` Commit Workflow for this Task".
+You are practicing test-driven development in this step. Implement your unit test(s) for `list` and implementation _without AI assistance_. Be sure your test(s) for `list` _fail_. Commit your failing tests following the instructions in the notice box above titled "Required `git` Commit Workflow for this Task".
 
 Now that you have failing test(s), work on improving your implementation and getting it to a passing test.
 
-Once you have passing tests and 100% coverage, try using a copilot agent to code review your unit test(s) and implementation of `list`, without making any direct changes to your code, and seeing if you agree with any critiques enough to use them. If there are critiques you are unsure of, use this as an opportunity to learn and reflect on your initial implementation or testing strategy. 
+Once you have passing tests and 100% coverage, try using a coding agent to code review your unit test(s) and implementation of `list`, without making any direct changes to your code, and seeing if you agree with any critiques enough to use them. If there are critiques you are unsure of, use this as an opportunity to learn and reflect on your initial implementation or testing strategy.
 
 0. Establish a branch for this step.
 1.  Write unit test(s) for `list()` in `test/store/test_link_store_unit.py`.
@@ -141,7 +141,7 @@ Once you have passing tests and 100% coverage, try using a copilot agent to code
 
 #### **Step 2: Implement `LinkStore.put()`**
 
-Follow the exact same process for implementing the `put` method as you did the `list` method above. Write your initial test(s) and implementation _without_ the assistance of the copilot agent.
+Follow the exact same process for implementing the `put` method as you did the `list` method above. Write your initial test(s) and implementation _without_ the assistance of your coding agent.
 
 0. Establish a branch for this step.
 1.  Write a unit test for `put()` in `test/store/test_link_store_unit.py`.
@@ -153,22 +153,22 @@ Follow the exact same process for implementing the `put` method as you did the `
 2. Commit your failing test(s).
 3. Implement `LinkStore.put()` to pass the test.
 4. Commit your passing test(s). Be sure the `run-qa.sh` script runs successfully and has 100% coverage.
-5. Have copilot perform a code review of just your implementation and tests and act on any suggestions you believe improve your code after investing the time and thought to understand them.
+5. Have your agent perform a code review of just your implementation and tests and act on any suggestions you believe improve your code after investing the time and thought to understand them.
 6. Make a final commit (if needed).
 7. Merge back into `main` with a merge commit.
 
 #### **Step 3: Implement `LinkStore.delete()`**
 
-For this step, you will gain experience working with a coding agent to help you draft unit tests that fail, before drafting an implementation that passes. You are following the same workflow as above, however, this time your goal is to have copilot write unit tests that fail first, _you_ review them and be sure the fail, then have copilot draft an implementation.
+For this step, you will gain experience working with a coding agent to help you draft unit tests that fail, before drafting an implementation that passes. You are following the same workflow as above, however, this time your goal is to have your agent write unit tests that fail first, _you_ review them and be sure the fail, then have your agent draft an implementation.
 
 0. Establish a branch for this step.
-1. Prompt copilot write a unit test for `delete()` in `test/store/test_link_store_unit.py` without modifying the implementation of `LinkStore.delete` because you want the tests to fail first.
-    * Be sure copilot does not implement `delete`'s functionality yet. If it does, revert the implementation and reject that change.
-    * Audit the test function(s) copilot generated and convince yourself they are correct and make sense. If you cannot, try getting to a point of feeling convinced whether that is through editing them yourself, attempting one more generation, or rewriting yourself by hand.
+1. Prompt your agent to write a unit test for `delete()` in `test/store/test_link_store_unit.py` without modifying the implementation of `LinkStore.delete` because you want the tests to fail first.
+    * Be sure your agent does not implement `delete`'s functionality yet. If it does, revert the implementation and reject that change.
+    * Audit the test function(s) your agent generated and convince yourself they are correct and make sense. If you cannot, try getting to a point of feeling convinced whether that is through editing them yourself, attempting one more generation, or rewriting yourself by hand.
     * Delete should persist the changes via JSONFileIO (similar to how `put` does).
     * Run the test to be sure it fails.
 2. Commit your failing test(s)
-3. Prompt copilot to implement `LinkStore.delete()` and run the qa script until all tests pass with 100% coverage.
+3. Prompt your agent to implement `LinkStore.delete()` and run the qa script until all tests pass with 100% coverage.
 4. Review the implementation. Modify and/or improve upon it if needed. Run the QA script yourself to convince yourself of any changes you made.
 5. Commit the passing implementation(s).
 8. Merge back into `main` with a merge commit.
@@ -196,13 +196,13 @@ Write this integration test without agentic assistance. Searching the web or eng
 6.  Implement the `persist` method in `src/store/json_file_io.py`.
 7.  Run the integration tests to be sure they pass. Run the QA script and be sure you have coverage.
 8.  Make a commit with your passing tests.
-9.  Engage with the copilot agent to code review your implementation and test. Act on any suggestions you understand and believe improve upon your first attempt.
+9.  Engage with your coding agent to code review your implementation and test. Act on any suggestions you understand and believe improve upon your first attempt.
 10. Make a final commit, if needed.
 11. Merge back into main with a merge commit.
 
 #### **Step 5: Unit Test for `JSONFileIO.persist()`**
 
-Now that you have a working implementation of `persist` that passes integration tests, your task moves to _unit_ testing `persist`. This will require a `patch` of the underlying file system functionality like we discussed in class. You should complete a first draft of this testing _without_ using copilot agent and can refer to the unit test for `load` for inspiration.
+Now that you have a working implementation of `persist` that passes integration tests, your task moves to _unit_ testing `persist`. This will require a `patch` of the underlying file system functionality like we discussed in class. You should complete a first draft of this testing _without_ using a coding agent and can refer to the unit test for `load` for inspiration.
 
 _Reflection question: Why might you want to add unit tests to `persist` even though you already have 100% coverage with integration tests?_ For some motivation, try running just your unit tests with a coverage report and see what you find:
 

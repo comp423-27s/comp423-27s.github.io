@@ -103,20 +103,17 @@ The project has no dependency manager in the dev container and a key dependency 
 
 When you begin work on a new concept: branch. Go ahead and make the new branch described in Commit Expectation #1 above to begin working on `adr001`. You will add your written ADR from TK01 (in markdown), the one where you decided on `uv`, as an appropriately named markdown file in the `docs/arch` directory. Once you have created your ADR file and saved it, go ahead and make the commit as described in Commit Expectation #2 above.
 
-After you've made that commit, your task is to setup this project with `uv` such that when a new dev container is created (or rebuilt) the `uv` package manager is installed in the dev container, configured, and dependencies are `sync`'ed ("synchronized" or _installed_). Since installing and configuring a dependency manager in a dev container contains some non-critical configuration knowledge, it is a reasonable task to work with the GitHub Copilot Agentic AI on. Based on the strategies discussed in LS02, you should open a new agent prompt for this task. 
-
-!!! info "Don't forget to claim Copilot Pro"
-    If you run into trouble prompting Copilot within VSCode, make sure you've claimed your Copilot Pro coupon! This is a separate step from accepting Github's Student Developer Pack. To claim your coupon, head to GitHub and navigate to your profile > Settings > Billing and Licensing > Education Benefits and follow the instructions, then restart VSCode for the changes to take effect.
+After you've made that commit, your task is to setup this project with `uv` such that when a new dev container is created (or rebuilt) the `uv` package manager is installed in the dev container, configured, and dependencies are `sync`'ed ("synchronized" or _installed_). Since installing and configuring a dependency manager in a dev container contains some non-critical configuration knowledge, it is a reasonable task to work with your coding agent on. Based on the strategies discussed in LS02, you should open a new agent prompt for this task.
 
 Try crafting an agentic prompt that includes the following context:
 
 1. Describes what you want the agent to do for you (hint: it's implementing your Architectural Design Record)
-2. Include your ADR001 file as input context explicitly, by referencing it with the `#` (hashtag) file search feature
+2. Include your ADR001 file as input context explicitly, by attaching it or referencing its path
 3. Some useful hints to consider using in your prompt:
     * Less is more when it comes to configuration, use adjectives to help describe "minimal", "simple", and "well documented"
     * Keep the focus of the task small: "Do not add any `uv` dependencies yet."
     * Indicate your level of familiarity with `uv` and ask it to walk you through its changes
-    * Use a state of the art model like Claude Sonnet 4.5 or GPT 5.2
+    * Choose a coding model included in your subscription.
 
 !!! warning "Do not rebuild your container until your agent task completes"
     The agent _should_ modify your project's `./devcontainer/devcontainer.json` file. As soon as it does, before the task actually completes, VS Code will surface a pop-up asking you to rebuild the container. Ignore it! You will be able to see that the agent task is still working through completing its attempt.

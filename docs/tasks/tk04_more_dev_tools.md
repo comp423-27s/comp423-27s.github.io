@@ -56,7 +56,7 @@ In your alternate timeline, you received the following email.
 
 In **Task 2**, you established the foundation of your project by selecting **`uv`** as your dependency manager and automatically installing it in your Dev Container. 
 
-For this task, we are moving from a "functioning" project to a "professional" one. You will extend your developer tooling to include automated guardrails that ensure code quality, consistency, and correctness. You will again write **Architectural Design Records (ADRs)** in your own words to justify your choices and use **Generative AI Agents (GitHub Copilot)** to implement them following a specific `git` workflow.
+For this task, we are moving from a "functioning" project to a "professional" one. You will extend your developer tooling to include automated guardrails that ensure code quality, consistency, and correctness. You will again write **Architectural Design Records (ADRs)** in your own words to justify your choices and use **a coding agent** to implement them following a specific `git` workflow.
 
 Your work in this task will follow your work in Task 2 and reuse the same git repository and dev container.
 
@@ -86,7 +86,7 @@ We were lenient on Git discipline in Task 2. For this task, **the workflow is a 
 
 1.  **Create a Feature Branch:** Branch off `main` (e.g., `adr002`).
 2.  **Research & Commit ADRs:** Decide on your tools. Write your ADRs in `docs/arch/`. **You must commit these ADRs to your branch before writing any implementation code with a `doc: ` prefix.**
-3.  **Engage the Agent:** Use GitHub Copilot (Agent Mode). Provide the ADRs as context and ask the agent to:
+3.  **Engage the Agent:** Use your coding agent. Provide the ADRs as context and ask the agent to:
     * Install the tools as **Development Dependencies** using `uv`.
     * Configure the devcontainer (`.devcontainer/devcontainer.json`) to enable the tools.
     * Produce as simple and straightforward of an implementation as possible, like a senior software engineer.

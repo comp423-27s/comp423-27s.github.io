@@ -18,4 +18,4 @@ Your team will design, implement, test, review, and demonstrate a maintainable f
 
 ## Scope and relative difficulty
 
-Prioritize a narrow, useful vertical slice over a large collection of features. Consider technical dependencies, user permissions, data changes, and a realistic plan to test and demonstrate the result. Optional model-dependent features must also have defined behavior when the model is unavailable, incorrect, or slow. No student is required to purchase model access or use a third-party API.
+Prioritize a narrow, useful vertical slice over a large collection of features. Consider technical dependencies, user permissions, data changes, and a realistic plan to test and demonstrate the result. Optional model-dependent features must also have defined behavior when the model is unavailable, incorrect, or slow. The [required coding subscription](../resources/syllabus.md#required-ai-coding-subscription) is for development. Your feature does not need to call a model or use a third-party AI API.
