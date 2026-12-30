@@ -97,6 +97,22 @@
   width: 100%;
 }
 
+.md-typeset table[data-timeline="course"] .timeline-week-row th {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  padding: .38rem .65rem;
+  font-size: .8rem;
+  font-weight: 700;
+  text-align: left;
+}
+.md-typeset table[data-timeline="course"] .timeline-week-row:not(:first-child) th {
+  border-top: .65rem solid var(--md-default-bg-color);
+}
+.md-typeset table[data-timeline="course"] .timeline-week-row span {
+  float: right;
+  font-weight: 500;
+}
+
 .md-typeset table[data-timeline="course"] tr.timeline-date-row td,
 .md-typeset table[data-timeline="thread"] tr.timeline-date-row td {
   background-color: color-mix(

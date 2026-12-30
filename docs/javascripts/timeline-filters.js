@@ -56,6 +56,29 @@
     status.setAttribute('role', 'status');
     toolbar.append(status);
 
+    // Treat ISO dates as UTC calendar days so DST cannot shift week boundaries.
+    const dayMs = 86400000;
+    function weekStart(iso) {
+      const date = new Date(iso);
+      return date.getTime() - ((date.getUTCDay() + 6) % 7) * dayMs;
+    }
+    const firstWeek = weekStart(rows[0].dataset.date);
+    const weekFormat = new Intl.DateTimeFormat('en-US', {
+      month: 'short', day: 'numeric', timeZone: 'UTC'
+    });
+
+    function appendWeek(start) {
+      const number = 1 + (start - firstWeek) / (7 * dayMs);
+      const row = body.insertRow();
+      row.className = 'timeline-week-row';
+      const cell = document.createElement('th');
+      cell.colSpan = 3;
+      const range = document.createElement('span');
+      range.textContent = weekFormat.formatRange(start, start + 6 * dayMs);
+      cell.append('Week ' + number + ' ', range);
+      row.append(cell);
+    }
+
     function render(view) {
       for (const button of tabs.children) {
         const active = button.dataset.view === view;
@@ -71,9 +94,12 @@
           a.querySelector('strong').textContent.localeCompare(b.querySelector('strong').textContent);
       });
       body.replaceChildren();
-      let previous;
+      let previous, previousWeek;
       for (const row of visible) {
-        const date = row.dataset.date;
+        const date = row.dataset[field];
+        const week = weekStart(date);
+        if (week !== previousWeek) appendWeek(week);
+        previousWeek = week;
         if (!byDue && date !== previous) body.append(headers.get(date));
         body.append(row);
         previous = date;
