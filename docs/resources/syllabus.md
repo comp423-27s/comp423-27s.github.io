@@ -120,6 +120,14 @@ You’ll complete some tasks in pairs. Follow each task’s instructions and mak
 
 Quizzes take about 20 minutes and ask you to apply what you learned from readings and tasks, including those you completed with a partner. Most quizzes are individual.
 
+#### Why the lowest of three averages?
+
+Taking the lowest of your three averages encourages you to develop proficiency in the aspect of the course you are least comfortable with.
+
+In an era when AI agents can accomplish increasingly sophisticated software engineering tasks on your behalf, it is especially important that you develop the knowledge and judgment necessary to direct, evaluate, and take responsibility for their work.
+
+*This grading approach is adapted from Carnegie Mellon University’s [15-122 course](https://www.cs.cmu.edu/~15122-archive/f26/about.shtml).*
+
 <span id="how-your-grade-is-calculated"></span>
 
 #### How your PPP grade is calculated
