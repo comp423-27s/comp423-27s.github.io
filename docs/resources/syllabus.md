@@ -122,12 +122,12 @@ Quizzes take about 20 minutes and ask you to apply what you learned from reading
 
 **Your grade is the lowest of three averages.** We calculate each average separately after dropping scores.
 
-**1. Drop the lowest scores.** Zeros are eligible for every drop.
+**1. Apply the drops.** We drop the two lowest reading scores and the lowest quiz score, including zeros. Every task score counts.
 
 | Category | Scores dropped |
 | --- | --- |
 | Readings (RD) | Lowest two |
-| Tasks (TK) | Lowest one |
+| Tasks (TK) | None |
 | Reading and task quizzes (QZ) | Lowest one |
 
 **2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R_{\mathrm{avg}}$ for readings, $T_{\mathrm{avg}}$ for tasks, and $Q_{\mathrm{avg}}$ for quizzes.
