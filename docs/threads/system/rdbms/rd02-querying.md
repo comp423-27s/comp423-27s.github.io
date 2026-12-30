@@ -8,7 +8,15 @@ date: 2027-02-26
 due: 2027-03-02
 ---
 
+<!-- Spring 2027 reading revision
+Remove the obsolete March 2 lecture prerequisite. Provide a reproducible banking demo entry point, connect it to the March 1 session and map one query to TK07. Distinguish SQLModel examples from CSXL conventions.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # Querying with SQLModel
+
+??? note "Why you're reading this"
+    As you migrate storage in TK07, you’ll translate queries between SQL and Python. Can you predict which records a query returns and when it reaches the database?
 
 In Reading 1 you wrote raw SQL — `SELECT`, `WHERE`, `ORDER BY`, `INSERT`, `UPDATE`, and aggregate functions — directly in `psql`. In the lecture on March 2nd, you saw how **SQLModel** maps Python classes to database tables and how a **Session** sends SQL to PostgreSQL on your behalf.
 

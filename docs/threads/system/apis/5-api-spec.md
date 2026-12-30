@@ -8,7 +8,15 @@ threads: ["System / APIs"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Separate authentication from resource authorization in the headers section. Contrast validation errors, 401 and 403. Coordinate the denied-request example with RD15A and keep this selection short enough for both on Feb 11.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # 5. Toward Designing and Formally Specifying APIs
+
+??? note "Why you're reading this"
+    Before writing TK06 routes, you and a partner need to agree on the contract. Could another student build a client from your description of inputs, responses and failures?
 
 Now that you have seen the key elements of HTTP at a conceptual level, across the entire request-response journey, let's focus in on how API designers generally use the inputs from a request. Additionally, let's look at how responses are designed.
 

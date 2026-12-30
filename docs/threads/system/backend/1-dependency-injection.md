@@ -8,7 +8,15 @@ threads: ["System / Backend"]
 authors: ["Kris Jordan"]
 ---
 
+<!-- Spring 2027 reading revision
+Use the same verified starter as RD16. Test both clone commands and the transition into RD19. Ask which dependency to override and what the result can establish.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # 1. Introduction to Dependency Injection in FastAPI
+
+??? note "Why you're reading this"
+    In TK06, you’ll test a service without relying on the usual storage implementation. Look for the point where you can supply a different dependency without changing the route’s behavior.
 
 ## What is Dependency Injection?
 

@@ -8,8 +8,16 @@ date: 2027-03-01
 due: 2027-03-16
 ---
 
+<!-- Spring 2027 reading revision
+Identify the small excerpt used in class March 1 and the follow-up due March 16. Focus on foreign keys, relationships, joins and deletion policy in CSXL event registration. Leave advanced ORM behavior as reference.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # Relationships: Defining, Querying and Mutating
 
+
+??? note "Why you're reading this"
+    In Sprint 0 you’ll extend an existing schema. Follow the relationship between users and events and consider what should happen to registrations if an event is deleted.
 
 ## Learning Objectives
 

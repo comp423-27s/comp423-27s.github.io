@@ -8,7 +8,15 @@ threads: ["Teamwork / Communication", "System / APIs"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Rework around spoken and written engineering updates. Contrast weak and actionable blocker reports, expected vs observed behavior, explaining a tradeoff and responding to a review. Include a simulator handoff that separates an agent’s claims from independent evidence.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # 1. Communication in the Software Development Lifecycle
+
+??? note "Why you're reading this"
+    Your classmates depend on clear updates during the simulator and CSXL project. What would a teammate need to know to reproduce a problem and help you make a decision?
 
 Effective communication is critical throughout the software development life cycle (SDLC). Whether a client is requesting a feature or multiple teams are collaborating on a project, intentional communication strategies help ensure that everyone remains on the same page. Poor communication, on the other hand, can lead to misunderstandings, delays, and even project failure.
 

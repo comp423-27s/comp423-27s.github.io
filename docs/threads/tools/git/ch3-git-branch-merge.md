@@ -2,13 +2,21 @@
 code: RD07
 title: Branching and Merging
 date: 2027-01-11
-due: 2027-01-13
+due: 2027-01-12
 type:  reading
 threads: ["Tools / git"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Scope Jan 12 preparation to HEAD, branch references, fast-forward vs merge commits and a small graph prediction for LS03. Put cleanup and extended command examples in reference. Preserve time for TK01–02.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # Ch. 3 Branching and Merging
+
+??? note "Why you're reading this"
+    For the January 13 Git practice, you’ll draw how branches move. Can you predict when Git will create a merge commit and when it can simply move a branch pointer?
 
 Imagine this: you're working on a project like a collaborative web app, and you want to test out a bold new feature—maybe integrating a third-party login system—without disrupting the stable version already in use by other team members. In software teams, branching allows experimentation like this without risk. Or maybe you're part of a team, and multiple people are working on different features at the same time. How do you keep everything organized and avoid stepping on each other's toes? That’s where **branching** and **merging** come in—two of Git’s most powerful features.
 

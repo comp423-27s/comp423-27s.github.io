@@ -10,6 +10,9 @@ authors: [Kris Jordan]
 
 # Ch. 2 Fundamental `git` Subcommands
 
+??? note "Why you're reading this"
+    TK01–02 asks you to document and implement a decision. Use these commands to check what changed, stage just the intended files and verify the resulting commit.
+
 This is a hands-on tutorial! Follow along by running all the commands as we go. By the end, you’ll have a solid foundation of the most fundamental `git` operations.
 
 By the end of this chapter, you’ll know what a subcommand is and have worked with several essential `git` subcommands:

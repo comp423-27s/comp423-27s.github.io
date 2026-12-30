@@ -8,7 +8,15 @@ date: 2027-02-26
 due: 2027-03-01
 ---
 
+<!-- Spring 2027 reading revision
+Prioritize keys, constraints, joins, transactions and ACID. Contrast a duplicate registration with two users racing for the last seat. Explain why checking capacity alone can fail. Move extensive Docker setup to reference.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # SQL Primer for COMP423
+
+??? note "Why you're reading this"
+    You’ll reason about competing registrations and update data in TK07. Which rules can the database enforce with a key, and which require coordinating multiple writes?
 
 ## Learning Objectives
 

@@ -8,6 +8,14 @@ threads: ["SDE / Testing", "System / APIs", "System / Backend"]
 authors: ["Kris Jordan"]
 ---
 
+<!-- Spring 2027 reading revision
+Extend the testing example to check a denial and unchanged stored state with a synthetic caller. Connect to the Feb 22 lab while keeping the short-link routes public.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
+??? note "Why you're reading this"
+    TK06 requires tests at several levels. If a route works in isolation but fails through the API, which test would expose the difference?
+
 This tutorial follows the previous tutorial on [Dependency Injection](1-dependency-injection.md) in FastAPI. Go ahead and reopen that tutorial to pick up from there.
 
 This tutorial assumes you are versed in mocking and patching, which covered in the last unit of the course.

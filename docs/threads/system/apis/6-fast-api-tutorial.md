@@ -8,7 +8,15 @@ threads: ["System / APIs"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Verify and pin the FastAPI tutorial revision for Spring 2027. Test a fresh checkout through startup, a successful request and validation failure. Coordinate the setup with RD17 and RD19.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # 6. FastAPI and Pydantic Tutorial
+
+??? note "Why you're reading this"
+    TK06 turns a user story into a working endpoint. Trace how a request becomes a typed value and what a client sees when validation fails.
 
 FastAPI is a modern, fast (high-performance), standards-first web framework for Python.
 It's designed around modern Python features such as type annotations (like you used in COMP110). FastAPI helps you both _specify_ and build RESTful HTTP APIs quickly.

@@ -9,6 +9,9 @@ threads: ["Teamwork / Coordination", "System / Backend"]
 
 # CSXL onboarding
 
+??? note "Why you're reading this"
+    The March 17 maintenance lab assumes you can open CSXL locally. Trace one action with demo data and bring the first setup problem you can reproduce.
+
 Available March 5 for reference. Start together March 15. No preparation is due over spring break.
 
 ## Run the application locally

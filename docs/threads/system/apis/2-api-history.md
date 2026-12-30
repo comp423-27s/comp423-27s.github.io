@@ -1,14 +1,18 @@
 ---
-code: RD10
 title: Advancements in Communication between Computing Systems
-date: 2027-01-22
-due: 2027-01-24
-type:  reading
 threads: ["System / APIs"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Keep this historical survey as optional background. The assigned RD10 now covers conceptual decomposition. Revisit the numbered API chapter headings together when the sequence is revised.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # 2. Advancements in Communication between Computing Systems
+
+??? note "Why you're reading this"
+    When you compare communication patterns, consider which earlier constraints still affect how a client and server exchange information.
 
 As we turn our attention to communication between systems, that software engineers design and implement, it is helpful to have some historical context. Just as structured communication enables humans to align on shared goals, advances in computing systems have focused on making the exchange of information between machines more structured, scalable, and reliable. This history lays the foundation for understanding how modern APIs play a central role in today’s interconnected digital world.
 

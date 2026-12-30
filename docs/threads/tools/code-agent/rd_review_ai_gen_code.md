@@ -10,6 +10,9 @@ authors: [Kris Jordan]
 
 # Review AI-generated Code
 
+??? note "Why you're reading this"
+    An agent can report success after installing a dependency only in its own container. Before submitting TK01–02, decide what evidence would convince you the change works from a clean checkout.
+
 Suppose you ask Codex to add a dependency to a project. It reports that the app now runs and shows a passing test. A teammate opens the same commit in a fresh Dev Container and gets a missing module error. What evidence would have caught this before the change was merged?
 
 ## Review the change

@@ -8,6 +8,9 @@ threads: Course
 authors: [Kris Jordan]
 ---
 
+??? note "Why you're reading this"
+    Your first week involves setup, readings and decisions about how to use a coding agent. Find the rules you’ll need when a partner contributes code, a deadline slips or you want to check your PPP grade.
+
 !!! warning "Spring 2027 draft"
     Enrollment and submission links, the quiz schedule, and final exam and presentation times are provisional. Do not use prior-term submission links.
 

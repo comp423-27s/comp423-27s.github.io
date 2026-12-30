@@ -8,8 +8,16 @@ date: 2027-03-04
 due: 2027-03-05
 ---
 
+<!-- Spring 2027 reading revision
+Provide a verified orm-demo link or self-contained fixtures. Tie test isolation and persisted-state assertions to TK07. Make clear the March 3 lab precedes this follow-up.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # Testing with Databases
 
+
+??? note "Why you're reading this"
+    A TK07 test can pass by itself and fail in a suite. Look for ways to isolate the data and verify what was actually stored after a request.
 
 ## Learning Objectives
 

@@ -1,14 +1,18 @@
 ---
-code: RD11
 title: "Human Communication and API Design: A Shared Foundation"
-date: 2027-01-22
-due: 2027-01-25
-type:  reading
 threads: ["System / APIs", "Teamwork / Communication"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Keep this analogy as optional background. Carry its useful examples of audience, shared vocabulary and feedback into the new RD11 on layers and contracts.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # 3. Human Communication and API Design: A Shared Foundation
+
+??? note "Why you're reading this"
+    A teammate and an API client both rely on shared expectations. How can a clear response help each recover from a misunderstanding?
 
 Building on the importance of communication in the software development life cycle, we now turn our attention to APIs—**Application Programming Interfaces**. Just as intentional communication strategies help teams of humans align and collaborate, APIs serve as the structured communication layer that allows different software systems to work together effectively.
 

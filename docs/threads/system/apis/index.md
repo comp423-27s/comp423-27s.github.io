@@ -16,3 +16,8 @@ Design explicit request and response contracts, including errors and authorizati
     In this sequence of readings, we’ll explore how communication, both among humans and between systems, is the key to creating shared understanding. We’ll emphasize that learning to communicate effectively in both domains is a skill that will not only make you a better software engineer but also prepare you for success in any career.
 
 {% include "_includes/thread_table.html" %}
+
+## Optional background
+
+- [History of communication between computing systems](2-api-history.md)
+- [Human communication and API design](3-api-design.md)

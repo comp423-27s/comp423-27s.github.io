@@ -1,14 +1,22 @@
 ---
 code: RD14
 title: "Key Concepts in HTTP"
-date: 2027-02-10
-due: 2027-02-11
+date: 2027-02-05
+due: 2027-02-09
 type:  reading
 threads: ["System / APIs"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Correct the PATCH row. Idempotency depends on the operation (RFC 5789 §2). Add a Network panel example tracing method, URL, status and body to the Feb 3 debugging workflow. Distinguish presenting credentials from granting access.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # 4. Key Concepts in HTTP
+
+??? note "Why you're reading this"
+    In the API lessons, you’ll use the browser’s Network panel to investigate a failed request. Which details tell you what the client asked for and how the server responded?
 
 Have you ever wondered how your favorite apps communicate with servers behind the scenes? When you leave a comment on Instagram, how does the server know which post you’re commenting on and what you wrote? In this section, we'll explore how modern software systems communicate via HTTP (Hypertext Transfer Protocol), focusing on APIs (Application Programming Interfaces) and the structure that makes it all work.
 

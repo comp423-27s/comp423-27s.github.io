@@ -8,6 +8,14 @@ threads: ["Career / Ethics"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Assign the short code plus selected clauses about privacy and responsibility. Add a CSXL case about reporting a student-data exposure. Keep the complete code for reference.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
+??? note "Why you're reading this"
+    A CSXL bug report might contain another student’s private information. Which professional duties should guide what you share, whom you notify and what you leave out?
+
 ## Software Engineering Code of Ethics and Professional Practice (Short Version)
 
 ### PREAMBLE

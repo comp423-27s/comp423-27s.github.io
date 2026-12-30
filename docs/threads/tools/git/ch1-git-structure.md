@@ -10,6 +10,9 @@ authors: [Kris Jordan]
 
 # Ch. 1 Core Concepts of a `git` Repository
 
+??? note "Why you're reading this"
+    In the Git diagram practice, you’ll predict what a commit contains. If you edit a file after staging it, which version will your teammate see in that commit?
+
 `git` becomes much easier to learn and operate with a high-level understanding of its organization and data structure design.
 
 ## Snapshots, Not Diffs

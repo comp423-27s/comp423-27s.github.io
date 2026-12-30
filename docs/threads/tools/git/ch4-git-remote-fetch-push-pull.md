@@ -8,7 +8,15 @@ threads: ["Tools / git", "Teamwork / Coordination"]
 authors: [Kris Jordan]
 ---
 
+<!-- Spring 2027 reading revision
+Center a shared-repository scenario on fetch, divergent histories, resolving a conflict, opening a small PR and responding to a teammate. Move repeated setup commands to reference.
+When revising, identify purpose, required sections, optional references, estimated effort and a self-check tied to the next activity.
+-->
+
 # Ch. 4 Git Collaboration: Working with Remote Repositories
+
+??? note "Why you're reading this"
+    When you and a partner change the same project, your local history may lag behind theirs. How would you inspect their work and decide what to merge before pushing yours?
 
 In today's software development world, writing code is rarely a solo endeavor. Whether you're contributing to open source projects, working on a team assignment, or collaborating with others across the globe, you'll need to share your code and coordinate with other developers. This is where Git's collaboration features become essential - they're the foundation of modern software development practices.
 
