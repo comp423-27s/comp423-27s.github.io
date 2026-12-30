@@ -3,8 +3,8 @@ code: SP00
 title: "Technical Specification of Data Tables and API"
 date: 2027-03-22
 due: 2027-03-29
-type:  reading
-threads: ["System / APIs"]
+type: sprint
+threads: ["System / RDBMS", "System / APIs", "Design"]
 authors: [Kris Jordan]
 ---
 

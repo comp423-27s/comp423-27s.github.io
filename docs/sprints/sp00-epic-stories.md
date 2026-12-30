@@ -4,7 +4,7 @@ title: Part 1 - An Epic Tale of Short Stories
 date: 2027-03-17
 due: 2027-03-29
 type: sprint
-threads: ["Design", "Teamwork"]
+threads: ["Design / Requirements", "Design / Prototyping", "Teamwork / Communication"]
 authors: [Kris Jordan]
 ---
 

@@ -4,7 +4,7 @@ title: "Human Communication and API Design: A Shared Foundation"
 date: 2027-01-22
 due: 2027-01-26
 type:  reading
-threads: ["System / APIs"]
+threads: ["System / APIs", "Teamwork / Communication"]
 authors: [Kris Jordan]
 ---
 

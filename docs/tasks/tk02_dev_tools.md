@@ -4,7 +4,7 @@ title: Implement a Dependency Manager ADR with an Agent
 date: 2027-01-11
 due: 2027-01-14
 type: task
-threads: ["SDE / ADR", "Tools / Code Agent"]
+threads: ["SDE / ADR", "Tools / IDE", "Tools / Code Agent"]
 authors: [Kris Jordan]
 ---
 
@@ -107,7 +107,7 @@ After you've made that commit, your task is to setup this project with `uv` such
 
 Try crafting an agentic prompt that includes the following context:
 
-1. Describes what you want the agent to do for you (hint: it's implementing your Architectural Design Record)
+1. Describes what you want the agent to do for you (hint: it's implementing your Architecture Decision Record)
 2. Include your ADR001 file as input context explicitly, by attaching it or referencing its path
 3. Some useful hints to consider using in your prompt:
     * Less is more when it comes to configuration, use adjectives to help describe "minimal", "simple", and "well documented"

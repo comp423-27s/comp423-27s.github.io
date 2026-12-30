@@ -1,6 +1,7 @@
 ---
 code: RD21
 title: "Querying with SQLModel"
+type: reading
 threads: ["System / RDBMS"]
 authors: [Kris Jordan]
 date: 2027-03-01

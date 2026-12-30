@@ -4,7 +4,7 @@ title: Communicating in the Software Development Lifecycle
 date: 2027-01-22
 due: 2027-01-26
 type:  reading
-threads: ["System / APIs", "Design / Communication"]
+threads: ["Teamwork / Communication", "System / APIs"]
 authors: [Kris Jordan]
 ---
 
@@ -26,7 +26,7 @@ Good communication helps:
 Some high-level strategies and concerns are pervasive in software development. We will explore these in more depth as the course goes on, but it is worth highlighting a few now:
 
 1. **Using Shared _Resources_ (e.g. artifacts like files and documents)**
-    - Architectural Design Records, Design documents, technical specifications, and wireframes help clarify ideas.
+    - Architecture Decision Records, Design documents, technical specifications, and wireframes help clarify ideas.
     - These artifacts act as shared _resources_, ensuring all stakeholders are able to rally around the same ideas _before_ they are built. This idea is not new to software development, think of blue prints and artistic renderings of buildings and spaces in the construction industry as a predecessor.
 
 2. **Choosing the Right Medium for the Message**

@@ -1,14 +1,25 @@
 {% set thread = course_threads[thread_name] %}
 # {{ thread.name }}
 
+[Agenda](../../index.md) / [All threads](../course/index.md) / {{ thread.name }}
+
 **{{ thread.question }}**
 
-## What you’ll practice
+## Topics
 
-{% include "_includes/competencies.html" %}
+<div class="topic-links">
+{% for key, name in thread.topics.items() %}
+<a class="thread-pill thread-pill--{{ thread_name|lower }}" href="{{ key|thread_slug }}/">{{ name }}</a>
+{% endfor %}
+</div>
 
-## Engineering judgment in practice
+??? info "What you’ll practice"
+{% for skill, outcome in thread.skills.items() %}
+    * **{{ skill }}.** {{ outcome }}
+{%- endfor %}
 
-Imagine CSXL is adding workshop reservations. {{ thread.example }}
+    **Engineering judgment in practice.** Imagine CSXL is adding workshop reservations. {{ thread.example }}
 
-[Explore all six course threads](../../resources/syllabus.md#course-objectives)
+    [Explore all 18 competencies](../../resources/syllabus.md#course-objectives)
+
+{% include "_includes/thread_table.html" %}

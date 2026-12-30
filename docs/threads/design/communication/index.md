@@ -1,7 +1,3 @@
-# Technical Communication
+# Technical communication
 
-Communicate requirements and design decisions in ways teammates and agents can verify.
-
-{% set thread_name = "Design / Communication" %}
-{% set css_class = get_thread_css_class(thread_name) %}
-{% include "_includes/thread_table.html" %}
+[Technical communication now lives under Collaboration](../../teamwork/communication/index.md). You can also [browse Design Process](../index.md) for requirements, wireframes, and usability.

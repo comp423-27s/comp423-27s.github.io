@@ -3,7 +3,7 @@ code: LAB00
 title: "Sprint 0 Design Lab and Peer Critique"
 date: 2027-03-24
 type: lesson
-threads: ["Design", "System / RDBMS", "Teamwork"]
+threads: ["Teamwork / Communication", "Design", "System / RDBMS"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1CJU-B1niTwB_5QP8qVoJjbmxeItEZDtVhUslQqQ2FUM/edit?usp=sharing

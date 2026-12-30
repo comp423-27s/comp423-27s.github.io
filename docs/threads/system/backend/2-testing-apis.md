@@ -4,7 +4,7 @@ title: "Unit, Integration, and E2E Testing API Routes"
 date: 2027-02-17
 due: 2027-02-19
 type:  reading
-threads: ["System / Backend"]
+threads: ["SDE / Testing", "System / APIs", "System / Backend"]
 authors: ["Kris Jordan"]
 ---
 

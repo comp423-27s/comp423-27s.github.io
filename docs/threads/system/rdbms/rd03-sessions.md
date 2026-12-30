@@ -1,6 +1,7 @@
 ---
 code: RD22
 title: "Engines, Sessions, and Transactions in SQLModel/SQLAlchemy"
+type: reading
 threads: ["System / RDBMS"]
 authors: [Kris Jordan]
 date: 2027-03-01

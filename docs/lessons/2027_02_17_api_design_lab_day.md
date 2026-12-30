@@ -3,7 +3,7 @@ code: LS12
 title: API Design Lab Day 
 date: 2027-02-17
 type: lesson
-threads: ["System / Backend"]
+threads: ["System / APIs", "Design"]
 authors: [Kris Jordan]
 url: tbd
 links:

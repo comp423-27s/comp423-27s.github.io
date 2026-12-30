@@ -2,7 +2,7 @@
 code: LS21
 type: lesson
 title: "Container Fundamentals and CSXL Feature Discovery"
-threads: ["System / Containers", "Design"]
+threads: ["System / Containers", "Design / Requirements"]
 authors: [Kris Jordan]
 date: 2027-03-19
 due: 2027-03-22

@@ -1,5 +1,6 @@
 """Validate the rendered Spring 2027 agenda and local targets."""
-from collections import Counter
+from collections import Counter, defaultdict
+from html import unescape
 from datetime import date, timedelta
 from pathlib import Path
 import re
@@ -52,3 +53,57 @@ for row in rows:
         assert path.is_file(), f"Broken agenda target: {href}"
         count += 1
 print(f"{len(actual_meetings)} instructional dates; {len(rows)} agenda items; all {count} local agenda targets resolve")
+
+# A working agenda link alone doesn't guarantee the item is on the destination
+# page. Check labels, categories and membership in both topic and parent lists.
+threads = yaml.safe_load(Path("competencies.yml").read_text())
+labels = {}
+for key, thread in threads.items():
+    base = f"/threads/{key.lower()}/"
+    labels[base] = thread["name"]
+    parent = (site / base.strip("/") / "index.html").read_text()
+    for topic, label in thread["topics"].items():
+        slug = topic.lower().replace(" ", "-")
+        assert f'href="{slug}/">{label}</a>' in parent, (base, label)
+        labels[base + slug + "/"] = label
+
+assert len(set(labels.values())) == len(labels), "Ambiguous topic label"
+for link in re.findall(r'<a href="([^"]+)" class="md-tabs__link"', html):
+    assert (site / link.strip("/") / "index.html").is_file(), link
+
+
+def entry(row):
+    code = re.search(r"<strong>([^<]+)</strong>", row)[1]
+    title = unescape(row.split("</strong>", 1)[1].split("</td>", 1)[0])
+    title = title.split("<small")[0].split("<span")[0]
+    return code, " ".join(re.sub("<[^>]*>", "", title).split())
+
+expected = defaultdict(Counter)
+categories = {"RD": "readings", "TK": "exercises", "SP": "project-sprints",
+              "LS": "lessons", "LAB": "lessons"}
+for row in rows:
+    code, title = entry(row)
+    targets = set()
+    for route, label in re.findall(r'<a href="([^"]+)" class="thread-pill [^>]+>([^<]+)</a>', row):
+        if route == "/threads/course/":
+            continue
+        assert labels[route] == unescape(label), (route, label)
+        parent = "/".join(route.split("/")[:3]) + "/"
+        targets.update((route, parent))
+    if code.startswith(("TK", "SP", "RD")) and code != "RD00":
+        assert targets, f"{code} {title} has no teaching thread"
+    for target in targets:
+        category = categories[re.match("[A-Z]+", code)[0]]
+        expected[target][category, code, title] += 1
+
+for route, label in labels.items():
+    page = (site / route.strip("/") / "index.html").read_text()
+    assert f'>{label}</h1>' in page, route
+    actual = Counter()
+    for section in page.split('<h2 id="')[1:]:
+        category = section.split('"', 1)[0]
+        for row in re.findall(r'<tr class="timeline-item-row".*?</tr>', section, re.S):
+            actual[category, *entry(row)] += 1
+    assert expected[route] and actual == expected[route], (
+        route, "missing", expected[route] - actual, "extra", actual - expected[route])
+print(f"{len(threads)} threads and {len(labels)-len(threads)} topics match the agenda")

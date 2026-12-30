@@ -3,7 +3,7 @@ code: LS14
 title: Testing with Dependency Injection
 date: 2027-02-22
 type: lesson
-threads: ["System / Backend"]
+threads: ["System / Backend", "SDE / Testing"]
 authors: [Kris Jordan]
 url: tbd
 links:

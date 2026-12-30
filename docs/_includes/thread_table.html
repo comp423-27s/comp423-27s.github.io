@@ -1,45 +1,40 @@
 {% set all_items = get_pages_for_thread(thread_name) %}
+{% set css_class = get_thread_css_class(thread_name) %}
 {% set categories = [
     ("reading", "Readings"),
     ("lesson", "Lessons"),
-    ("task", "Tasks"),
+    ("task", "Exercises"),
     ("sprint", "Project sprints")
 ] %}
-
 {% for type_key, type_label in categories %}
-{% set category_items = [] %}
-{% for item in all_items %}
-{% if item.type|lower == type_key %}
-    {% set _ = category_items.append(item) %}
-{% endif %}
-{% endfor %}
-
+{% set category_items = all_items | selectattr("type", "equalto", type_key) | list %}
 {% if category_items %}
-<h2>{{ type_label }}</h2>
+
+## {{ type_label }}
 
 <div class="thread-context thread-border--{{ css_class }}">
 <table data-timeline="thread" class="thread-table--{{ css_class }}">
-    <thead>
-    <tr>
-        <th scope="col">Topic</th>
-    </tr>
-    </thead>
-    <tbody>
-    {% for item in category_items %}
+  <thead><tr><th scope="col">{{ "Class" if type_key == "lesson" else "Posted" }}</th><th scope="col">Topic</th><th scope="col">Due</th></tr></thead>
+  <tbody>
+  {% for item in category_items %}
     <tr class="timeline-item-row" data-date="{{ item.date }}">
-        <td>
+      <td><time datetime="{{ item.date }}">{{ item.date.strftime("%b %-d") }}</time></td>
+      <td>
         <strong>{{ item.code }}</strong>
         {% if item.url == "tbd" %}
-            {{ item.title }}
+        {{ item.title }}{% if not item.links %} <small>Materials pending</small>{% endif %}
         {% else %}
-            <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
         {% endif %}
-        </td>
+        {% if item.links %}
+        <small class="lesson-links">{% for link in item.links %}<a href="{{ link.url }}">{{ link.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</small>
+        {% endif %}
+      </td>
+      <td>{% if item.due %}<time datetime="{{ item.due }}">{{ item.due.strftime("%b %-d") }}</time>{% else %}—{% endif %}</td>
     </tr>
-    {% endfor %}
-    </tbody>
+  {% endfor %}
+  </tbody>
 </table>
 </div>
 {% endif %}
 {% endfor %}
-

@@ -3,7 +3,7 @@ code: LS20
 title: "Sprint 0 Kickoff and ORM Relationships"
 date: 2027-03-17
 type: lesson
-threads: ["System / RDBMS", "Design", "Teamwork"]
+threads: ["System / RDBMS", "Design / Requirements", "Teamwork / Coordination"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1hW_kNtolkp9MqBc9TCBOD0sLIo2G5jFndTnXrGyag1Y/edit?usp=sharing

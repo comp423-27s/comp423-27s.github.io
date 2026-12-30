@@ -4,7 +4,7 @@ title: Docker, VS Code, Dev Containers, Coding Agent, and GitHub Education Setup
 date: 2027-01-06
 due: 2027-01-11
 type: task
-threads: ["Tools / IDE"]
+threads: ["Tools / IDE", "Tools / Code Agent"]
 authors: [Kris Jordan]
 ---
 

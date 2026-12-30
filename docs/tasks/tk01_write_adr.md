@@ -69,7 +69,7 @@ Rather than "picking the right tool," the goal is to:
 * understand *why* teams might choose one approach over another,
 * practice reading real documentation,
 * engage an LLM as a learning tool _with curiosity_, **not** with laziness,
-* and document decisions using **Architectural Design Records (ADRs)**.
+* and document decisions using **Architecture Decision Records (ADRs)**.
 
 You will ultimately submit **two ADRs**:
 
@@ -82,7 +82,7 @@ Each assuming a plausible but different project context.
 
 By completing this assignment, you will gain experience with:
 
-1. Writing **Architectural Design Records (ADRs)**.
+1. Writing **Architecture Decision Records (ADRs)**.
 2. Reading and extracting meaning from **open-source documentation**.
 3. Understanding the **role of package managers** in Python projects.
 4. Using an **LLM to learn unfamiliar technical concepts** and clarify trade-offs.

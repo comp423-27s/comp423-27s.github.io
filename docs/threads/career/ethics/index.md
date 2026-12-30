@@ -1,5 +1,6 @@
-# Ethics
-
 {% set thread_name = "Career / Ethics" %}
-{% set css_class = get_thread_css_class(thread_name) %}
+{% include "_includes/topic_intro.html" %}
+
+Consider who a decision affects and how you will protect users and their data.
+
 {% include "_includes/thread_table.html" %}

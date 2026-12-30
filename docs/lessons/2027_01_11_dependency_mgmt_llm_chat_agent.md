@@ -3,7 +3,7 @@ code: LS02
 title: "Dependency Managers, Agent Task Contracts, and Reproducibility"
 date: 2027-01-11
 type: lesson
-threads: ["Tools / Code Agent", "SDE / ADR"]
+threads: ["Tools / IDE", "Tools / Code Agent", "SDE / ADR"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1ShzMGnhVumS_w34knxwcjK8vzJNafDTPTXhlrMoCcFI/edit?usp=sharing

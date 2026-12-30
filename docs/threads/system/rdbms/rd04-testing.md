@@ -1,7 +1,8 @@
 ---
 code: RD23
 title: "Testing with Databases"
-threads: ["System / RDBMS"]
+type: reading
+threads: ["System / RDBMS", "SDE / Testing"]
 authors: ["Kris Jordan"]
 date: 2027-03-04
 due: 2027-03-05

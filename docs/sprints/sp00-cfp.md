@@ -3,7 +3,7 @@ code: SP00
 title: Call for Proposals
 date: 2027-03-17
 type: sprint
-threads: ["Design"]
+threads: ["Design / Requirements"]
 authors: [Kris Jordan]
 ---
 

@@ -3,7 +3,7 @@ code: LS22
 title: "CSXL Stories, Wireframes, and Acceptance Criteria"
 date: 2027-03-22
 type: lesson
-threads: ["Design", "System / APIs", "SDE / Testing"]
+threads: ["Design / Requirements", "Design / Prototyping", "SDE / Testing"]
 authors: [Kris Jordan]
 links:
     - 2026 slides (feature design): https://docs.google.com/presentation/d/1_7vv-ig5lhASO7z3LTUE-_5_MTCyKW2g8xliuNO8Vrk/edit?usp=sharing

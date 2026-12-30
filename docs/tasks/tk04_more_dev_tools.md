@@ -4,7 +4,7 @@ title: Professionalizing the Developer Environment
 date: 2027-01-20
 due: 2027-01-26
 type: task
-threads: ["SDE / ADR", "Tools / Code Agent"]
+threads: ["Tools / Testing", "SDE / ADR", "Tools / Code Agent"]
 authors: [Kris Jordan]
 ---
 
@@ -56,7 +56,7 @@ In your alternate timeline, you received the following email.
 
 In **Task 2**, you established the foundation of your project by selecting **`uv`** as your dependency manager and automatically installing it in your Dev Container. 
 
-For this task, we are moving from a "functioning" project to a "professional" one. You will extend your developer tooling to include automated guardrails that ensure code quality, consistency, and correctness. You will again write **Architectural Design Records (ADRs)** in your own words to justify your choices and use **a coding agent** to implement them following a specific `git` workflow.
+For this task, we are moving from a "functioning" project to a "professional" one. You will extend your developer tooling to include automated guardrails that ensure code quality, consistency, and correctness. You will again write **Architecture Decision Records (ADRs)** in your own words to justify your choices and use **a coding agent** to implement them following a specific `git` workflow.
 
 Your work in this task will follow your work in Task 2 and reuse the same git repository and dev container.
 

@@ -2,23 +2,24 @@
 title: Foundations of Software Engineering
 hide:
   - navigation
+  - toc
 ---
 
 # Agenda {: #agenda-title}
 
-[Explore the six course threads](resources/syllabus.md#course-objectives) and how they develop your **engineering judgment**.
+[Syllabus](resources/syllabus.md) · [Explore the six course threads](threads/course/index.md) · [Study guides](threads/course/index.md#study-guides) · [CSXL project schedule](sprints/sp00-cfp.md#six-weeks-in-csxl)
 
-[CSXL project schedule](sprints/sp00-cfp.md#six-weeks-in-csxl) · March 15–April 26
-
-!!! note "Spring 2027 planning calendar"
+??? note "Provisional dates and 2026 reference materials"
     Provisional Spring 2027 plan (MWF, Jan 6–Apr 26). Topics and deadlines may change. 2026 slides/recordings are reference material; current submission links and final presentations/exam timing are TBD during Apr 28–May 6. [UNC academic calendar](https://catalog.unc.edu/academic-calendar/).
+
+<div id="agenda-views"></div>
 
 <table data-timeline="course">
   <thead>
     <tr>
       <th scope="col">Topic</th>
       <th scope="col">Due</th>
-      <th scope="col">Threads</th>
+      <th scope="col">Threads and topics</th>
     </tr>
   </thead>
   <tbody>
@@ -34,7 +35,7 @@ hide:
       <td>
         <strong>{{ item.code }}</strong>
         {% if item.url == "tbd" %}
-        {{ item.title }}
+        {{ item.title }}{% if not item.links and item.code != "CAL" and "TBD" not in item.title %} <small>Materials pending</small>{% endif %}
         {% else %}
         <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
         {% endif %}
@@ -43,7 +44,7 @@ hide:
         {% endif %}
       </td>
       <td class="timeline-due">{% if item.due %}{{ item.due | format_due_date }}{% endif %}</td>
-      <td>{{ item.threads | format_threads }}</td>
+      <td>{% if item.code != "CAL" %}{{ item.threads | format_threads }}{% endif %}</td>
     </tr>
   {% endfor %}
   </tbody>

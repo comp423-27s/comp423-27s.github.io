@@ -2,278 +2,114 @@
   "use strict";
 
   function initTimelineFilters() {
-    const timeline = document.querySelector('table[data-timeline="course"]');
-    if (!timeline) return;
-    
-    // Prevent double initialization
-    if (timeline.hasAttribute('data-timeline-initialized')) return;
-    timeline.setAttribute('data-timeline-initialized', 'true');
+    const table = document.querySelector('table[data-timeline="course"]');
+    if (!table || table.dataset.timelineInitialized) return;
+    table.dataset.timelineInitialized = 'true';
 
-  // --- 1. Setup UI Components ---
+    const body = table.tBodies[0];
+    const rows = Array.from(body.querySelectorAll('.timeline-item-row'));
+    if (!rows.length) return;
 
-  // Create Filter UI (Due Soon)
-  const filterContainer = document.createElement('div');
-  filterContainer.className = 'timeline-filter-container';
-  filterContainer.innerHTML = `
-    <div class="timeline-filter-item">
-      <label class="timeline-switch">
-        <input type="checkbox" id="filter-due-soon">
-        <span class="timeline-switch-slider"></span>
-      </label>
-      <label for="filter-due-soon" class="timeline-filter-label">Due Soon</label>
-    </div>
-  `;
+    // ISO calendar dates compare lexically. Use local dates even across DST changes.
+    const now = new Date();
+    function day(offset) {
+      const date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
+      return [date.getFullYear(), String(date.getMonth()+1).padStart(2, '0'),
+        String(date.getDate()).padStart(2, '0')].join('-');
+    }
+    const today = day(0);
+    const monday = day(-((now.getDay() + 6) % 7));
+    const nextWeek = day(7);
+    const labels = new Map([[day(-1), 'Yesterday'], [today, 'Today'], [day(1), 'Tomorrow']]);
+    const headers = new Map();
+    for (const row of rows) {
+      const {date, due} = row.dataset;
+      const header = row.previousElementSibling;
+      if (header?.classList.contains('timeline-date-row')) {
+        headers.set(date, header);
+        if (labels.has(date)) header.cells[0].prepend(labels.get(date) + ', ');
+      }
+      if (labels.has(due)) row.cells[1].textContent = labels.get(due);
+    }
 
-  const agendaTitle = document.getElementById('agenda-title');
-  if (agendaTitle) {
-    agendaTitle.after(filterContainer);
-    filterContainer.classList.add('timeline-filter-container--inline');
-  } else {
-    timeline.parentNode.insertBefore(filterContainer, timeline);
-  }
-
-  // Create Tabs UI
-  const tabsContainer = document.createElement('div');
-  tabsContainer.className = 'timeline-tabs';
-  tabsContainer.innerHTML = `
-    <button class="timeline-tab active" data-tab="upcoming">Now</button>
-    <button class="timeline-tab" data-tab="past">Past</button>
-  `;
-  timeline.parentNode.insertBefore(tabsContainer, timeline);
-
-  // --- 2. Data Parsing & State ---
-
-  const dueSoonCheckbox = document.getElementById('filter-due-soon');
-  const tbody = timeline.querySelector('tbody');
-  
-  function parseISODate(iso) {
-    if (!iso || typeof iso !== "string") return null;
-    const m = iso.trim().match(/^([0-9]{4})-([0-9]{2})-([0-9]{2})$/);
-    if (!m) return null;
-    return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
-  }
-
-  function getRelativeDateLabel(date, today) {
-    if (!date) return null;
-    const d = new Date(date);
-    const t = new Date(today);
-    d.setHours(0,0,0,0);
-    t.setHours(0,0,0,0);
-    
-    const diffTime = d.getTime() - t.getTime();
-    const diffDays = diffTime / (1000 * 60 * 60 * 24);
-    
-    if (diffDays === -1) return "Yesterday";
-    if (diffDays === 0) return "Today";
-    if (diffDays === 1) return "Tomorrow";
-    return null;
-  }
-
-  // Capture all item rows.
-  const rawRows = Array.from(tbody.querySelectorAll('tr.timeline-item-row'));
-  const items = rawRows.map(row => {
-    const dateStr = row.getAttribute('data-date');
-    const dueStr = row.getAttribute('data-due');
-    const date = parseISODate(dateStr);
-    const due = parseISODate(dueStr);
-    const code = row.querySelector('td:first-child strong').textContent.trim();
-    const dueCell = row.querySelector('.timeline-due');
-    
-    return {
-      element: row,
-      date: date,
-      due: due,
-      code: code,
-      dueCell: dueCell,
-      originalDueHtml: dueCell ? dueCell.innerHTML : ''
+    const tabs = document.createElement('div');
+    tabs.className = 'timeline-tabs';
+    tabs.setAttribute('role', 'group');
+    tabs.setAttribute('aria-label', 'Agenda view');
+    const views = {
+      upcoming: ['Upcoming', row => row.dataset.date >= monday],
+      soon: ['Due within 7 days', row => row.dataset.due >= today && row.dataset.due < nextWeek],
+      deadlines: ['All deadlines', row => !!row.dataset.due],
+      all: ['Full term', () => true],
+      past: ['Past weeks', row => row.dataset.date < monday]
     };
-  });
+    const hasPast = rows.some(views.past[1]);
+    if (!hasPast) {
+      delete views.past;
+      delete views.upcoming;
+    }
+    if (views.upcoming && !rows.some(views.upcoming[1])) delete views.upcoming;
+    const toolbar = document.getElementById('agenda-views');
+    toolbar.append(tabs);
+    const status = document.createElement('span');
+    status.className = 'agenda-status';
+    status.setAttribute('role', 'status');
+    toolbar.append(status);
 
-  // Hide original date rows permanently
-  const originalDateRows = Array.from(tbody.querySelectorAll('tr.timeline-date-row'));
-  originalDateRows.forEach(r => r.style.display = 'none');
-
-  // Date Logic
-  const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-
-  const lastItemDate = items.length > 0 
-    ? new Date(Math.max(...items.map(i => i.date.getTime())))
-    : new Date(0);
-  const isCourseOver = today > lastItemDate;
-
-  const dayOfWeek = today.getDay(); // 0 (Sun) to 6 (Sat)
-  // Calculate days since Monday. If today is Sunday (0), it's 6 days since Monday.
-  // If today is Monday (1), it's 0 days.
-  const daysSinceMonday = (dayOfWeek + 6) % 7;
-  const mostRecentMonday = new Date(today);
-  mostRecentMonday.setDate(today.getDate() - daysSinceMonday);
-
-  const hasPastItems = items.some(item => item.date && item.date < mostRecentMonday);
-  if (!hasPastItems) {
-    const pastTab = tabsContainer.querySelector('[data-tab="past"]');
-    if (pastTab) pastTab.style.display = 'none';
-  }
-
-  // State
-  let currentTab = 'upcoming';
-
-  // --- 3. Rendering Logic ---
-
-  function render() {
-    let visibleItems = [];
-
-    // 1. Filter Logic
-    if (isCourseOver) {
-      visibleItems = [...items];
-      tabsContainer.style.display = 'none';
-      filterContainer.style.display = 'none';
-    } else if (dueSoonCheckbox.checked) {
-      // "Due Soon" mode: Show ALL items due today or in the future, ignoring tabs
-      visibleItems = items.filter(item => item.due && item.due >= today);
-      tabsContainer.style.display = 'none';
-    } else {
-      // Normal mode: Filter by Tab
-      tabsContainer.style.display = hasPastItems ? '' : 'none'; // Revert to CSS default (flex)
-      filterContainer.style.display = '';
-      if (currentTab === 'upcoming') {
-        visibleItems = items.filter(item => item.date && item.date >= mostRecentMonday);
-      } else {
-        visibleItems = items.filter(item => item.date && item.date < mostRecentMonday);
+    function render(view) {
+      for (const button of tabs.children) {
+        const active = button.dataset.view === view;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+      }
+      const byDue = view === 'soon' || view === 'deadlines';
+      const visible = rows.filter(views[view][1]);
+      const field = byDue ? 'due' : 'date';
+      visible.sort((a, b) => {
+        const compare = a.dataset[field].localeCompare(b.dataset[field]);
+        return (view === 'past' ? -compare : compare) ||
+          a.querySelector('strong').textContent.localeCompare(b.querySelector('strong').textContent);
+      });
+      body.replaceChildren();
+      let previous;
+      for (const row of visible) {
+        const date = row.dataset.date;
+        if (!byDue && date !== previous) body.append(headers.get(date));
+        body.append(row);
+        previous = date;
+      }
+      status.textContent = visible.length ? views[view][0] + ', ' + visible.length + ' items' : 'No deadlines in this period.';
+      if (!visible.length) {
+        const cell = body.insertRow().insertCell();
+        cell.colSpan = 3;
+        cell.textContent = 'Nothing due in the next seven days. Choose All deadlines to plan ahead.';
       }
     }
 
-    // 2. Sort Logic
-    if (isCourseOver) {
-      // Course Over: Chronological (Asc)
-      visibleItems.sort((a, b) => {
-        if (a.date.getTime() !== b.date.getTime()) return a.date.getTime() - b.date.getTime();
-        return a.code.localeCompare(b.code);
-      });
-    } else if (dueSoonCheckbox.checked) {
-      // Sort by Due Date (Ascending)
-      visibleItems.sort((a, b) => {
-         if (a.due && b.due && a.due.getTime() !== b.due.getTime()) return a.due.getTime() - b.due.getTime();
-         return a.code.localeCompare(b.code);
-      });
-    } else if (currentTab === 'upcoming') {
-      // Upcoming: Chronological (Asc)
-      visibleItems.sort((a, b) => {
-        if (a.date.getTime() !== b.date.getTime()) return a.date.getTime() - b.date.getTime();
-        return a.code.localeCompare(b.code);
-      });
-    } else {
-      // Past: Reverse chronological (Desc)
-      visibleItems.sort((a, b) => {
-        return b.date.getTime() - a.date.getTime();
-      });
+    for (const [key, [name]] of Object.entries(views)) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'timeline-tab';
+      button.textContent = name;
+      button.dataset.view = key;
+      button.addEventListener('click', () => render(key));
+      tabs.append(button);
     }
-
-    // 3. Render to DOM
-    items.forEach(item => item.element.remove());
-    tbody.innerHTML = '';
-
-    let lastDateStr = '';
-    
-    const createHeader = (date) => {
-      const tr = document.createElement('tr');
-      tr.className = 'timeline-date-row';
-      const td = document.createElement('td');
-      td.colSpan = 3;
-      td.className = 'timeline-date-cell';
-      
-      const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-      const dayName = days[date.getDay()];
-      const month = date.getMonth() + 1;
-      const dayOfMonth = date.getDate();
-      
-      const relativeLabel = getRelativeDateLabel(date, today);
-      const prefix = relativeLabel ? `${relativeLabel}, ` : '';
-
-      td.textContent = `${prefix}${dayName} ${month}/${dayOfMonth}`;
-      tr.appendChild(td);
-      return tr;
-    };
-
-    visibleItems.forEach(item => {
-      if (!dueSoonCheckbox.checked) {
-        const itemDateStr = item.date.toISOString().split('T')[0];
-        if (itemDateStr !== lastDateStr) {
-          tbody.appendChild(createHeader(item.date));
-          lastDateStr = itemDateStr;
-        }
-      }
-      
-      // Update Due Date Cell
-      if (item.dueCell) {
-          const relLabel = getRelativeDateLabel(item.due, today);
-          const isUpcoming = item.due && item.due >= today;
-
-          if (relLabel) {
-              if (isUpcoming) {
-                  item.dueCell.textContent = relLabel;
-              } else {
-                  item.dueCell.textContent = relLabel;
-              }
-          } else {
-              item.dueCell.innerHTML = item.originalDueHtml;
-              // If it's past, ensure no link even if originalDueHtml had one
-              if (!isUpcoming && item.due) {
-                  item.dueCell.textContent = item.dueCell.textContent;
-              }
-          }
-      }
-
-      item.element.style.display = '';
-      tbody.appendChild(item.element);
-    });
-    
-    if (visibleItems.length === 0) {
-       const tr = document.createElement('tr');
-       const td = document.createElement('td');
-       td.colSpan = 3;
-       td.style.textAlign = 'center';
-       td.style.padding = '2rem';
-       td.style.color = 'var(--md-default-fg-color--light)';
-       td.textContent = 'No items found.';
-       tr.appendChild(td);
-       tbody.appendChild(tr);
-    }
+    render(views.upcoming ? 'upcoming' : 'all');
   }
 
-  // --- 4. Event Listeners ---
-
-  dueSoonCheckbox.addEventListener('change', () => {
-    render();
-  });
-
-  tabsContainer.addEventListener('click', (e) => {
-    if (e.target.classList.contains('timeline-tab')) {
-      currentTab = e.target.getAttribute('data-tab');
-      updateTabUI();
-      render();
+  function initPage() {
+    // Material treats our top-level thread links as external to its nav tree.
+    for (const link of document.querySelectorAll('.md-tabs__link, .md-nav__link')) {
+      const path = new URL(link.href, document.baseURI).pathname;
+      if (!/^\/threads\/[^/]+\/$/.test(path) || link.hash) continue;
+      const active = location.pathname.startsWith(path);
+      link.closest('.md-tabs__item')?.classList.toggle('md-tabs__item--active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
     }
-  });
-
-  function updateTabUI() {
-    const tabs = tabsContainer.querySelectorAll('.timeline-tab');
-    tabs.forEach(tab => {
-      if (tab.getAttribute('data-tab') === currentTab) {
-        tab.classList.add('active');
-      } else {
-        tab.classList.remove('active');
-      }
-    });
-  }
-
-  render();
-  }
-
-  // Run on initial load
-  initTimelineFilters();
-
-  // Re-run when navigating with instant loading
-  document$.subscribe(() => {
     initTimelineFilters();
-  });
+  }
+
+  document$.subscribe(initPage);
 })();

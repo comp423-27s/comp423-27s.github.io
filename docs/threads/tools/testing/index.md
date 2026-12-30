@@ -1,5 +1,6 @@
-# Automated Testing Tools
-
 {% set thread_name = "Tools / Testing" %}
-{% set css_class = get_thread_css_class(thread_name) %}
+{% include "_includes/topic_intro.html" %}
+
+Configure linting, type checking, test runners, and continuous integration.
+
 {% include "_includes/thread_table.html" %}

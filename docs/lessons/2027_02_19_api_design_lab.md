@@ -3,7 +3,7 @@ code: LS13
 title: API Implementation Lab Day
 date: 2027-02-19
 type: lesson
-threads: ["System / Backend"]
+threads: ["System / APIs", "System / Backend"]
 authors: [Kris Jordan]
 url: tbd
 links:

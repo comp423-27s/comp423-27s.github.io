@@ -4,7 +4,7 @@ title: Second Story End-to-End
 date: 2027-04-12
 due: 2027-04-25
 type: sprint
-threads: ["Design", "Teamwork", "SDE / Testing"]
+threads: ["Teamwork / Coordination", "Teamwork / Communication", "SDE / Testing"]
 authors: [Kris Jordan]
 ---
 

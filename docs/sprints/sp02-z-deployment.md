@@ -4,7 +4,7 @@ title: Deployment Instructions
 date: 2027-04-12
 due: 2027-04-25
 type: sprint
-threads: ["System / Containers", "Teamwork"]
+threads: ["System / Containers", "Teamwork / Coordination"]
 authors: [Kris Jordan]
 ---
 

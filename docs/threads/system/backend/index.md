@@ -1,11 +1,11 @@
 ---
-title: Backend Concerns
-threads: ["System / Backend"]
+title: Services and architecture
 authors: [Kris Jordan]
 ---
 
-# Backend Concerns
-
 {% set thread_name = "System / Backend" %}
-{% set css_class = get_thread_css_class(thread_name) %}
+{% include "_includes/topic_intro.html" %}
+
+Trace a request across layers and decide where each responsibility belongs.
+
 {% include "_includes/thread_table.html" %}

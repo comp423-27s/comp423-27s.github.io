@@ -3,8 +3,8 @@ code: TK05
 title: Unit and Integration Testing Exercise
 date: 2027-02-01
 due: 2027-02-05
-type: reading
-threads: ["SDE / Testing"]
+type: task
+threads: ["SDE / Testing", "Tools / Code Agent", "SDE / Code Review"]
 authors: [Kris Jordan]
 ---
 

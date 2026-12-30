@@ -1,5 +1,6 @@
-# Integrated Development Environment
-
 {% set thread_name = "Tools / IDE" %}
-{% set css_class = get_thread_css_class(thread_name) %}
+{% include "_includes/topic_intro.html" %}
+
+Set up VS Code, Dev Containers, and dependencies, then reproduce the setup from a fresh checkout.
+
 {% include "_includes/thread_table.html" %}

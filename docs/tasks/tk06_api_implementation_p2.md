@@ -4,7 +4,7 @@ title: API and Service-layer Implementation (Part 2)
 date: 2027-02-19
 due: 2027-02-23
 type: task
-threads: ["System / APIs"]
+threads: ["System / APIs", "System / Backend", "SDE / Testing"]
 authors: [Kris Jordan]
 ---
 

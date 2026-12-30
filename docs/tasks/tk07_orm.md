@@ -1,7 +1,8 @@
 ---
 code: TK07 
 title: "Refactor Persistence Layer to an ORM"
-threads: ["System / RDBMS"]
+type: task
+threads: ["System / RDBMS", "System / Backend", "SDE / Testing"]
 authors: ["Kris Jordan"]
 date: 2027-03-05
 due: 2027-03-19

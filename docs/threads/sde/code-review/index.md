@@ -1,5 +1,6 @@
-# Code Review
-
 {% set thread_name = "SDE / Code Review" %}
-{% set css_class = get_thread_css_class(thread_name) %}
+{% include "_includes/topic_intro.html" %}
+
+Review changes from teammates and agents. Give feedback that helps the author decide what to change.
+
 {% include "_includes/thread_table.html" %}

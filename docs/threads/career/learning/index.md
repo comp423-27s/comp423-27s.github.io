@@ -1,5 +1,6 @@
-# Lifelong Learning
-
 {% set thread_name = "Career / Learning" %}
-{% set css_class = get_thread_css_class(thread_name) %}
+{% include "_includes/topic_intro.html" %}
+
+Use evidence to decide when a tool helps you learn and when you need to practice independently.
+
 {% include "_includes/thread_table.html" %}

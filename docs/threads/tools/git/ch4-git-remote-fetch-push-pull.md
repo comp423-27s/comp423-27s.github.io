@@ -4,7 +4,7 @@ title: "Git Collaboration: Working with Remote Repositories"
 date: 2027-01-11
 due: 2027-01-12
 type:  reading
-threads: ["Tools / git"]
+threads: ["Tools / git", "Teamwork / Coordination"]
 authors: [Kris Jordan]
 ---
 

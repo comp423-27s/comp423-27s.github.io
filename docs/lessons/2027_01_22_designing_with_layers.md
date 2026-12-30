@@ -3,7 +3,7 @@ code: LS05
 title: Designing with Layers and Composition
 date: 2027-01-22
 type: lesson
-threads: ["Design", "System / APIs", "SDE / Testing"]
+threads: ["System / Backend", "Design", "SDE / Testing"]
 authors: [Kris Jordan]
 url: tbd
 links:

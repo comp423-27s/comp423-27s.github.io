@@ -1,6 +1,7 @@
 ---
 code: RD20
 title: "SQL Primer for COMP423"
+type: reading
 threads: ["System / RDBMS"]
 authors: [Kris Jordan]
 date: 2027-02-26

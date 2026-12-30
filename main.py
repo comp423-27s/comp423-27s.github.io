@@ -55,6 +55,7 @@ def define_env(env: Any) -> None:
     # Keep thread names and learning outcomes consistent across agenda and course pages.
     course_threads = yaml.safe_load(Path(__file__).with_name("competencies.yml").read_text(encoding="utf-8"))
     env.variables["course_threads"] = course_threads
+    env.filters["thread_slug"] = _slugify_thread
 
     @env.macro
     def get_recent_and_upcoming(limit: int = 0) -> list[RecentItem]:
@@ -254,7 +255,7 @@ def define_env(env: Any) -> None:
                 # We match if the thread starts with the filter
                 # e.g. filter "Tools" matches "Tools" and "Tools / git"
                 # e.g. filter "Tools / git" matches "Tools / git"
-                if t.lower().startswith(filter_lower):
+                if t.lower() == filter_lower or t.lower().startswith(filter_lower + " / "):
                     match = True
                     break
             
@@ -303,7 +304,8 @@ def define_env(env: Any) -> None:
             
             # Use full thread names for parent tags and short labels for subtopics.
             parent = course_threads.get(parts[0], {}).get("name", parts[0])
-            display_text = parent if len(parts) == 1 else parts[-1]
+            display_text = parent if len(parts) == 1 else course_threads[parts[0]]["topics"][parts[1]]
+            full_label = parent if len(parts) == 1 else f"{parent} / {display_text}"
             
             # URL path comes from joining all parts slugified
             # e.g. "SDE / ADR" -> "threads/sde/adr/"
@@ -316,7 +318,9 @@ def define_env(env: Any) -> None:
                 + Markup('" class="thread-pill thread-pill--')
                 + escape(css_slug)
                 + Markup('" title="')
-                + escape(" / ".join([parent, *parts[1:]]))
+                + escape(full_label)
+                + Markup('" aria-label="')
+                + escape(full_label)
                 + Markup('">')
                 + escape(display_text)
                 + Markup("</a>")
@@ -346,6 +350,24 @@ def define_env(env: Any) -> None:
         if d is None:
             return ""
         return d.strftime("%a %-m/%-d")
+
+
+def on_post_page_macros(env: Any) -> None:
+    """Give individual activities a route back to the agenda and their topic lists."""
+    meta = env.page.meta
+    if not meta.get("date") or meta.get("url") or not meta.get("threads"):
+        return
+    tags = meta["threads"]
+    if isinstance(tags, str):
+        tags = tags.split(",")
+    pills = env.filters["format_threads"](tags)
+    due = env.filters["format_due_date"](meta.get("due"))
+    deadline = f"<span>Due {due}</span>" if due else ""
+    env.markdown = (
+        '<nav class="work-links" aria-label="Coursework">'
+        f'<a href="/">Agenda</a> <strong>{escape(meta.get("code", ""))}</strong> '
+        f'{deadline} {pills}</nav>\n\n' + env.markdown
+    )
 
 
 # ---------------------------------------------------------------------------

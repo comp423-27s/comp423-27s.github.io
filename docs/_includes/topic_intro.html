@@ -1,0 +1,5 @@
+{% set parent, topic = thread_name.split(" / ") %}
+{% set thread = course_threads[parent] %}
+# {{ thread.topics[topic] }}
+
+[Agenda](../../../index.md) / [All threads](../../course/index.md) / [{{ thread.name }}](../index.md)

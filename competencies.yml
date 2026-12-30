@@ -1,5 +1,8 @@
 # Keys are stable agenda tags. Their lowercase forms are the existing thread URLs.
 Career:
+  topics:
+    Ethics: Professional ethics
+    Learning: Independent learning
   name: Professional Practice
   question: What am I responsible for?
   skills:
@@ -8,6 +11,9 @@ Career:
     Reflective practice: Compare your expectations with what happened, identify a mistake or gap, and choose a habit to improve as you pursue your career goals.
   example: A bug exposes the names of students on the waitlist. Who needs to know, and how can you report the problem without sharing private records?
 Teamwork:
+  topics:
+    Communication: Technical communication
+    Coordination: Team coordination
   name: Collaboration
   question: How do we work effectively together?
   skills:
@@ -16,6 +22,9 @@ Teamwork:
     Team coordination: Agree on responsibilities, estimate work, communicate progress, manage dependencies, and resolve disagreements.
   example: Two teammates disagree about what happens when a booking fails. Agree on the behavior, write it down, and ask a teammate to review it.
 Design:
+  topics:
+    Requirements: Requirements and stories
+    Prototyping: Wireframes and usability
   name: Design Process
   question: Are we solving the right problem?
   skills:
@@ -24,6 +33,11 @@ Design:
     Design evaluation: Compare alternatives, write testable acceptance criteria, and use stories, wireframes, and feedback from users to evaluate a design.
   example: Students ask for a waitlist. What do they need when a workshop fills up? Compare a queue with a notification that a seat has opened.
 System:
+  topics:
+    APIs: HTTP APIs
+    Backend: Services and architecture
+    RDBMS: Relational databases
+    Containers: Containers and deployment
   name: System Design and Operation
   question: How should this system behave and be structured?
   skills:
@@ -32,6 +46,11 @@ System:
     Secure and reliable operation: Deploy and monitor software. Plan for privacy, load, failures, and recovery, including the risks of any external services or models you use.
   example: Two students request the last seat at the same time. What must remain true, and where will the system enforce it?
 SDE:
+  topics:
+    ADR: Architecture decision records
+    Testing: Testing and verification
+    Debugging: Debugging
+    Code Review: Code review
   name: Software Engineering Skills
   question: How do we know our implementation is correct?
   skills:
@@ -40,6 +59,11 @@ SDE:
     Debugging: Form hypotheses, isolate a defect across layers, explain its cause, and verify the fix with a regression test.
   example: A workshop has one seat left. Write a test that exposes double booking, trace the failure, and show that your fix prevents it.
 Tools:
+  topics:
+    IDE: Development environments
+    git: Git
+    Code Agent: Coding agents
+    Testing: Quality tools and CI
   name: Tool Bench
   question: What should we automate, delegate, or do ourselves?
   skills:
