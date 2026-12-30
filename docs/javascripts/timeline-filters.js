@@ -63,19 +63,24 @@
       return date.getTime() - ((date.getUTCDay() + 6) % 7) * dayMs;
     }
     const firstWeek = weekStart(rows[0].dataset.date);
+    // Use the full agenda for stable numbering even when a filter hides the break.
+    const springBreak = rows.find(row => row.querySelector('strong').textContent === 'CAL'
+      && row.cells[0].textContent.includes('Spring Break'));
+    const breakWeek = springBreak ? weekStart(springBreak.dataset.date) : Infinity;
     const weekFormat = new Intl.DateTimeFormat('en-US', {
       month: 'short', day: 'numeric', timeZone: 'UTC'
     });
 
     function appendWeek(start) {
-      const number = 1 + (start - firstWeek) / (7 * dayMs);
+      const number = 1 + (start - firstWeek) / (7 * dayMs) - (start > breakWeek ? 1 : 0);
+      const heading = start === breakWeek ? 'Spring Break' : 'Week ' + number;
       const row = body.insertRow();
       row.className = 'timeline-week-row';
       const cell = document.createElement('th');
       cell.colSpan = 3;
       const range = document.createElement('span');
       range.textContent = weekFormat.formatRange(start, start + 6 * dayMs);
-      cell.append('Week ' + number + ' ', range);
+      cell.append(heading + ' ', range);
       row.append(cell);
     }
 
