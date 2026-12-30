@@ -2,7 +2,7 @@
 code: RD10
 title: Advancements in Communication between Computing Systems
 date: 2027-01-22
-due: 2027-01-26
+due: 2027-01-24
 type:  reading
 threads: ["System / APIs"]
 authors: [Kris Jordan]

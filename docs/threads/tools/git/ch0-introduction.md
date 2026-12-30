@@ -2,7 +2,7 @@
 code: RD02
 title: What is Source Code Management and `git`?
 date: 2027-01-06
-due: 2027-01-07
+due: 2027-01-08
 type:  reading
 threads: ["Tools / git"]
 authors: [Kris Jordan]

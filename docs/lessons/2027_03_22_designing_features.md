@@ -18,4 +18,4 @@ links:
 - 15 min — Trace the interface, API, and data changes. Identify the authorization boundary and one invariant.
 - 10 min — Write three synthetic acceptance cases with expected results, including a failure. Exchange one with another team.
 
-Bring your [stories and wireframes](../sprints/sp00-epic-stories.md) and draft [technical specification](../sprints/sp00-api-spec.md) on March 24.
+As you prepare your draft, check your schema changes, API contracts, and transaction boundaries against the existing CSXL application. Bring your [stories and wireframes](../sprints/sp00-epic-stories.md) and draft [technical specification](../sprints/sp00-api-spec.md) on March 24.

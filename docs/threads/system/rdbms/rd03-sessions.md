@@ -5,7 +5,7 @@ type: reading
 threads: ["System / RDBMS"]
 authors: [Kris Jordan]
 date: 2027-03-01
-due: 2027-03-02
+due: 2027-03-04
 ---
 
 In the first database reading, you worked directly in `psql` with the `accounts` and `activity` tables. In the previous reading, you learned how to express those same SQL queries using SQLModel's Python API, such as `select()`, `.where()`, `.order_by()`, `session.get()`, and so on. In this reading, we keep the same banking domain but zoom out one level further, starting with the **Engine** that connects your Python app to PostgreSQL, then the **Session** that manages a single unit of work, and finally how all of it fits together in our development environment with Docker Compose.

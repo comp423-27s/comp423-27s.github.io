@@ -51,6 +51,7 @@ for kind, first, count_weeks in (("quiz", 13, 8), ("simulator", 15, 8)):
     dates = [date(2027, 1, first) + timedelta(weeks=i) for i in range(count_weeks)]
     if kind == "quiz":
         dates.remove(date(2027, 2, 17))  # full API design lab
+        dates.append(date(2027, 3, 24))  # TK07, followed by design critique
     scheduled = re.findall(r'data-date="([^"]+)" data-session="' + kind + '"', html)
     assert scheduled == list(map(str, dates)), (kind, scheduled)
     assert set(dates) <= actual_meetings
@@ -61,6 +62,15 @@ for day in expected_meetings:
     assert lesson_minutes[str(day)] == 50, (day, lesson_minutes[str(day)])
 assert rendered == expected_rows, (expected_rows - rendered, rendered - expected_rows)
 assert "1209203" not in html, "Prior-term Gradescope link"
+# Each quiz links to a task whose original deadline has passed.
+task_deadlines = {
+    re.search(r'href="([^"]+)"', row)[1]: re.search(r'data-due="([^"]+)"', row)[1]
+    for row in rows if "<strong>TK" in row and "data-due=" in row
+}
+for row in rows:
+    if 'data-session="quiz"' in row:
+        task = re.search(r'href="([^"]+)"', row)[1]
+        assert task_deadlines[task] < re.search(r'data-date="([^"]+)"', row)[1], row
 count = 0
 for row in rows:
     for href in re.findall(r'href="([^"]+)"', row):

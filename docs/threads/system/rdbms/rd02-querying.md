@@ -4,7 +4,7 @@ title: "Querying with SQLModel"
 type: reading
 threads: ["System / RDBMS"]
 authors: [Kris Jordan]
-date: 2027-03-01
+date: 2027-02-26
 due: 2027-03-02
 ---
 

@@ -118,7 +118,7 @@ Your PPP grade reflects three complementary aspects of learning software enginee
 
 * **Preparation — Readings (RD).** Readings introduce you to concepts and prepare you to participate in class.
 * **Practice — Tasks (TK).** Tasks give you experience applying these concepts to software engineering problems. You’ll complete some tasks in pairs. Both partners should be able to explain the full solution.
-* **Proficiency — Task, Reading, and Lesson Quizzes (QZ).** Quizzes may ask you to apply concepts from tasks, readings, or class lessons. Most quizzes are individual. Each takes about 20 minutes.
+* **Proficiency — Task, Reading, and Lesson Quizzes (QZ).** Quizzes focus on tasks that are already due and may draw on related readings and class lessons. The [course calendar](../index.md) lists the main task for each quiz. Most quizzes are individual. Each takes about 20 minutes.
 
 You’ll earn a separate average for each category. **Your PPP grade is the lowest of the three averages.**
 

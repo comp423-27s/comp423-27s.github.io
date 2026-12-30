@@ -1,8 +1,8 @@
 ---
 code: RD09
 title: Communicating in the Software Development Lifecycle
-date: 2027-01-22
-due: 2027-01-26
+date: 2027-01-20
+due: 2027-01-22
 type:  reading
 threads: ["Teamwork / Communication", "System / APIs"]
 authors: [Kris Jordan]

@@ -2,7 +2,7 @@
 code: RD07
 title: Branching and Merging
 date: 2027-01-11
-due: 2027-01-12
+due: 2027-01-13
 type:  reading
 threads: ["Tools / git"]
 authors: [Kris Jordan]
