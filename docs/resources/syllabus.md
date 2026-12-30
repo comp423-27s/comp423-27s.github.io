@@ -114,9 +114,9 @@ We do not recommend taking COMP423 if you are enrolled in 17 or more credit hour
 
 Readings prepare you for class, tasks give you practice applying engineering concepts, and quizzes assess your understanding.
 
-**You’ll complete some tasks in pairs.** Follow each task’s instructions and make sure both partners can explain the full solution.
+You’ll complete some tasks in pairs. Follow each task’s instructions and make sure both partners can explain the full solution.
 
-Quizzes take about 20 minutes and ask you to apply what you learned from readings and tasks, including those you completed with a partner. **Most quizzes are individual.** Work on your own unless the quiz instructions explicitly allow collaboration.
+Quizzes take about 20 minutes and ask you to apply what you learned from readings and tasks, including those you completed with a partner. Most quizzes are individual.
 
 #### How your grade is calculated
 
@@ -127,7 +127,7 @@ Quizzes take about 20 minutes and ask you to apply what you learned from reading
 | Category | Scores dropped |
 | --- | --- |
 | Readings (RD) | Lowest two |
-| Autograded tasks (TK) | Lowest one |
+| Tasks (TK) | Lowest one |
 | Reading and task quizzes (QZ) | Lowest one |
 
 **2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R_{\mathrm{avg}}$ for readings, $T_{\mathrm{avg}}$ for tasks, and $Q_{\mathrm{avg}}$ for quizzes.
@@ -252,7 +252,7 @@ You will work in a team of four to build a feature for an open-source project us
 
 ## Honor Code and Collaboration Policy
 
-We encourage you to collaborate with classmates and staff where assignment instructions permit. Work on quizzes independently unless the quiz instructions explicitly allow collaboration. Complete the final exam and all other work marked individual on your own. Follow each assignment's rules for AI assistance.
+We encourage you to collaborate with classmates and staff where assignment instructions permit. Complete the final exam and all other work marked individual on your own. Follow each assignment's rules for AI assistance.
 
 **Always cite your collaborators clearly on any work you turn in.**
 
