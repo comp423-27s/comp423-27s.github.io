@@ -114,11 +114,13 @@ We do not recommend taking COMP423 if you are enrolled in 17 or more credit hour
 
 ### Preparation, Practice, and Proficiency (PPP, 40%)
 
-Readings prepare you for class, tasks give you practice applying engineering concepts, and quizzes assess your proficiency.
+Your PPP grade reflects three complementary aspects of learning software engineering.
 
-You’ll complete some tasks in pairs. Follow each task’s instructions and make sure both partners can explain the full solution.
+* **Preparation — Readings (RD).** Readings introduce you to concepts and prepare you to participate in class.
+* **Practice — Tasks (TK).** Tasks give you experience applying these concepts to software engineering problems. You’ll complete some tasks in pairs. Both partners should be able to explain the full solution.
+* **Proficiency — Task, Reading, and Lesson Quizzes (QZ).** Quizzes may ask you to apply concepts from tasks, readings, or class lessons. Most quizzes are individual. Each takes about 20 minutes.
 
-Quizzes take about 20 minutes and ask you to apply what you learned from readings and tasks, including those you completed with a partner. Most quizzes are individual.
+You’ll earn a separate average for each category. **Your PPP grade is the lowest of the three averages.**
 
 #### Why the lowest of three averages?
 
@@ -132,15 +134,13 @@ In an era when AI agents can accomplish increasingly sophisticated software engi
 
 #### How your PPP grade is calculated
 
-**Your PPP grade is the lowest of three averages.** We calculate each average separately after dropping scores.
-
 **1. Apply the drops.** We drop the two lowest reading scores and the lowest quiz score, including zeros. Every task score counts.
 
 | Category | Scores dropped |
 | --- | --- |
 | Readings (RD) | Lowest two |
 | Tasks (TK) | None |
-| Reading and task quizzes (QZ) | Lowest one |
+| Task, Reading, and Lesson Quizzes (QZ) | Lowest one |
 
 **2. Calculate three averages.** Use percentage scores on a 0–100 scale. Each remaining score counts equally within its group. Call the averages $R_{\mathrm{avg}}$ for readings, $T_{\mathrm{avg}}$ for tasks, and $Q_{\mathrm{avg}}$ for quizzes.
 
