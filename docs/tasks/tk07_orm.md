@@ -66,6 +66,10 @@ You must have 100% test coverage upon hand-in.
 
 Finally, of course, you must be able to walk through your feature from start to finish on your development server. This means starting the server, navigating to the OpenAPI `/docs` tool, creating a link with a vanity slug, successfully accessing that link's slug from a web browser and being redirected, and finally listing all active links and seeing your link created. Additionally, all edge cases for this limited scope of functionality should remain functional, such as navigating to a slug that does not exists 404s.
 
+### Verify a relational invariant
+
+Identify one rule that the migration must preserve, such as uniqueness of an alias. State which constraint or service check enforces it and where the transaction starts and ends. Include a regression test that attempts an invalid change, handles the failure and checks persisted state in a fresh session. Explain what could go wrong if two requests passed an availability check at the same time.
+
 ## Important: Getting Started
 
 **Everyone needs to seed a new, empty repository with your TK07 starter code.**
@@ -76,9 +80,7 @@ This repository will initially be empty. If you have trouble accessing it, be su
 
 ### Standard Setup
 
-If you were in class on Friday, March 7th, you should have already cloned and setup the tk07 starter repository. What you need to do is replace the `origin` remote with your personal `tk07` remote. Step-by-step: _remove_ the existing `origin` remote, this was the URL you cloned in class, and add a new remote named `origin` that points to your assignment repository. Go ahead and push `main` to this new `origin` and confirm you are seeing the starting point on GitHub.
-
-If you were not in class on Friday, March 7th, [watch the streamed recording](https://www.youtube.com/live/7h_DwsWdWGc?si=fILgGMtj5q4skDcI) of lecture for instructions on how to clone the TK07 starter code.
+Start from the Spring 2027 starter introduced on Friday, March 5. If you missed class, ask staff for the starter before changing any remotes. Confirm that `origin` points to your personal TK07 repository and push your initial `main` branch there. The March 15 lab includes time for troubleshooting. TK07 is due March 19.
 
 ### Extra Credit Setup
 

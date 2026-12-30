@@ -1,6 +1,6 @@
 ---
 code: LS10
-title: "HTTP API Design and Typed Service Boundaries"
+title: "API Design, Validation, and Error Handling"
 date: 2027-02-12
 type: lesson
 threads: ["System / APIs", "System / Backend"]

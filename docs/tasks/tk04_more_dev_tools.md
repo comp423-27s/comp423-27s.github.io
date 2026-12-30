@@ -2,7 +2,7 @@
 code: TK04
 title: Professionalizing the Developer Environment
 date: 2027-01-20
-due: 2027-01-26
+due: 2027-01-28
 type: task
 threads: ["Tools / Testing", "SDE / ADR", "Tools / Code Agent"]
 authors: [Kris Jordan]
@@ -54,11 +54,11 @@ In your alternate timeline, you received the following email.
 
 ## 1. Overview
 
-In **Task 2**, you established the foundation of your project by selecting **`uv`** as your dependency manager and automatically installing it in your Dev Container. 
+In **TK01–02**, you established the foundation of your project by selecting **`uv`** as your dependency manager and automatically installing it in your Dev Container.
 
 For this task, we are moving from a "functioning" project to a "professional" one. You will extend your developer tooling to include automated guardrails that ensure code quality, consistency, and correctness. You will again write **Architecture Decision Records (ADRs)** in your own words to justify your choices and use **a coding agent** to implement them following a specific `git` workflow.
 
-Your work in this task will follow your work in Task 2 and reuse the same git repository and dev container.
+Your work in this task will follow your work in TK01–02 and reuse the same git repository and dev container.
 
 ## 2. Technical Aside: Dev vs. Production Dependencies
 
@@ -78,11 +78,11 @@ After doing so, take a look in your `pyproject.toml` file to see how development
 
 ## 3. The Quality Stack Requirements
 
-For each of the following three categories of tools, you will establish a new branch, perform some research, write an ADR with a specific commit, and then implement the ADR following another commit, verify your solution works, then merge your work back into main with a merge commit. Whereas in Task 2 we were lenient on this workflow, in this task we will expect comfort with the workflow and it will be a substantive portion of this task's grade.
+For each of the following three categories of tools, you will establish a new branch, perform some research, write an ADR with a specific commit, and then implement the ADR following another commit, verify your solution works, then merge your work back into main with a merge commit.
 
 ## 4. The Strict Git Workflow
 
-We were lenient on Git discipline in Task 2. For this task, **the workflow is a core part of your grade.**
+As in TK01–02, **the workflow is a core part of your grade.**
 
 1.  **Create a Feature Branch:** Branch off `main` (e.g., `adr002`).
 2.  **Research & Commit ADRs:** Decide on your tools. Write your ADRs in `docs/arch/`. **You must commit these ADRs to your branch before writing any implementation code with a `doc: ` prefix.**
@@ -91,7 +91,7 @@ We were lenient on Git discipline in Task 2. For this task, **the workflow is a 
     * Configure the devcontainer (`.devcontainer/devcontainer.json`) to enable the tools.
     * Produce as simple and straightforward of an implementation as possible, like a senior software engineer.
 4.  **Verification:** Perform the manual and automated checks. When you face failures, you will need to investigate and learn where they are coming from.
-5.  **Committing Feature Work:** Once your work is verified, you will create a `feat: ` commit like in Task 02 that contains the prompts and models you used, as well as any insights or commentary on what you noticed when astray.
+5.  **Committing Feature Work:** Write a `feat:` commit summarizing the tool and model, your goal, any corrections and the checks you ran. Leave raw conversations, personal data and secrets out of Git.
 6.  **The Intentional Merge:** Merge your branch back into `main` using an **explicit merge commit**:
     ```bash
     git merge --no-ff adr002

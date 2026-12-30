@@ -72,9 +72,9 @@ The method is `GET` and the `path` in FastAPI route path syntax is `/{short_code
 
 * When a user accesses a vanity URL, the system must _**temporarily redirect**_ to a **shortened URL**.
 
-### No Authentication Enforced
+### Reason about authorization
 
-The concerns of how to authenticate a user, like Amy Admin, and authorize various actions, is beyond your concern in this initial API design. You should proceed with all routes publicly available, unprotected. Later, we'll learn strategies for authenticating and authorizing various actions at the HTTP API level.
+Keep the local exercise routes public. Authentication and access control implementation are outside this task. In your design reflection, choose one operation and explain who should be allowed to perform it in production, where the server should enforce that rule and how you would test a denied request. Distinguish a malformed request from a valid request by an unauthorized caller.
 
 ## Phase 1: API Design
 

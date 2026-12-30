@@ -1,6 +1,6 @@
 ---
 code: LS22
-title: "CSXL Stories, Wireframes, and Acceptance Criteria"
+title: "Wireframes, Acceptance Criteria, and Technical Design"
 date: 2027-03-22
 type: lesson
 threads: ["Design / Requirements", "Design / Prototyping", "SDE / Testing"]

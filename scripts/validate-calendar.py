@@ -19,6 +19,8 @@ expected_meetings = {
 }
 expected_rows = Counter()
 actual_meetings = set()
+lesson_minutes = Counter()
+practice_codes = set()
 for page in Path("docs").rglob("*.md"):
     match = re.match(r"\A---\n(.*?)\n---(?:\n|$)", page.read_text(), re.S)
     if not match:
@@ -28,6 +30,11 @@ for page in Path("docs").rglob("*.md"):
         continue
     day = date.fromisoformat(str(meta["date"]))
     expected_rows[str(day)] += 1
+    if meta.get("type") == "practice":
+        assert not meta.get("due"), f"Practice should have no submission deadline: {page}"
+        practice_codes.add(meta["code"])
+    if meta.get("type") == "lesson" and day not in CLOSED:
+        lesson_minutes[str(day)] += sum(map(int, re.findall(r"^- (\d+) min\b", page.read_text(), re.M)))
     if str(meta.get("code", "")).startswith(("LS", "LAB", "QZ")):
         assert day in expected_meetings, (page, day)
         actual_meetings.add(day)
@@ -48,6 +55,10 @@ for kind, first, count_weeks in (("quiz", 13, 8), ("simulator", 15, 8)):
     assert scheduled == list(map(str, dates)), (kind, scheduled)
     assert set(dates) <= actual_meetings
     expected_rows.update(scheduled)
+    for day in scheduled:
+        lesson_minutes[day] += 20 if kind == "quiz" else 25
+for day in expected_meetings:
+    assert lesson_minutes[str(day)] == 50, (day, lesson_minutes[str(day)])
 assert rendered == expected_rows, (expected_rows - rendered, rendered - expected_rows)
 assert "1209203" not in html, "Prior-term Gradescope link"
 count = 0
@@ -90,7 +101,7 @@ def entry(row):
     return code, " ".join(re.sub("<[^>]*>", "", title).split())
 
 expected = defaultdict(Counter)
-categories = {"RD": "readings", "TK": "exercises", "SP": "project-sprints",
+categories = {"RD": "readings", "TK": "tasks", "SP": "project-sprints",
               "LS": "lessons", "LAB": "lessons"}
 for row in rows:
     code, title = entry(row)
@@ -104,7 +115,7 @@ for row in rows:
     if code.startswith(("TK", "SP", "RD")) and code != "RD00":
         assert targets, f"{code} {title} has no teaching thread"
     for target in targets:
-        category = categories[re.match("[A-Z]+", code)[0]]
+        category = "quiz-practice" if code in practice_codes else categories[re.match("[A-Z]+", code)[0]]
         expected[target][category, code, title] += 1
 
 for route, label in labels.items():

@@ -1,17 +1,15 @@
 ---
 code: LS20
-title: "Sprint 0 Kickoff and ORM Relationships"
+title: "Sprint 0 Kickoff and Full-Stack CSXL Code Tour"
 date: 2027-03-17
 type: lesson
-threads: ["System / RDBMS", "Design / Requirements", "Teamwork / Coordination"]
+threads: ["System / APIs", "System / Backend", "System / RDBMS", "SDE / Debugging", "Design / Requirements"]
 authors: [Kris Jordan]
-links:
-    - 2026 slides: https://docs.google.com/presentation/d/1hW_kNtolkp9MqBc9TCBOD0sLIo2G5jFndTnXrGyag1Y/edit?usp=sharing
-    - 2026 recording: https://youtube.com/live/hFt1szGR-A8
 ---
 
 ## In class (50 minutes)
 
-- 25 min — Map a relationship between two entities in SQLModel. Discuss keys, ownership, and what happens when a related row is deleted. Use the [database review](2027_03_24_qz03.md) for practice.
-- 10 min — Read the [CSXL call for proposals](../sprints/sp00-cfp.md). Identify the person with the problem and a workflow worth improving.
-- 15 min — Ask a potential user about their last experience with that workflow or arrange a short conversation before Friday. Record what you learned without collecting private data.
+- 10 min — Read the [CSXL brief](../sprints/sp00-cfp.md) and choose an existing action a student can take. Predict what happens when permission is denied.
+- 20 min — Follow the action from an Angular component through its client service, HTTP request, FastAPI route, authorization check and service to the database. Mark the actual files and the data crossing each boundary.
+- 10 min — Compare a successful request with a failure using synthetic data. Explain where to investigate first and which test would distinguish competing explanations.
+- 10 min — Identify a user to speak with before Friday. Ask about the last time they tried this workflow and record the obstacle without collecting private data.

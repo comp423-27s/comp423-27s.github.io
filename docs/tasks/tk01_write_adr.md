@@ -1,10 +1,10 @@
 ---
-code: TK01
-title: Write ADRs for Package Managers
+code: TK01–02
+title: "Dependency Management: From Decision to Verification"
 date: 2027-01-08
-due: 2027-01-10
+due: 2027-01-14
 type: task
-threads: ["SDE / ADR"]
+threads: ["SDE / ADR", "Tools / IDE", "Tools / git", "Tools / Code Agent"]
 authors: [Kris Jordan]
 ---
 
@@ -12,7 +12,13 @@ authors: [Kris Jordan]
     This material is carried forward from the prior offering and is subject to revision. Spring 2027 enrollment, submission links, instructions and policies will be confirmed before use. Do not submit work using prior-term links.
 
 
-# Task 01 - Write ADRs for Package Managers
+# TK01–02 · Dependency Management: From Decision to Verification
+
+This is **one task with one submission on January 14**. Your repository should show how you made a decision, implemented it and verified the result.
+
+- **January 8** — Read RD05 and compare Poetry and uv. You can start before your container is ready.
+- **January 11** — Bring one draft ADR to class for feedback. This is a checkpoint with no separate submission.
+- **January 14** — Submit your repository with the ADR, implementation and verification evidence. See the [implementation and submission instructions](tk02_dev_tools.md).
 
 ## Prelude
 
@@ -71,13 +77,6 @@ Rather than "picking the right tool," the goal is to:
 * engage an LLM as a learning tool _with curiosity_, **not** with laziness,
 * and document decisions using **Architecture Decision Records (ADRs)**.
 
-You will ultimately submit **two ADRs**:
-
-* one that justifies choosing [**Poetry**](https://python-poetry.org/)
-* one that justifies choosing [**uv**](https://docs.astral.sh/uv/)
-
-Each assuming a plausible but different project context.
-
 ## Learning Objectives
 
 By completing this assignment, you will gain experience with:
@@ -106,9 +105,9 @@ You are encouraged to:
 
 > ⚠️ **Important**: If you use an LLM, you are still responsible for verifying claims against documentation. Treat the LLM with a healthy dose of skepticism, not an absolute authority.
 
-#### Guided Questions You Should Answer Before Writing ADRs
+#### Guided Questions You Should Answer Before Writing Your ADR
 
-You will not submit responses to these questions, but you should be able to answer the following questions *in your own words* before writing the ADRs. These questions are designed to guide your research into learning about package managers and poetry/uv.
+You will not submit responses to these questions, but you should be able to answer the following questions *in your own words* before writing the ADR. These questions are designed to guide your research into learning about package managers and poetry/uv.
 
 1. What core problems do package managers solve in a Python project?
 1. Why is dependency versioning essential for reproducibility?
@@ -120,22 +119,9 @@ You will not submit responses to these questions, but you should be able to answ
 1. How does Poetry encourage reproducible builds, and what trade‑offs does that approach introduce?
 1. What problem space is uv primarily trying to optimize for, and how does its approach differ from all‑in‑one tools like Poetry?
 
-### Part 2: Write Two ADRs (Decision Documentation)
+### January 11 checkpoint · One decision
 
-You will write **two short ADRs**, each making a different decision:
-
-* **ADR A**: Decide in favor of **Poetry**
-* **ADR B**: Decide in favor of **uv**
-
-Each ADR should:
-
-* Assume a *reasonable but distinct project context*
-
-  * (e.g., a student team project, a production service, a fast-moving prototype, a research codebase)
-* Explicitly acknowledge trade-offs
-* Be internally consistent and defensible
-
-> The goal is *not* to argue which tool is "better," but to show that **both choices can be correct under different constraints**.
+Write one ADR in your own words for the team maintaining a Python weather application. New contributors should be able to rebuild its Dev Container and run the application with consistent dependencies. The team has selected **uv** for this implementation. Explain why that choice is defensible, what it costs and one concrete change in circumstances that would make **Poetry** the better choice. Cite the documentation you used.
 
 #### Example ADR for a DevContainer
 
@@ -183,27 +169,27 @@ artifacts, local environments, and secrets are not committed.
 ## Consequences
 
 - New contributors can start development by opening the repository in
-  he container, which reduces setup steps and configuration drift.
+  the container, which reduces setup steps and configuration drift.
 - Development and CI are more likely to use the same tooling
   versions, which can reduce “works on my machine” failures.
 - The project depends on Docker and VS Code Dev Containers, which may
   add friction for developers who cannot or prefer not to run
   containers.
 - Running in a container can reduce performance compared to running
-  irectly on the host OS, especially for file-heavy workflows.
+  directly on the host OS, especially for file-heavy workflows.
 - Using an off-the-shelf base image reduces ongoing maintenance but
   limits customization to what the base image supports.
 ~~~
 
 #### ADR Expectations
 
-Each ADR should be **~½ to 1 page** and include the following sections:
+Your ADR should be **~½ to 1 page** and include the following sections:
 
 1. **Title**
-3. **Context**
+2. **Context**
     * What kind of project is this?
     * What constraints or priorities matter?
-4. **Decision**
+3. **Decision**
     * What tool is being chosen and why?
 4. **Considered Options**
     * What alternatives were evaluated?
@@ -218,6 +204,6 @@ You may reference:
 * Reasoning informed by LLM conversations
 * Comparisons to alternative approaches
 
-## Hand-in on Gradescope
+## Part 2 · Implement and verify
 
-You will submit your two written ADRs for this Task on Gradescope.
+Continue to [implement the decision and verify a fresh build](tk02_dev_tools.md). Commit your ADR before delegating the configuration work.

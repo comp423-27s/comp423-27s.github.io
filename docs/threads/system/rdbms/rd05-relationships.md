@@ -4,7 +4,7 @@ title: "Introduction to Entity Relationships in an ORM"
 type: reading
 threads: ["System / RDBMS"]
 authors: [Kris Jordan]
-date: 2027-03-15
+date: 2027-03-01
 due: 2027-03-16
 ---
 

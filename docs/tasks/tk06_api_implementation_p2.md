@@ -182,6 +182,10 @@ Now that you have seen a few examples of a the `DI`-style `TypeAlias` convention
 
 Now, _finally_, after establishing these definitions to support dependency injection, you can inject your `LinkService` service into your routes in `router.py`. First, be sure you import the `LinkServiceDI` type that you exported from `services`. Then, what do you need to do to inject a `LinkService` instance into your routes? You should be able to figure this out at this point; refer back to the readings as necessary.
 
+## Check the design against the implementation
+
+Trace the operation you discussed in Part 1 from its route to its service. Explain to your partner where you would enforce the permission check and what data an unauthorized request must leave unchanged. No authentication code is required.
+
 ## Working Together
 
 Our recommendation for paired workflow on this assignment is:

@@ -1,20 +1,11 @@
 ---
-code: LS21
-type: lesson
-title: "Container Fundamentals and CSXL Feature Discovery"
-threads: ["System / Containers", "Design / Requirements"]
+title: Container Fundamentals with Docker
 authors: [Kris Jordan]
-date: 2027-03-19
-due: 2027-03-22
 ---
 
 # Container Fundamentals with Docker
 
-On March 19, spend 30 minutes tracing how the CSXL development environment starts its services. Use the remaining 20 minutes to compare your stakeholder notes, choose a [feature](../../../sprints/sp00-cfp.md), and explain which two user stories are feasible. Use the container reading below to follow up by March 22.
-
-By this point in the course, you have already been using containers in very practical ways. In this lesson, we will explore what containerization is in more detail so that you have a more complete picture of this important engineering infrastructure.
-
-You installed Docker Desktop early on, have opened projects in **VS Code Dev Containers**, rebuilt those containers as your project configuration changed, added tools such as `uv` into containerized development environments, and more recently we have moved toward **Docker Compose** as projects gain more than one moving part with a relational database.
+Start with images, containers and reproducible environments for [January 11](../../../lessons/2027_01_11_dependency_mgmt_llm_chat_agent.md). Revisit the material on Docker Compose when tracing the services in CSXL.
 
 This lesson aims to answer the deeper question:
 
