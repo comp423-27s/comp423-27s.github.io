@@ -18,6 +18,6 @@ Given a bug in a small course repository, predict the affected component, write 
 
 References:
 - [VS Code: choose an agent harness](https://code.visualstudio.com/docs/agents/run/agent-harnesses)
-- [GitHub: customizing agents for your project](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
-- [GitHub: reusable agent skills](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills)
+- [Codex repository instructions](https://developers.openai.com/codex/guides/agents-md/)
+- [Codex skills](https://developers.openai.com/codex/skills/)
 - [How AI Impacts Skill Formation (2026)](https://arxiv.org/abs/2601.20245)

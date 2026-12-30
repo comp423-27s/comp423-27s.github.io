@@ -48,9 +48,11 @@ By the end of the semester, you should be able to demonstrate these 18 competenc
 {% endfor %}
 ## Textbooks and Resources
 
+You need a **GitHub account** for coursework and team repositories. A free account is sufficient. See [TK00](../tasks/tk00_devenv.md) for setup instructions.
+
 ### Required AI coding subscription
 
-**You must maintain one professional-tier subscription throughout Spring 2027 to participate in COMP 423.** We use coding agents to practice defining tasks, reviewing changes, and independently verifying software. This expense replaces a textbook purchase. We provide readings and tutorials online through the course website and Canvas.
+**Budget $20 per month for one paid coding agent plan.** You must maintain access to a professional-tier plan throughout Spring 2027 to participate in COMP 423. We use coding agents to practice defining tasks, reviewing changes, and independently verifying software. This expense replaces a textbook purchase. We provide readings and tutorials online through the course website and Canvas.
 
 Choose **one** of these plans or a higher tier from the same provider. A student promotion that provides the required plan counts. A free-tier account alone does not.
 
