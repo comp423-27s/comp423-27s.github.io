@@ -113,6 +113,10 @@ Toward the end of project management expectation #1, Maintain your Project Board
 
 Set up your project board at the March 29 kickoff. Bring your first working version to the April 2 lab and verify it in the April 9 lab. The story is due April 11, before the April 12 demo.
 
+## Sprint 1 reflection
+
+At the April 12 demo, each teammate should be ready to discuss one decision using evidence from the sprint. What did you expect? What evidence changed your understanding? What will you do differently next time? Record one change on the Sprint 2 board.
+
 ## Acceptance evidence (proposed)
 
 Demonstrate the primary story end-to-end in a test environment. Provide executable acceptance checks and integration tests using synthetic data, including a known failure or unauthorized request. If the feature includes an approved optional local model, use fake responses for ordinary tests and a separate small evaluation set (approximately 6–10 synthetic cases) for model-dependent behavior; report the configuration, pass rate, failures, and response latency. A teammate should independently reproduce one case and review the diff. In the first pull request, link one acceptance check, state what would make you refuse to merge, and explain the final merge decision. Avoid requiring real student records or live course credentials.

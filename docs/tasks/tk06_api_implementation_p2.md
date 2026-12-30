@@ -184,7 +184,7 @@ Now, _finally_, after establishing these definitions to support dependency injec
 
 ## Check the design against the implementation
 
-Trace the operation you discussed in Part 1 from its route to its service. Explain to your partner where you would enforce the permission check and what data an unauthorized request must leave unchanged. No authentication code is required.
+Trace the operation you discussed in Part 1 from its route to its service. Explain to your partner where you would enforce the permission check and what data an unauthorized request must leave unchanged. Practice the denied-request test in the [February 22 lab](../lessons/2027_02_22_testing_di.md). Keep your short-link routes public. The lab requires no changes to your submission.
 
 ## Working Together
 

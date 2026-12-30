@@ -72,6 +72,10 @@ The method is `GET` and the `path` in FastAPI route path syntax is `/{short_code
 
 * When a user accesses a vanity URL, the system must _**temporarily redirect**_ to a **shortened URL**.
 
+### Review another pair’s design
+
+On February 17, give another pair spoken feedback and a short written critique using [I like, I wish, I wonder](../resources/syllabus.md#peer-reviews). In your existing design reflection, explain how you responded to one suggestion and why.
+
 ### Reason about authorization
 
 Keep the local exercise routes public. Authentication and access control implementation are outside this task. In your design reflection, choose one operation and explain who should be allowed to perform it in production, where the server should enforce that rule and how you would test a denied request. Distinguish a malformed request from a valid request by an unauthorized caller.

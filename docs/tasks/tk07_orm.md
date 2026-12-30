@@ -70,6 +70,8 @@ Finally, of course, you must be able to walk through your feature from start to 
 
 Identify one rule that the migration must preserve, such as uniqueness of an alias. State which constraint or service check enforces it and where the transaction starts and ends. Include a regression test that attempts an invalid change, handles the failure and checks persisted state in a fresh session. Explain what could go wrong if two requests passed an availability check at the same time.
 
+In your final commit message, briefly reflect on one persistence or testing decision. What did you expect? What evidence changed your understanding? What will you do differently next time?
+
 ## Important: Getting Started
 
 **Everyone needs to seed a new, empty repository with your TK07 starter code.**

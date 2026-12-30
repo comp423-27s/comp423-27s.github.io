@@ -1,6 +1,6 @@
 ---
 code: LS10
-title: "API Design, Validation, and Error Handling"
+title: "API Design, Validation, and Authorization"
 date: 2027-02-12
 type: lesson
 threads: ["System / APIs", "System / Backend"]
@@ -14,9 +14,9 @@ links:
 
 ## API design (first 25 minutes)
 
-- 5 min — Revisit [Wednesday’s HTTP contract](2027_02_10_class.md). Distinguish schema validation, business rules and authorization.
-- 15 min — Sketch a FastAPI endpoint with a Pydantic request and response, a mockable service and a safe error path.
-- 5 min — Explain which checks the service must enforce and how you would verify them.
+- 5 min — Distinguish authentication (who is calling?) from authorization (may this caller cancel this registration?). Compare a missing identity with a signed-in student acting on someone else’s registration.
+- 15 min — Sketch a FastAPI endpoint with typed inputs and outputs. Trace the trusted identity to the service and check ownership against the stored record. Distinguish malformed input from a forbidden action.
+- 5 min — Predict the response and database state for an owner and a different student. Explain why hiding the cancel button alone cannot enforce the rule.
 
 ## Class simulator (last 25 minutes)
 

@@ -255,5 +255,7 @@ Finally, go back and review your implementations of `LinkStore` and `JSONFileIO`
 
 Use one of your existing failing tests as regression evidence. In your submission, identify the symptom, your hypothesis, the observation that confirmed or ruled it out, and the commits showing the test failing and then passing. Use a missing behavior from the TDD steps if you did not encounter a separate bug. Explain your diagnosis in your own words and respect the assistance rules for each step.
 
+Close your diagnosis with a short reflection. What did you expect? What evidence changed your understanding? What will you do differently next time?
+
 Submit through the Spring 2027 link when announced.
 
