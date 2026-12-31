@@ -6,7 +6,7 @@ type: lesson
 threads: ["System / Backend", "Design", "SDE / Testing"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1zrSXeC2PDdSrgvMrmGNqhQIFhI3UTWMXJtrQRduy1D8/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1srkjTf4dMjHqi6x-4hD117oq9qxypF5Nvl9yhP6wh7E/edit
     - Stream: https://www.youtube.com/watch?v=8PM3HTZMnkA
 ---
 

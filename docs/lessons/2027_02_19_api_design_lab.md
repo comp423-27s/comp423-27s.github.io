@@ -6,7 +6,7 @@ type: lesson
 threads: ["System / APIs", "System / Backend"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1rmlSSYKppGhxkaEKdiSvRPzaxxNCknB0BKthUAOntTM/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1fQ_pfaF_BT-rnkM-6btWHjkSpoI1GZ64HgYAnHY2f18/edit
     - Stream: https://www.youtube.com/watch?v=STcAPO1bOJM
 ---
 

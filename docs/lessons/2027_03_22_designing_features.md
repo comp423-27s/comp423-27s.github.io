@@ -6,8 +6,7 @@ type: lesson
 threads: ["Design / Requirements", "Design / Prototyping", "SDE / Testing"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides (feature design): https://docs.google.com/presentation/d/1_7vv-ig5lhASO7z3LTUE-_5_MTCyKW2g8xliuNO8Vrk/edit?usp=sharing
-    - 2026 slides (wireframes): https://docs.google.com/presentation/d/1z39tHCXoyAYVgxy23miWqBg5MQ4ZZjxY5ubD995rKcw/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1hb-iJOLIglJVEuaufrjcozS0Pb4IKBqvksDMWdJAbY8/edit
     - Stream: https://www.youtube.com/watch?v=sAMVrF801eo
 ---
 

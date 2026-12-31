@@ -6,7 +6,7 @@ type: lesson
 threads: ["Tools / IDE", "System / Containers", "Tools / Code Agent", "SDE / ADR"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1ShzMGnhVumS_w34knxwcjK8vzJNafDTPTXhlrMoCcFI/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1M0GyWRPm7H161QNfRsZZC307JXv2DzmK-yg_vqCXhK8/edit
     - Stream: https://www.youtube.com/watch?v=6305170pIU8
 ---
 

@@ -7,6 +7,7 @@ type: lesson
 threads: ["Design / Requirements", "Teamwork / Communication", "System / Containers"]
 authors: [Kris Jordan]
 links:
+    - Private slides: https://docs.google.com/presentation/d/1dbJYutLhFF8eDbV1D3XMBT089DRfEG-uo_g2SaYi12w/edit
     - Stream: https://www.youtube.com/watch?v=L7VrKzY2dc4
 ---
 

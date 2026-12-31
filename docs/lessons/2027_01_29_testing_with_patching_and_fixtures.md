@@ -6,7 +6,7 @@ type: lesson
 threads: ["SDE / Testing"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1JZK6I16yDj2M2riiOE_rOcIuSJW0H0ThWSto2OOH4Rk/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1tNM_Y4mi-qC8EwqhwGmrQppYrlNEgj-4CNMVqSvUgDQ/edit
     - Stream: https://www.youtube.com/watch?v=YgxHw6Wv-xs
 ---
 

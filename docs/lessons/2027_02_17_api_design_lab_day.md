@@ -6,7 +6,7 @@ type: lesson
 threads: ["System / APIs", "Design", "Teamwork / Communication"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1hS4KnAsz_IE1O8oE8PG6C7_uqAqlDnJFFHhwyVrZ2TM/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1tG0NHIybQ5QA5rV7lvW9l4JWH920Sp4AXaLZsIFtxfk/edit
 ---
 
 ## In class (50 minutes)

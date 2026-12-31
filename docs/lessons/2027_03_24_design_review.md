@@ -6,7 +6,7 @@ type: lesson
 threads: ["Teamwork / Communication", "Design", "System / RDBMS"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1CJU-B1niTwB_5QP8qVoJjbmxeItEZDtVhUslQqQ2FUM/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1jvfucOPePvO6TrQcAFIkd0K95y7r86GWnPcdcjrxDNQ/edit
 ---
 
 ## After QZ07 (30 minutes)

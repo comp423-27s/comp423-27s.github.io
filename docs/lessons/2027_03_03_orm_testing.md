@@ -6,7 +6,7 @@ type: lesson
 threads: ["System / RDBMS", "SDE / Testing"]
 authors: [Kris Jordan]
 links:
-    - 2026 slides: https://docs.google.com/presentation/d/1Fem-fV2i7WIghI3amOyzaEeYt7LaPJgMkGpzE7P34XE/edit?usp=sharing
+    - Private slides: https://docs.google.com/presentation/d/1CNfy21mi9FEePOYUAfotUDI8RAiF-uMLBs4UXhOiWoE/edit
     - Stream: https://www.youtube.com/watch?v=z2TokNv4eg0
 ---
 

@@ -6,6 +6,7 @@ type: lesson
 threads: ["Tools / Code Agent", "SDE / Testing", "SDE / Code Review"]
 authors: [Kris Jordan]
 links:
+    - Private slides: https://docs.google.com/presentation/d/1kT-C3uO6if9n9tXozZPVlXRmktFsuZdu1KeceUHJVw4/edit
     - Stream: https://www.youtube.com/watch?v=IDOYK8Fijjk
 ---
 

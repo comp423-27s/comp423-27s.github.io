@@ -5,6 +5,8 @@ date: 2027-03-17
 type: lesson
 threads: ["System / APIs", "System / Backend", "System / RDBMS", "SDE / Debugging", "Design / Requirements", "SDE / Code Review"]
 authors: [Kris Jordan]
+links:
+    - Private slides: https://docs.google.com/presentation/d/1s59iCkT_QXc_ddOLgXDlUnGzDVu6c6k93i-dYCDE1X8/edit
 ---
 
 ## In class (50 minutes)
