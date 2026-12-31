@@ -9,6 +9,8 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1dbJYutLhFF8eDbV1D3XMBT089DRfEG-uo_g2SaYi12w/edit
     - Stream: https://www.youtube.com/watch?v=L7VrKzY2dc4
+    - 2026 slides: https://docs.google.com/presentation/d/1_7vv-ig5lhASO7z3LTUE-_5_MTCyKW2g8xliuNO8Vrk/edit?usp=sharing
+    - 2025 Scoping: https://docs.google.com/presentation/d/1Ab54i6PfX3R4es5gbjaWRB-vLy9AmHU4xv-_wmFVUwQ/edit?usp=sharing
 ---
 
 ## In class (50 minutes)

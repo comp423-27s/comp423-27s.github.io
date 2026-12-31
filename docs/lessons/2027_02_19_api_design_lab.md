@@ -8,6 +8,8 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1fQ_pfaF_BT-rnkM-6btWHjkSpoI1GZ64HgYAnHY2f18/edit
     - Stream: https://www.youtube.com/watch?v=STcAPO1bOJM
+    - 2026 slides: https://docs.google.com/presentation/d/1rmlSSYKppGhxkaEKdiSvRPzaxxNCknB0BKthUAOntTM/edit?usp=sharing
+    - 2025 CSXL tour: https://docs.google.com/presentation/d/1YntFSjsV8AlzQ5hlFBt1oiONb6GF8FPKswLKn4xS-F4/edit?usp=sharing
 ---
 
 ## Before the simulator (25 minutes)

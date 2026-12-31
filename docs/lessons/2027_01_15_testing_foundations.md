@@ -8,6 +8,8 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1kT-C3uO6if9n9tXozZPVlXRmktFsuZdu1KeceUHJVw4/edit
     - Stream: https://www.youtube.com/watch?v=IDOYK8Fijjk
+    - 2026 Agents: https://docs.google.com/presentation/d/1ShzMGnhVumS_w34knxwcjK8vzJNafDTPTXhlrMoCcFI/edit?usp=sharing
+    - 2026 Acceptance: https://docs.google.com/presentation/d/1JFTzLQooLN_eZmAGbxHG_WUrpZ3UDHbd8UbRuYLpkfc/edit?usp=sharing
 ---
 
 ## Before the simulator (25 minutes)

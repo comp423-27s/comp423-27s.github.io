@@ -8,6 +8,9 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1M0GyWRPm7H161QNfRsZZC307JXv2DzmK-yg_vqCXhK8/edit
     - Stream: https://www.youtube.com/watch?v=6305170pIU8
+    - 2026 slides: https://docs.google.com/presentation/d/1ShzMGnhVumS_w34knxwcjK8vzJNafDTPTXhlrMoCcFI/edit?usp=sharing
+    - 2025 Environments: https://docs.google.com/presentation/d/13qFHGoO3bPGgDipn34AkRVIqkz7f4riH7tPrqHF4FeQ/edit?usp=sharing
+    - 2025 Containers: https://docs.google.com/presentation/d/1sBMwQPWlMgkGJs9eFp7HZCGlGIl9-IvSG7cNKnqEUKM/edit?usp=sharing
 ---
 
 ## In class (50 minutes)

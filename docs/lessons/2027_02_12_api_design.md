@@ -8,6 +8,8 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/11JNXZCX2lpHV4N0pv01DhY_k-0S_TjYCyY08iUyaGkM/edit
     - Stream: https://www.youtube.com/watch?v=K0GO_LAFRFo
+    - 2026 slides: https://docs.google.com/presentation/d/1rTiBQfSxXGlhlcaJJb0QYr8wYF8J1J_LYWRDTaIXKlk/edit?usp=sharing
+    - 2025 slides: https://docs.google.com/presentation/d/1Zq_z7ky97lfmAxHmKQZ04BS4-f3jw-l9irWK3NDIVtA/edit?usp=sharing
 ---
 
 !!! note "Spring 2027 proposed lesson"

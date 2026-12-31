@@ -8,6 +8,8 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1tNM_Y4mi-qC8EwqhwGmrQppYrlNEgj-4CNMVqSvUgDQ/edit
     - Stream: https://www.youtube.com/watch?v=YgxHw6Wv-xs
+    - 2026 slides: https://docs.google.com/presentation/d/1JZK6I16yDj2M2riiOE_rOcIuSJW0H0ThWSto2OOH4Rk/edit?usp=sharing
+    - 2026 Practice: https://docs.google.com/presentation/d/1E1mPipVh477a5zktGE3VrohgdfsZbMUYXIbQ7_exITE/edit?usp=sharing
 ---
 
 ## Before the simulator (25 minutes)

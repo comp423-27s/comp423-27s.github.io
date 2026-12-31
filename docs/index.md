@@ -42,7 +42,7 @@ Select a quiz below for its tasks, readings and lessons.
 **March 24** · The final quiz covers TK07 ([quiz materials](quizzes/qz07.md)). The Sprint 0 design lab follows immediately afterward.
 
 ??? note "Provisional dates and course materials"
-    Provisional Spring 2027 plan (MWF, Jan 6–Apr 26). Topics and deadlines may change. Spring 2027 slides are private during course planning. Streams cover lecture and demo portions only. Current submission links and final presentations/exam timing are TBD during Apr 28–May 6. [UNC academic calendar](https://catalog.unc.edu/academic-calendar/).
+    Provisional Spring 2027 plan (MWF, Jan 6–Apr 26). Topics and deadlines may change. Spring 2027 slides are private during course planning. Links labeled 2026 or 2025 are for reference. Follow this year’s lesson pages for assignments and deadlines. Streams cover lecture and demo portions only. Current submission links and final presentations/exam timing are TBD during Apr 28–May 6. [UNC academic calendar](https://catalog.unc.edu/academic-calendar/).
 
 <div id="agenda-views"></div>
 

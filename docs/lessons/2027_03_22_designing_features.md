@@ -8,6 +8,9 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1hb-iJOLIglJVEuaufrjcozS0Pb4IKBqvksDMWdJAbY8/edit
     - Stream: https://www.youtube.com/watch?v=sAMVrF801eo
+    - 2026 Wireframes: https://docs.google.com/presentation/d/1z39tHCXoyAYVgxy23miWqBg5MQ4ZZjxY5ubD995rKcw/edit?usp=sharing
+    - 2026 Specification: https://docs.google.com/presentation/d/1CJU-B1niTwB_5QP8qVoJjbmxeItEZDtVhUslQqQ2FUM/edit?usp=sharing
+    - 2025 slides: https://docs.google.com/presentation/d/1Ab54i6PfX3R4es5gbjaWRB-vLy9AmHU4xv-_wmFVUwQ/edit?usp=sharing
 ---
 
 ## In class (50 minutes)

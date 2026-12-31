@@ -8,6 +8,7 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/15hqsLTxD1qlRqTKqiYx39lPaKkYN86quZBZz45ZKAnE/edit
     - Stream: https://www.youtube.com/watch?v=3VmlDjZI9Vc
+    - 2026 slides: https://docs.google.com/presentation/d/1t-ZVBGDLmelS3Wba9rveFbN5lwpex_3viz6tiwWdR20/edit?usp=sharing
 ---
 
 ## After the quiz (30 minutes)

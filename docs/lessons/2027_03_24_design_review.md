@@ -7,6 +7,9 @@ threads: ["Teamwork / Communication", "Design", "System / RDBMS"]
 authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1jvfucOPePvO6TrQcAFIkd0K95y7r86GWnPcdcjrxDNQ/edit
+    - 2026 Critique: https://docs.google.com/presentation/d/13C0cXq7sdEo6whhpqtEUb4WKjjgWgoCuiTVkPlW3j_0/edit?usp=sharing
+    - 2026 Design: https://docs.google.com/presentation/d/1CJU-B1niTwB_5QP8qVoJjbmxeItEZDtVhUslQqQ2FUM/edit?usp=sharing
+    - 2025 Prototypes: https://docs.google.com/presentation/d/1HRPM8NJkWAQGx7fBc6-e1_o-2zrWvaGUdf6TeAs0ZuE/edit?usp=sharing
 ---
 
 ## After QZ07 (30 minutes)

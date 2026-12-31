@@ -8,6 +8,9 @@ authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/19wxwb4SaHcecj8lzX7pZijCMAcoc3LeHk935DW5mPjA/edit
     - Stream: https://www.youtube.com/watch?v=t7WryMdvndQ
+    - 2026 slides: https://docs.google.com/presentation/d/1swI5_OaqS4f741gZ_VPdFo3YwsjL2sV9CM1FBqD_diY/edit?usp=sharing
+    - 2025 Git: https://docs.google.com/presentation/d/1NJGUPhSJTWdGg894d03ln7Fwdf4umEpUoIR2pWunXzk/edit?usp=sharing
+    - 2025 Remotes: https://docs.google.com/presentation/d/1tDXmqJ2aY7eWKdModqwdo0E6MxgNV0JPQDAXExu_hIg/edit?usp=sharing
 ---
 
 ## After the quiz (30 minutes)

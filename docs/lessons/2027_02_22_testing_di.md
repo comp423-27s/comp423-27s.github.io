@@ -7,6 +7,7 @@ threads: ["System / Backend", "SDE / Testing"]
 authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1PKNvCI5bibpwasrgi96e6hG2T40X_p2IZTQNX55rlyk/edit
+    - 2026 slides: https://docs.google.com/presentation/d/1He7Al-KNOQoxo4B1cJ-rbFAfeLTn7sJsNhMVM40KPBk/edit?usp=sharing
 ---
 
 ## In class (50 minutes)

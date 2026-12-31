@@ -7,6 +7,8 @@ threads: ["System / APIs", "System / Backend", "System / RDBMS", "SDE / Debuggin
 authors: [Kris Jordan]
 links:
     - Private slides: https://docs.google.com/presentation/d/1s59iCkT_QXc_ddOLgXDlUnGzDVu6c6k93i-dYCDE1X8/edit
+    - 2026 slides: https://docs.google.com/presentation/d/1_7vv-ig5lhASO7z3LTUE-_5_MTCyKW2g8xliuNO8Vrk/edit?usp=sharing
+    - 2025 slides: https://docs.google.com/presentation/d/1-aaqZKwx8XuxgFI1w0BTR_Ac8vxf_U1ru3fl7JX4q90/edit?usp=sharing
 ---
 
 ## In class (50 minutes)

@@ -9,6 +9,7 @@ links:
     - Private slides: https://docs.google.com/presentation/d/1XuvRPNT-hpAhwK7YOU9ecb1h8vbpNwAQfe0mQEc0Se0/edit
     - 2025 debugging lesson: https://comp423-25s.github.io/meetings/2025_03_07/
     - Stream: https://www.youtube.com/watch?v=6nIHSDFgya8
+    - 2025 slides: https://docs.google.com/presentation/d/15Gd6nubHB4aetaE6iFW39TlExwb8GFfFQ_xciopqNFI/edit?usp=sharing
 ---
 
 ## After the quiz (30 minutes)
