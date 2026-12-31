@@ -7,10 +7,11 @@ threads: ["System / APIs", "System / Backend"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1rTiBQfSxXGlhlcaJJb0QYr8wYF8J1J_LYWRDTaIXKlk/edit?usp=sharing
+    - Stream: https://www.youtube.com/watch?v=K0GO_LAFRFo
 ---
 
 !!! note "Spring 2027 proposed lesson"
-    This plan is provisional. Earlier slides and recordings, when provided, are archived background material.
+    This plan is provisional. Earlier slides, when provided, are archived background material.
 
 ## API design (first 25 minutes)
 

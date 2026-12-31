@@ -6,6 +6,8 @@ due: 2027-03-22
 type: lesson
 threads: ["Design / Requirements", "Teamwork / Communication", "System / Containers"]
 authors: [Kris Jordan]
+links:
+    - Stream: https://www.youtube.com/watch?v=L7VrKzY2dc4
 ---
 
 ## In class (50 minutes)

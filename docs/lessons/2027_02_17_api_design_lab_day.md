@@ -7,7 +7,6 @@ threads: ["System / APIs", "Design", "Teamwork / Communication"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1hS4KnAsz_IE1O8oE8PG6C7_uqAqlDnJFFHhwyVrZ2TM/edit?usp=sharing
-    - 2026 recording: https://youtube.com/live/xZyhem9REpo?feature=share
 ---
 
 ## In class (50 minutes)

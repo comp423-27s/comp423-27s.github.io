@@ -7,7 +7,7 @@ threads: ["System / Backend", "Design", "SDE / Testing"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1zrSXeC2PDdSrgvMrmGNqhQIFhI3UTWMXJtrQRduy1D8/edit?usp=sharing
-    - 2026 recording: https://youtube.com/live/jUlZ_7-g6fg?feature=share
+    - Stream: https://www.youtube.com/watch?v=8PM3HTZMnkA
 ---
 
 ## Before the simulator (25 minutes)

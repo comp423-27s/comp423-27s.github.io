@@ -7,6 +7,7 @@ threads: ["SDE / Debugging", "SDE / Testing", "Tools / Code Agent"]
 authors: [Kris Jordan]
 links:
     - 2025 debugging lesson: https://comp423-25s.github.io/meetings/2025_03_07/
+    - Stream: https://www.youtube.com/watch?v=6nIHSDFgya8
 ---
 
 ## After the quiz (30 minutes)

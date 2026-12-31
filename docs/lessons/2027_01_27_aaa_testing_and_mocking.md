@@ -7,7 +7,7 @@ threads: ["SDE / Testing"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1t-ZVBGDLmelS3Wba9rveFbN5lwpex_3viz6tiwWdR20/edit?usp=sharing
-    - 2026 recording: https://youtube.com/live/MxBcGUnu0Rw?feature=share
+    - Stream: https://www.youtube.com/watch?v=3VmlDjZI9Vc
 ---
 
 ## After the quiz (30 minutes)

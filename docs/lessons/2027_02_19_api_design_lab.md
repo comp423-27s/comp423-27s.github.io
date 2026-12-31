@@ -7,7 +7,7 @@ threads: ["System / APIs", "System / Backend"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1rmlSSYKppGhxkaEKdiSvRPzaxxNCknB0BKthUAOntTM/edit?usp=sharing
-    - 2026 recording: https://youtube.com/live/GFjxO_7TbC0
+    - Stream: https://www.youtube.com/watch?v=STcAPO1bOJM
 ---
 
 ## Before the simulator (25 minutes)

@@ -7,7 +7,7 @@ threads: ["Tools / git", "Teamwork / Coordination"]
 authors: [Kris Jordan]
 links:
     - 2026 slides: https://docs.google.com/presentation/d/1swI5_OaqS4f741gZ_VPdFo3YwsjL2sV9CM1FBqD_diY/edit?usp=sharing
-    - 2026 recording: https://youtube.com/live/BSxzeKu5r9U?feature=share
+    - Stream: https://www.youtube.com/watch?v=t7WryMdvndQ
 ---
 
 ## After the quiz (30 minutes)

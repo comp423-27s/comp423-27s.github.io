@@ -5,6 +5,8 @@ date: 2027-01-15
 type: lesson
 threads: ["Tools / Code Agent", "SDE / Testing", "SDE / Code Review"]
 authors: [Kris Jordan]
+links:
+    - Stream: https://www.youtube.com/watch?v=IDOYK8Fijjk
 ---
 
 ## Before the simulator (25 minutes)
